@@ -1,0 +1,106 @@
+pages
+page
+pages
+Prologue
+The call “Mars is everyone’s business”
+The Second Martian
+The unfinished ship
+Docking at the station
+The hall · the question
+A quick video
+The square · the slogan
+Triumph
+The open competition
+Thousands of people
+The Old Man’s study
+The reception room
+The alley by the gate
+The steps
+At the gate
+not started · in all 
+read to the end · 
+read to p. 
+ of 
+Start
+all 
+ · not started yet
+ · now at 
+, p. 
+don’t follow: “
+” · need 1…
+ or “alley 4”
+Continue
+From page 
+
+Episode finished — you can watch it again
+Sure? Your progress will be erased
+Reset progress
+loading 
+Loading…
+Click to start without waiting for the load
+<p class="cage-note2">Not suitable for anyone under 18.</p>
+<button class="cage-go">Watch ▸</button>
+<button class="cage-no">Leave</button>
+Scenes of smoking and drinking, mentions of intimate relations.
+Speed: 
+Hide buttons
+Buttons: auto, speed, text, voice, music, screen
+ZARYANKA
+More episodes to come
+On iPhone the page cannot go truly fullscreen: only launching from the “Add to Home Screen” icon hides the address bar.
+Scenes of smoking and drinking, mentions of 
+intimate relations, descriptions of violence and a character’s death.
+Sveta
+Moscow, 1996
+Wheel of Fortune
+Fortune will turn. I promise. Just not today.
+The Hermit
+Come back later. In three years or so.
+Three of Swords
+Too early. Far too early. Even Kostya will wait.
+Uh-huh. Two more.
+And the last one.
+The cards agree: too early. Lying? The button is below.
+" aria-label="Card">
+Age confirmation
+<p class="ag-sub">visual novel · 
+<p class="ag-warn2">Not suitable for anyone under 18.</p>
+<button class="ag-yes" id="ag-yes">I am 18 or older</button>
+<button class="ag-no" id="ag-no">I am not 18 yet</button>
+<p class="ag-foot">18+ content rating · a work of fiction</p>
+<p class="ag-kicker">Well then</p>
+<h2 class="ag-ttl2">Sveta went on without you</h2>
+<p class="ag-kidp">Come back when you turn eighteen.<br>
+Meanwhile, let’s read the cards.</p>
+<p class="ag-verdict" id="ag-verdict">The cards are waiting. Draw any one.</p>
+<button class="ag-back" id="ag-back">I tapped the wrong thing — I am 18 already</button>
+How Sveta Spent Her Day Off and What Came of It — Sveta Stories
+Auto
+Sveta · Stories
+How Sveta Spent Her Day Off
+and What Came of It
+Contents
+▶ Teaser
+Go to page
+Go
+Skip ▸
+▸ space / click — next · ← — back
+End of Episode One
+Menu
+Credits
+Rotate your phone — the picture gets bigger
+Sveta. Stories
+Auto mode (turns by itself)
+Pause / resume (P)
+Reading speed: 1× / 1.5× / 2×
+Text (subtitles)
+Narrator voice
+Music
+Fullscreen
+Buttons
+Close (Esc)
+Forget your progress
+42 or alley 4
+Page
+Back (←)
+Next (→)
