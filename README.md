@@ -22,6 +22,10 @@ Russian → English by `anthropic/claude-opus-4.8`, then edited line by line by
 `google/gemini-4-carbon` (both through PlusVibe); manual fixes live in
 `_work/<story>.overrides.json`. Style guide and glossary: `tools/_en_guide.md`.
 
+A third, blind pass (`tools/_en_taste.py`) reads only the English, without the
+Russian, and rewrites lines that still sound translated; the accepted ones are
+applied with `tools/_en_taste_apply.py`. It changed 42 lines of 397.
+
 ```sh
 python3 tools/_en_pipeline.py ordinary_day extract
 python3 tools/_en_pipeline.py ordinary_day translate

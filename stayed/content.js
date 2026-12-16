@@ -157,10 +157,10 @@ window.VN = {
      "tx": "Olya had gotten the tickets. Olya was a go-getter: she knew how to talk to the department and to the woman at the front desk in the exact same tone, and at the box office things opened up for her that stayed shut to everyone else."
     },
     {
-     "tx": "Getting three tickets was easier for her than getting one was for a single person."
+     "tx": "Getting three tickets was easier for her than getting one was for anyone else."
     },
     {
-     "tx": "Sveta went quiet for a moment. She wanted to invite Arkady—and didn’t: he was thirteen years older than everyone else in her life all at once, and there was no inviting him to the theatre with two eighteen-year-olds, even if he would have come.",
+     "tx": "Sveta went quiet for a moment. She wanted to invite Arkady—and didn’t: he was thirteen years older than everyone else in her life put together, and there was no inviting him to the theatre with two eighteen-year-olds, even if he would have come.",
      "bg": "img/k01_utro_phone3.webp"
     },
     {
@@ -184,7 +184,7 @@ window.VN = {
      "bg": "img/n02a_theatre_entrance.webp"
     },
     {
-     "tx": "The hall was small, two hundred seats or so, and people kept their coats on: the heat barely worked.",
+     "tx": "The hall was small, two hundred seats or so, and people kept their coats on: the heating barely worked.",
      "bg": "img/n02b_theatre_hall.webp"
     },
     {
@@ -312,7 +312,7 @@ window.VN = {
      "bg": "img/n03b_club_door_police.webp"
     },
     {
-     "tx": "Arkady gave him a nod, the way you nod to your own, and nothing more. The policeman looked at Sveta a second longer than necessary and stepped away.",
+     "tx": "Arkady gave him a nod, the way you nod to one of your own, and nothing more. The policeman looked at Sveta a second longer than necessary and stepped away.",
      "bg": "img/n03b_club_door_police.webp"
     },
     {
@@ -356,7 +356,7 @@ window.VN = {
      "bg": "img/f06_flat_bed.webp"
     },
     {
-     "tx": "“Now I’m free.” She thought he meant his wife, when he meant the business.",
+     "tx": "“Now I’m free.” She thought he meant his wife; he meant the business.",
      "bg": "img/f06_flat_bed.webp"
     },
     {
@@ -364,7 +364,7 @@ window.VN = {
      "bg": "img/f06_flat_bed.webp"
     },
     {
-     "tx": "“Aren’t you scared?” he asked. “Right now?” “With me. I’m not a simple man, and the business I run isn’t simple. And our difference in age, if you count it up, is thirteen years. When you were born, I was in seventh grade.” “So what?” “I’ll have time to grow tired before you even begin.”",
+     "tx": "“Aren’t you scared?” he asked. “Right now?” “With me. I’m not a simple man, and the business I run isn’t simple either. And our difference in age, if you count it up, is thirteen years. When you were born, I was in seventh grade.” “So what?” “I’ll have time to get tired of you before you even begin.”",
      "bg": "img/f06_flat_bed.webp"
     },
     {
@@ -372,11 +372,11 @@ window.VN = {
      "bg": "img/f06_flat_bed.webp"
     },
     {
-     "tx": "He went quiet for a moment. “All right. I won’t.” And it was the first thing he’d said all evening not like a man who had already decided everything.",
+     "tx": "He went quiet for a moment. “All right. I won’t.” And it was the first thing he’d said all evening that didn’t sound like a man who had already decided everything.",
      "bg": "img/f06_flat_bed.webp"
     },
     {
-     "tx": "“Only I don’t know how to do anything. I’m in my first year.”",
+     "tx": "“It’s just that I don’t know how to do anything. I’m in my first year.”",
      "bg": "img/f06_flat_bed.webp"
     },
     {
@@ -473,7 +473,7 @@ window.VN = {
      "bg": "img/n04b_pov_vystrel.webp"
     },
     {
-     "tx": "It also smelled of wet wool coat, snow on asphalt, someone else’s cologne mixed with exhaust fumes. And the leather seat, warmed by the drive—that smell lingered longest of all.",
+     "tx": "It also smelled of a wet wool coat, snow on asphalt, someone else’s cologne mixed with exhaust fumes. And the leather seat, warmed by the drive—that smell lingered longest of all.",
      "bg": "img/n04b_pov_vystrel.webp"
     },
     {
@@ -481,7 +481,7 @@ window.VN = {
      "bg": "img/n04b_pov_vystrel.webp"
     },
     {
-     "tx": "The fourth shot never came. A click—and silence. He didn’t lower the pistol right away: he stood there, watching how they lay.",
+     "tx": "The fourth shot never came. A click—and silence. He didn’t lower the pistol right away: he stood there, watching the way they lay.",
      "sfx": "audio/sfx/osechka.mp3",
      "bg": "img/n04_yard_shots.webp"
     },
@@ -674,7 +674,7 @@ window.VN = {
      "bg": "img/n14_coma_karnaval.webp"
     },
     {
-     "tx": "I didn’t hear someone coughing behind the music.",
+     "tx": "I didn’t hear anyone coughing behind the music.",
      "fx": "puls",
      "bg": "img/n14_coma_karnaval.webp"
     },
@@ -779,7 +779,7 @@ window.VN = {
      "bg": "img/n15b_mama_u_krovati.webp"
     },
     {
-     "tx": "I gave a slight shake of my head—not at her words, just that words had been needed at all. Everything was already right before my eyes.",
+     "tx": "I gave a slight shake of my head—not at her words, only at the fact that words had been needed at all. Everything was already right before my eyes.",
      "fx": "off",
      "bg": "img/n15b_mama_u_krovati.webp"
     },
@@ -809,7 +809,7 @@ window.VN = {
      "bg": "img/n16_rehab_vertical.webp"
     },
     {
-     "tx": "At the sixth second my legs buckled, and they eased me back down.",
+     "tx": "On the sixth second my legs buckled, and they eased me back down.",
      "fx": "off",
      "bg": "img/n16_rehab_vertical.webp"
     },
@@ -850,7 +850,7 @@ window.VN = {
      "bg": "img/n16g_uzi.webp"
     },
     {
-     "tx": "I lay there counting: November, December, January. All this time, a separate life of its own had been going on inside me, and nobody had noticed.",
+     "tx": "I lay there counting: November, December, January. All this time, a separate life had been going on inside me, and nobody had noticed.",
      "fx": "off",
      "bg": "img/n16h_rehab_count.webp"
     },
@@ -875,7 +875,7 @@ window.VN = {
      "bg": "img/n07_hospital_parents.webp"
     },
     {
-     "tx": "“What will you name him?” the woman asked. “Arkady,” I said. It was the only thing I said the entire conversation.",
+     "tx": "“What will you name him?” the woman asked. “Arkady,” I said. It was the only thing I said during the entire conversation.",
      "fx": "off",
      "bg": "img/n07_hospital_parents.webp"
     },
@@ -905,7 +905,7 @@ window.VN = {
      "bg": "img/n08_hospital_mandarins.webp"
     },
     {
-     "tx": "After neurology I wasn’t discharged home, but to a sanatorium—to recover from a severe wound and a coma.",
+     "tx": "After the neurology ward I wasn’t discharged home, but to a sanatorium—to recover from a severe wound and a coma.",
      "fx": "off",
      "bg": "img/n18_sanatorium.webp"
     },
@@ -955,7 +955,7 @@ window.VN = {
      "bg": "img/n26_tea_parents.webp"
     },
     {
-     "tx": "Three months of correspondence courses. And a modem: I discovered the internet right around then and stayed up on it at night while my son slept—everything was already spelled out on the accounting forums, you just had to ask and do it.",
+     "tx": "Three months of correspondence courses. And a modem: I discovered the internet right around then and stayed up late with it while my son slept—everything was already spelled out on the accounting forums, you just had to ask and do it.",
      "fx": "off",
      "bg": "img/n17_computer.webp"
     },
@@ -990,12 +990,12 @@ window.VN = {
      "bg": "img/n23a_shestyorka_wash.webp"
     },
     {
-     "tx": "About three years later another car appeared, a big Japanese one. On the rear window there was a yellow diamond with two little figures—“Baby on Board.” Kostya drove my son and me out to the dacha, and his driving was so steady that I fell asleep in the back seat: for the first time in years, I didn’t have to watch the road.",
+     "tx": "About three years later another car appeared, a big Japanese one. On the rear window was a yellow diamond with two little figures—“Baby on Board.” Kostya drove my son and me out to the dacha, and his driving was so steady that I fell asleep in the back seat: for the first time in years, I didn’t have to watch the road.",
      "fx": "off",
      "bg": "img/n23b_dacha_tlc.webp"
     },
     {
-     "tx": "I got my license too. Not out of any love for cars, just so I could get everywhere on my own without waiting on anyone. I bought a gray Peugeot—small, boring, the kind women buy when they don’t want to think about their car. I parked poorly, drove slowly, and was glad of it.",
+     "tx": "I got my license too. Not out of any love for cars, just so I could get around on my own without waiting on anyone. I bought a gray Peugeot—small, boring, the kind women buy when they don’t want to think about their car. I parked poorly, drove slowly, and was glad of it.",
      "fx": "off",
      "bg": "img/n24_sveta_peugeot.webp"
     },
@@ -1010,7 +1010,7 @@ window.VN = {
      "bg": "img/n21_syn_vzroslyy.webp"
     },
     {
-     "tx": "Where, I had always known: Mom, my room, the table by the window, the cup on the table. Why, I found out in mid-July, when he cried out before I even had time to be afraid.",
+     "tx": "I had always known where: Mom, my room, the table by the window, the cup on the table. I found out why in mid-July, when he cried out before I even had time to be afraid.",
      "fx": "off",
      "bg": "img/n21_syn_vzroslyy.webp"
     },
@@ -1053,7 +1053,7 @@ window.VN = {
      "tx": "The funerals were in late November, with snow already on the ground. Both on the same day."
     },
     {
-     "tx": "The graves ended up side by side. His parents and her Mom decided it that way, and there was no one to argue with them."
+     "tx": "The graves ended up side by side. His parents and her Mom decided that, and there was no one to argue with them."
     },
     {
      "tx": "Not many people came. Olya and I stood a little to one side, hand in hand, and no one tried to part us."
@@ -1065,7 +1065,7 @@ window.VN = {
      "tx": "His parents came just that once and left before everyone else. They knew more about her than we did: he had had time to tell them."
     },
     {
-     "tx": "Then came the search. Not at our place—at hers: Sveta’s room was turned upside down, drawers pulled out, bedding stripped, books, notebooks, and scattered hairpins on the floor.",
+     "tx": "Then came the search. Not at our place—at hers: Sveta’s room was turned upside down, drawers pulled out, bedding stripped, books, notebooks, and hairpins scattered on the floor.",
      "bg": "img/n11_svetina_room.webp"
     },
     {
@@ -1101,7 +1101,7 @@ window.VN = {
      "bg": "img/n11_daughter.webp"
     },
     {
-     "tx": "I had a big new car. I parked it outside the entrance, neither worrying over it nor taking any pride in it: just a thing to get around in.",
+     "tx": "I had a big new car. I parked it outside the entrance, neither worrying about it nor taking any pride in it: just a thing to get around in.",
      "bg": "img/n11_daughter.webp"
     },
     {
@@ -1117,7 +1117,7 @@ window.VN = {
      "bg": "img/n12b_daughter_shovels.webp"
     },
     {
-     "tx": "Two stones stand side by side. On one, lettered in gold: “Arkady, 06.08.1965—12.11.1996.” On the other, a large gold “S” followed by small letters, “veta,” and in spring you can see the whole thing: you can only make out the name if you already know what it says. That was how her Mom wanted it: “Let it just be Sveta.”",
+     "tx": "Two stones stand side by side. On one, lettered in gold: “Arkady, 06.08.1965—12.11.1996.” On the other, a large gold “S” followed by small letters, “veta,” and in spring you can see the whole of it: you can only make out the name if you already know what it says. That was how her Mom wanted it: “Let it just be Sveta.”",
      "bg": "img/n12b_daughter_shovels.webp"
     },
     {
@@ -1133,7 +1133,7 @@ window.VN = {
      "bg": "img/n12_grave.webp"
     },
     {
-     "tx": "She died at eighteen, before she’d made a single mistake you have to pay for. It fell to me to keep living—and for half those years, I’ve already paid my dues.",
+     "tx": "She died at eighteen, before she’d made a single mistake you have to pay for. It fell to me to keep living—and I have already paid my dues for half of those years.",
      "bg": "img/n12_grave.webp"
     },
     {
@@ -1154,5 +1154,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "",
  "qrNote": "",
- "ver": 1936420696
+ "ver": 1390413890
 };

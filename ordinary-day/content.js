@@ -184,7 +184,7 @@ window.VN = {
      "tx": "Eight in the morning. The alarm clock on the pillow was rattling as if it were getting paid for it."
     },
     {
-     "tx": "Sveta groped for it without opening her eyes and pressed the button. The silence turned almost delicious."
+     "tx": "Sveta groped for it without opening her eyes and pressed the button. The silence that followed was almost delicious."
     },
     {
      "tx": "Outside the window—a gray October morning and nine-storey panel blocks, wet from the night’s rain. The poplar under the window still held its yellow leaves, and somewhere behind the building they were burning leaves: the smoke hung in the air in layers.",
@@ -195,7 +195,7 @@ window.VN = {
      "bg": "img/f01_room_stand.webp"
     },
     {
-     "tx": "An apartment like any other: a nine-storey panel block, a courtyard like any courtyard, a poplar under the window. Yet the university wasn’t a local one. The history faculty, where you don’t just get in from a courtyard like that.",
+     "tx": "An apartment like any other: a nine-storey panel block, a courtyard like any courtyard, a poplar under the window. Yet the university wasn’t a local one. The history faculty—you don’t just get in there from a courtyard like that.",
      "bg": "img/f01_room_stand.webp"
     },
     {
@@ -258,7 +258,7 @@ window.VN = {
      "bg": "img/f01_yard_walk.webp"
     },
     {
-     "tx": "The university was six stops away by trolleybus. Fifteen minutes, assuming there was no traffic. First class was at half past nine, so she was leaving with time to spare.",
+     "tx": "The university was six stops away by trolleybus. Fifteen minutes, assuming there was no traffic. First class was at half past nine, so she had time to spare.",
      "bg": "img/f01_yard_walk.webp"
     },
     {
@@ -266,11 +266,11 @@ window.VN = {
      "bg": "img/f03a_tram_salon_morning.webp"
     },
     {
-     "tx": "She punched her ticket in the ticket punch—it clicked as if stamping the whole day.",
+     "tx": "She punched her ticket in the ticket punch—it clicked as if it were stamping the whole day.",
      "bg": "img/f03a_tram_salon_morning.webp"
     },
     {
-     "tx": "Outside the window, shop windows, kiosks, bare trees, and black, sodden leaves under the wheels drifted past.",
+     "tx": "Outside the window drifted shop windows, kiosks, bare trees, and black, sodden leaves under the wheels.",
      "bg": "img/f03a_tram_salon_morning.webp"
     },
     {
@@ -497,7 +497,7 @@ window.VN = {
      "tx": "The apartment was quiet and overly warm. A single lamp burned in the front hall; his tie hung over the back of a chair."
     },
     {
-     "tx": "Sveta set the envelope on the hall stand, hung her jacket on a spare hook—neatly, the way she did at home—and placed her bag on the floor beside the stand. She lined her boots up neatly next to it."
+     "tx": "Sveta set the envelope on the hall stand, hung her jacket on a spare hook—neatly, as she did at home—and placed her bag on the floor beside the stand. She lined her boots up neatly next to it."
     },
     {
      "tx": "The door closed behind them at half past six. The lock clicked—softly, as if out of politeness."
@@ -541,7 +541,7 @@ window.VN = {
      "tx": "“It’s like this every evening,” he said, and switched off the radio."
     },
     {
-     "tx": "Sveta watched the dashboard clock: twenty to nine, then ten to. The envelope sat in her jacket pocket, digging into her as she sat."
+     "tx": "Sveta watched the dashboard clock: twenty to nine, then ten to. The envelope sat in her jacket pocket, digging into her side as she sat."
     },
     {
      "tx": "At five to nine the car pulled up by her entrance. He didn’t get out—just watched her walk along the wet sidewalk."
@@ -594,5 +594,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "",
  "qrNote": "",
- "ver": 2054076643
+ "ver": 2351800586
 };

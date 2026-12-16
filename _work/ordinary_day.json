@@ -813,7 +813,7 @@
    "id": 2,
    "kind": "text",
    "ru": "Света нашарила его рукой, не открывая глаз, и нажала кнопку. Тишина стала почти вкусной.",
-   "en": "Sveta groped for it without opening her eyes and pressed the button. The silence turned almost delicious."
+   "en": "Sveta groped for it without opening her eyes and pressed the button. The silence that followed was almost delicious."
   },
   {
    "id": 3,
@@ -831,7 +831,7 @@
    "id": 5,
    "kind": "text",
    "ru": "Квартира как квартира: панельная девятиэтажка, двор как двор, тополь под окном. А университет — не районный. Исторический факультет, куда из такого двора просто так не попадают.",
-   "en": "An apartment like any other: a nine-storey panel block, a courtyard like any courtyard, a poplar under the window. Yet the university wasn't a local one. The history faculty, where you don't just get in from a courtyard like that."
+   "en": "An apartment like any other: a nine-storey panel block, a courtyard like any courtyard, a poplar under the window. Yet the university wasn't a local one. The history faculty—you don't just get in there from a courtyard like that."
   },
   {
    "id": 6,
@@ -921,7 +921,7 @@
    "id": 20,
    "kind": "text",
    "ru": "До университета — троллейбус, шесть остановок. Минут пятнадцать, и это если не стоять в пробке. Первая пара в половине десятого, так что выходила она с запасом.",
-   "en": "The university was six stops away by trolleybus. Fifteen minutes, assuming there was no traffic. First class was at half past nine, so she was leaving with time to spare."
+   "en": "The university was six stops away by trolleybus. Fifteen minutes, assuming there was no traffic. First class was at half past nine, so she had time to spare."
   },
   {
    "id": 21,
@@ -933,13 +933,13 @@
    "id": 22,
    "kind": "text",
    "ru": "Талон она пробила в компостере — тот щёлкнул так, будто поставил печать на весь день.",
-   "en": "She punched her ticket in the ticket punch—it clicked as if stamping the whole day."
+   "en": "She punched her ticket in the ticket punch—it clicked as if it were stamping the whole day."
   },
   {
    "id": 23,
    "kind": "text",
    "ru": "За окном поплыли витрины, ларьки, голые деревья, чёрная размокшая листва под колёсами.",
-   "en": "Outside the window, shop windows, kiosks, bare trees, and black, sodden leaves under the wheels drifted past."
+   "en": "Outside the window drifted shop windows, kiosks, bare trees, and black, sodden leaves under the wheels."
   },
   {
    "id": 24,
@@ -1239,7 +1239,7 @@
    "id": 73,
    "kind": "text",
    "ru": "Он накрыл её руку своей и не убрал до самого двора. Она не отняла.",
-   "en": "He laid his hand over hers and kept it there all the way to the courtyard. She didn't pull away."
+   "en": "He laid his hand over hers and kept it there all the way to the courtyard. She didn’t pull away."
   },
   {
    "id": 74,
@@ -1263,7 +1263,7 @@
    "id": 77,
    "kind": "text",
    "ru": "Света положила конверт на тумбочку, повесила куртку на свободный крючок — аккуратно, как дома — и поставила сумку на пол у тумбочки. Сапоги поставила ровно, рядом.",
-   "en": "Sveta set the envelope on the hall stand, hung her jacket on a spare hook—neatly, the way she did at home—and placed her bag on the floor beside the stand. She lined her boots up neatly next to it."
+   "en": "Sveta set the envelope on the hall stand, hung her jacket on a spare hook—neatly, as she did at home—and placed her bag on the floor beside the stand. She lined her boots up neatly next to it."
   },
   {
    "id": 78,
@@ -1323,19 +1323,19 @@
    "id": 87,
    "kind": "text",
    "ru": "«Так каждый вечер», — сказал он и выключил радио.",
-   "en": "“It's like this every evening,” he said, and switched off the radio."
+   "en": "“It’s like this every evening,” he said, and switched off the radio."
   },
   {
    "id": 88,
    "kind": "text",
    "ru": "Света смотрела на часы на панели: без двадцати девять, потом без десяти. Конверт лежал в кармане куртки и мешал сидеть.",
-   "en": "Sveta watched the dashboard clock: twenty to nine, then ten to. The envelope sat in her jacket pocket, digging into her as she sat."
+   "en": "Sveta watched the dashboard clock: twenty to nine, then ten to. The envelope sat in her jacket pocket, digging into her side as she sat."
   },
   {
    "id": 89,
    "kind": "text",
    "ru": "Без пяти девять машина остановилась у её подъезда. Он не вышел — только смотрел, как она идёт по мокрому тротуару.",
-   "en": "At five to nine the car pulled up by her entrance. He didn't get out—just watched her walk along the wet sidewalk."
+   "en": "At five to nine the car pulled up by her entrance. He didn’t get out—just watched her walk along the wet sidewalk."
   },
   {
    "id": 90,
@@ -1410,7 +1410,7 @@
    "en": "At eleven she went to bed. Through the wall, Mom turned off the television, and in the sudden quiet she could hear someone down in the courtyard stubbornly trying to start an old Lada."
   }
  ],
- "cost": 6.9226,
+ "cost": 11.5673,
  "log": [
   {
    "step": "translate",
@@ -1424,6 +1424,14 @@
    "cost": 2.8442,
    "items": 102,
    "changed": 82
+  },
+  {
+   "step": "taste",
+   "model": "anthropic/claude-opus-4.8",
+   "cost": 4.6447,
+   "items": 102,
+   "changed": 16,
+   "applied": 10
   }
  ]
 }

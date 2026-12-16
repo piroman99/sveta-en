@@ -14,7 +14,7 @@ Half past eleven. The vent window had stood open all night, and the room was col
 
 On the desk lay her lecture notes, a cup left from yesterday’s tea, and two cassettes. Across the cases, in someone else’s hand, in large blue ballpoint letters: “Nautilus” and “Chizh.” The tapes had been dubbed off someone else’s deck, and she knew the handwriting.
 
-Kostya lived in the next entrance over and was a year older—the only advantage he had. He had been after her since spring: meeting her at the trolleybus after class and walking her to her entrance, bringing her tapes. Since sixteen he had picked up work in a friend’s garage—his hands were always black, no matter how hard he scrubbed them—and everything he earned went into his father’s old Lada: first it needed a muffler, then tires. He was only let have the car itself on Sundays.
+Kostya lived in the next entrance over and was a year older—the only advantage he had. He had been after her since spring: meeting her at the trolleybus after class and walking her to her entrance, bringing her tapes. Since sixteen he had picked up work in a friend’s garage—his hands were always black, no matter how hard he scrubbed them—and everything he earned went into his father’s old Lada: first it needed a muffler, then tires. He was only allowed the car itself on Sundays.
 
 @bg k00b_kitchen
 In the kitchen Mom was drinking tea and listening to Mayak. “You could at least get up like a human being,” she said without malice. “It’s my day off.” “Exactly.” For Kostya, Mom had a single phrase, always the same: “the locksmith’s son from the third floor.” There was no need to go on—everything had already been said, just never spoken aloud.
@@ -30,7 +30,7 @@ On Sunday he was given his father’s old Lada, and he drove carefully, both han
 There was enough money for the movies and for McDonald’s. At the movies she rested her head on his shoulder—only because the seat was uncomfortable—and he barely dared breathe until the credits rolled.
 
 @bg k02c_cash
-At the counter he counted out small change while she looked away, at a poster of the clown, pretending to study the menu. She said, “Let me.” He said, “I’ve got it.” The change fell short of two larges.
+At the counter he counted out small change while she looked away, at a poster of the clown, pretending to study the menu. She said, “Let me.” He said, “I’ve got it.” The change fell short of two large fries.
 
 She had more in her bag than he had in his pocket. She kept quiet—not out of stinginess, but because she didn’t know how to say it without hurting his pride.
 
@@ -54,7 +54,7 @@ Arkady sat at the corner table. He always left the envelope on the table, never 
 Just past six she got into the black Mercedes, and the car didn’t head toward home.
 
 @bg f06_flat_door
-A rented apartment, someone else’s: heavy curtains, level parquet, not a single photograph on the walls.
+A rented apartment, someone else’s: heavy curtains, smooth parquet, not a single photograph on the walls.
 
 @bg f06_flat_dark
 The door clicked shut. The light stayed on in the hall, and a tie lay across the chair.
@@ -66,7 +66,7 @@ A rumpled bed, one shoe on the floor, a watch on the nightstand.
 The same Mercedes took her back.
 
 @bg k03_yard_merc_night
-The car pulled up to the curb, engine idling. Kostya had been standing outside the entrance for half an hour already: he’d come for no reason, a cassette labeled in his handwriting in his pocket. He stepped back into the shadow by the dumpsters.
+The car pulled up to the curb, engine idling. Kostya had already been standing outside the entrance for half an hour: he’d come for no reason, a cassette labeled in his own handwriting in his pocket. He stepped back into the shadow by the dumpsters.
 
 She got out first, unhurried, adjusting her jacket. The man in the overcoat walked around the car and held her door—not because it was heavy, but because that was how things were done in his world. A watch with a metal band caught the light.
 
@@ -74,7 +74,7 @@ He tried to call out, but his throat closed up. The car pulled away. The cassett
 
 # node: skameyka | The Bench | k05a_bench_shoulder
 @music buden
-He stood there a little longer, stepped out from behind the dumpsters, and sat down on the bench first.
+He stood there a little longer, stepped out from behind the dumpsters, and was the first to sit down on the bench.
 
 “What’s up with you?” “Nothing. Just sitting.” She sat down beside him as if doing him a favor.
 
@@ -101,7 +101,7 @@ He waited for her to start explaining, to say it had happened by accident, that 
 
 “What if I get sick?” she said more quietly. “Who’s going to count that small change then?”
 
-“I don’t even have a corner of my own. And there isn’t one in sight. I can’t even get a kitten—Mom wouldn’t allow it.” “So what?” “So everything, Kostya. There’s nothing good about it.”
+“I don’t even have a corner of my own. And there isn’t one in sight. I can’t even get a kitten—Mom wouldn’t allow it.” “So what?” “That’s just it, Kostya. There’s nothing good about it.”
 
 @bg k05e_bench_face
 “I’m in the history faculty. You don’t make much money in history these days. Alas.” She said it almost brightly, which made the whole thing unbearable.

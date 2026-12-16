@@ -147,7 +147,7 @@ window.VN = {
      "tx": "On the desk lay her lecture notes, a cup left from yesterday’s tea, and two cassettes. Across the cases, in someone else’s hand, in large blue ballpoint letters: “Nautilus” and “Chizh.” The tapes had been dubbed off someone else’s deck, and she knew the handwriting."
     },
     {
-     "tx": "Kostya lived in the next entrance over and was a year older—the only advantage he had. He had been after her since spring: meeting her at the trolleybus after class and walking her to her entrance, bringing her tapes. Since sixteen he had picked up work in a friend’s garage—his hands were always black, no matter how hard he scrubbed them—and everything he earned went into his father’s old Lada: first it needed a muffler, then tires. He was only let have the car itself on Sundays."
+     "tx": "Kostya lived in the next entrance over and was a year older—the only advantage he had. He had been after her since spring: meeting her at the trolleybus after class and walking her to her entrance, bringing her tapes. Since sixteen he had picked up work in a friend’s garage—his hands were always black, no matter how hard he scrubbed them—and everything he earned went into his father’s old Lada: first it needed a muffler, then tires. He was only allowed the car itself on Sundays."
     },
     {
      "tx": "In the kitchen Mom was drinking tea and listening to Mayak. “You could at least get up like a human being,” she said without malice. “It’s my day off.” “Exactly.” For Kostya, Mom had a single phrase, always the same: “the locksmith’s son from the third floor.” There was no need to go on—everything had already been said, just never spoken aloud.",
@@ -175,7 +175,7 @@ window.VN = {
      "bg": "img/k02b_cinema.webp"
     },
     {
-     "tx": "At the counter he counted out small change while she looked away, at a poster of the clown, pretending to study the menu. She said, “Let me.” He said, “I’ve got it.” The change fell short of two larges.",
+     "tx": "At the counter he counted out small change while she looked away, at a poster of the clown, pretending to study the menu. She said, “Let me.” He said, “I’ve got it.” The change fell short of two large fries.",
      "bg": "img/k02c_cash.webp"
     },
     {
@@ -216,7 +216,7 @@ window.VN = {
      "bg": "img/f06_club_merc.webp"
     },
     {
-     "tx": "A rented apartment, someone else’s: heavy curtains, level parquet, not a single photograph on the walls.",
+     "tx": "A rented apartment, someone else’s: heavy curtains, smooth parquet, not a single photograph on the walls.",
      "bg": "img/f06_flat_door.webp"
     },
     {
@@ -232,7 +232,7 @@ window.VN = {
      "bg": "img/f06_car_night2.webp"
     },
     {
-     "tx": "The car pulled up to the curb, engine idling. Kostya had been standing outside the entrance for half an hour already: he’d come for no reason, a cassette labeled in his handwriting in his pocket. He stepped back into the shadow by the dumpsters.",
+     "tx": "The car pulled up to the curb, engine idling. Kostya had already been standing outside the entrance for half an hour: he’d come for no reason, a cassette labeled in his own handwriting in his pocket. He stepped back into the shadow by the dumpsters.",
      "bg": "img/k03_yard_merc_night.webp"
     },
     {
@@ -253,7 +253,7 @@ window.VN = {
    "bg": "img/k05a_bench_shoulder.webp",
    "pages": [
     {
-     "tx": "He stood there a little longer, stepped out from behind the dumpsters, and sat down on the bench first."
+     "tx": "He stood there a little longer, stepped out from behind the dumpsters, and was the first to sit down on the bench."
     },
     {
      "tx": "“What’s up with you?” “Nothing. Just sitting.” She sat down beside him as if doing him a favor."
@@ -294,7 +294,7 @@ window.VN = {
      "bg": "img/k05a_bench_shoulder.webp"
     },
     {
-     "tx": "“I don’t even have a corner of my own. And there isn’t one in sight. I can’t even get a kitten—Mom wouldn’t allow it.” “So what?” “So everything, Kostya. There’s nothing good about it.”",
+     "tx": "“I don’t even have a corner of my own. And there isn’t one in sight. I can’t even get a kitten—Mom wouldn’t allow it.” “So what?” “That’s just it, Kostya. There’s nothing good about it.”",
      "bg": "img/k05a_bench_shoulder.webp"
     },
     {
@@ -364,5 +364,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "",
  "qrNote": "",
- "ver": 4176865474
+ "ver": 2116236789
 };

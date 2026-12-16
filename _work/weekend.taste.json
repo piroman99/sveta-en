@@ -1,0 +1,50 @@
+{
+ "story": "weekend",
+ "model": "anthropic/claude-opus-4.8",
+ "cost": 3.8772,
+ "items": 52,
+ "changed": [
+  {
+   "id": 4,
+   "kind": "text",
+   "before": "Kostya lived in the next entrance over and was a year older—the only advantage he had. He had been after her since spring: meeting her at the trolleybus after class and walking her to her entrance, bringing her tapes. Since sixteen he had picked up work in a friend’s garage—his hands were always black, no matter how hard he scrubbed them—and everything he earned went into his father’s old Lada: first it needed a muffler, then tires. He was only let have the car itself on Sundays.",
+   "after": "Kostya lived in the next entrance over and was a year older—the only advantage he had. He had been after her since spring: meeting her at the trolleybus after class and walking her to her entrance, bringing her tapes. Since sixteen he had picked up work in a friend’s garage—his hands were always black, no matter how hard he scrubbed them—and everything he earned went into his father’s old Lada: first it needed a muffler, then tires. He was only allowed the car itself on Sundays."
+  },
+  {
+   "id": 10,
+   "kind": "text",
+   "before": "At the counter he counted out small change while she looked away, at a poster of the clown, pretending to study the menu. She said, “Let me.” He said, “I’ve got it.” The change fell short of two larges.",
+   "after": "At the counter he counted out small change while she looked away, at a poster of the clown, pretending to study the menu. She said, “Let me.” He said, “I’ve got it.” The change fell short of two large fries."
+  },
+  {
+   "id": 19,
+   "kind": "text",
+   "before": "A rented apartment, someone else’s: heavy curtains, level parquet, not a single photograph on the walls.",
+   "after": "A rented apartment, someone else’s: heavy curtains, smooth parquet, not a single photograph on the walls."
+  },
+  {
+   "id": 23,
+   "kind": "text",
+   "before": "The car pulled up to the curb, engine idling. Kostya had been standing outside the entrance for half an hour already: he’d come for no reason, a cassette labeled in his handwriting in his pocket. He stepped back into the shadow by the dumpsters.",
+   "after": "The car pulled up to the curb, engine idling. Kostya had already been standing outside the entrance for half an hour: he’d come for no reason, a cassette labeled in his own handwriting in his pocket. He stepped back into the shadow by the dumpsters."
+  },
+  {
+   "id": 27,
+   "kind": "text",
+   "before": "He stood there a little longer, stepped out from behind the dumpsters, and sat down on the bench first.",
+   "after": "He stood there a little longer, stepped out from behind the dumpsters, and was the first to sit down on the bench."
+  },
+  {
+   "id": 38,
+   "kind": "text",
+   "before": "“I don’t even have a corner of my own. And there isn’t one in sight. I can’t even get a kitten—Mom wouldn’t allow it.” “So what?” “So everything, Kostya. There’s nothing good about it.”",
+   "after": "“I don’t even have a corner of my own. And there isn’t one in sight. I can’t even get a kitten—Mom wouldn’t allow it.” “So what?” “So that’s everything, Kostya. There’s nothing good about it.”"
+  },
+  {
+   "id": 44,
+   "kind": "text",
+   "before": "On Wednesday morning she rode to class thinking she hadn’t decided anything. Outside the windows they were burning leaves; inside the trolleybus it smelled of wet wool coats. She had plenty of money: her stipend, what Mom gave her, and the envelopes she didn’t spend, tucking them away instead in an old tea tin.",
+   "after": "On Wednesday morning she rode to class thinking she hadn’t decided anything. Outside the windows they were burning leaves; inside the trolleybus it smelled of wet wool coats. She had plenty of money: her stipend, what Mom gave her, and the envelopes she didn’t spend, tucking them away in an old tea tin instead."
+  }
+ ]
+}

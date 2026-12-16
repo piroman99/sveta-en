@@ -1,0 +1,104 @@
+{
+ "story": "ordinary_day",
+ "model": "anthropic/claude-opus-4.8",
+ "cost": 4.6447,
+ "items": 102,
+ "changed": [
+  {
+   "id": 1,
+   "kind": "text",
+   "before": "Eight in the morning. The alarm clock on the pillow was rattling as if it were being paid to.",
+   "after": "Eight in the morning. The alarm clock on the pillow was rattling as if it were being paid to do it."
+  },
+  {
+   "id": 2,
+   "kind": "text",
+   "before": "Sveta groped for it without opening her eyes and pressed the button. The silence turned almost delicious.",
+   "after": "Sveta groped for it without opening her eyes and pressed the button. The silence that followed was almost delicious."
+  },
+  {
+   "id": 5,
+   "kind": "text",
+   "before": "An apartment like any other: a nine-storey panel block, a courtyard like any courtyard, a poplar under the window. Yet the university wasn't a local one. The history faculty, where you don't just get in from a courtyard like that.",
+   "after": "An apartment like any other: a nine-storey panel block, a courtyard like any courtyard, a poplar under the window. Yet the university wasn't a local one. The history faculty—you don't just get in there from a courtyard like that."
+  },
+  {
+   "id": 11,
+   "kind": "text",
+   "before": "The kitchen smelled of semolina porridge and slightly scorched milk. Mom had already left: on the table lay a note, pinning down a fifty-ruble note.",
+   "after": "The kitchen smelled of semolina porridge and slightly scorched milk. Mom had already left: on the table lay a note, held down by a fifty-ruble note."
+  },
+  {
+   "id": 20,
+   "kind": "text",
+   "before": "The university was six stops away by trolleybus. Fifteen minutes, assuming there was no traffic. First class was at half past nine, so she was leaving with time to spare.",
+   "after": "The university was six stops away by trolleybus. Fifteen minutes, assuming there was no traffic. First class was at half past nine, so she had time to spare."
+  },
+  {
+   "id": 22,
+   "kind": "text",
+   "before": "She punched her ticket in the ticket punch—it clicked as if stamping the whole day.",
+   "after": "She punched her ticket in the ticket punch—it clicked as if it were stamping the whole day."
+  },
+  {
+   "id": 23,
+   "kind": "text",
+   "before": "Outside the window, shop windows, kiosks, bare trees, and black, sodden leaves under the wheels drifted past.",
+   "after": "Outside the window drifted shop windows, kiosks, bare trees, and black, sodden leaves under the wheels."
+  },
+  {
+   "id": 46,
+   "kind": "text",
+   "before": "To get to the club took a trolleybus and a shortcut through a courtyard. Boots on her feet, bag on her shoulder, and a plastic bag in her hand with a change of shoes: no boots allowed on the floor.",
+   "after": "Getting to the club took a trolleybus and a shortcut through a courtyard. Boots on her feet, bag on her shoulder, and a plastic bag in her hand with a change of shoes: no boots allowed on the floor."
+  },
+  {
+   "id": 69,
+   "kind": "text",
+   "before": "Inside, the car smelled of leather and someone else's cologne. The wipers swept the water clear, the headlights picked out the wet asphalt, shop windows drifted backward.",
+   "after": "Inside, the car smelled of leather and someone else’s cologne. The wipers swept the water clear, the headlights picked out the wet asphalt, shop windows drifted backward."
+  },
+  {
+   "id": 73,
+   "kind": "text",
+   "before": "He laid his hand over hers and kept it there all the way to the courtyard. She didn't pull away.",
+   "after": "He laid his hand over hers and kept it there all the way to the courtyard. She didn’t pull away."
+  },
+  {
+   "id": 77,
+   "kind": "text",
+   "before": "Sveta set the envelope on the hall stand, hung her jacket on a spare hook—neatly, the way she did at home—and placed her bag on the floor beside the stand. She lined her boots up neatly next to it.",
+   "after": "Sveta set the envelope on the hall stand, hung her jacket on a spare hook—neatly, as she did at home—and placed her bag on the floor beside the stand. She lined her boots up neatly next to it."
+  },
+  {
+   "id": 87,
+   "kind": "text",
+   "before": "“It's like this every evening,” he said, and switched off the radio.",
+   "after": "“It’s like this every evening,” he said, and switched off the radio."
+  },
+  {
+   "id": 88,
+   "kind": "text",
+   "before": "Sveta watched the dashboard clock: twenty to nine, then ten to. The envelope sat in her jacket pocket, digging into her as she sat.",
+   "after": "Sveta watched the dashboard clock: twenty to nine, then ten to. The envelope sat in her jacket pocket, digging into her side as she sat."
+  },
+  {
+   "id": 89,
+   "kind": "text",
+   "before": "At five to nine the car pulled up by her entrance. He didn't get out—just watched her walk along the wet sidewalk.",
+   "after": "At five to nine the car pulled up by her entrance. He didn’t get out—just watched her walk along the wet sidewalk."
+  },
+  {
+   "id": 92,
+   "kind": "text",
+   "before": "At nine sharp Sveta unlocked the door with her own key—quietly, the way she had learned to in two months. Outside the window an enginecoughed and pulled away.",
+   "after": "At nine sharp Sveta unlocked the door with her own key—quietly, the way she had learned to in two months. Outside the window an engine coughed and pulled away."
+  },
+  {
+   "id": 94,
+   "kind": "text",
+   "before": "She was wearing a bathrobe, yet the paper she held wasn’t the local rag, it was Izvestia, and she read it with the same expression she wore when signing documents at the office.",
+   "after": "She was wearing a bathrobe, yet the paper she held wasn’t the local rag but Izvestia, and she read it with the same expression she wore when signing documents at the office."
+  }
+ ]
+}

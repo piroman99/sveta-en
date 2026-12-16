@@ -516,7 +516,7 @@
    "id": 4,
    "kind": "text",
    "ru": "Костя жил в соседнем подъезде и был на год старше — единственное преимущество, которое у него было. Он добивался её с весны: встречал у троллейбуса после пар и шёл с ней до подъезда, приносил кассеты. С шестнадцати подрабатывал в гараже у знакомого — руки всегда чёрные, как ни отмывай, — и всё, что зарабатывал, уходило в отцовскую «шестёрку»: она просила то глушитель, то резину. Саму машину ему давали только по воскресеньям.",
-   "en": "Kostya lived in the next entrance over and was a year older—the only advantage he had. He had been after her since spring: meeting her at the trolleybus after class and walking her to her entrance, bringing her tapes. Since sixteen he had picked up work in a friend’s garage—his hands were always black, no matter how hard he scrubbed them—and everything he earned went into his father’s old Lada: first it needed a muffler, then tires. He was only let have the car itself on Sundays."
+   "en": "Kostya lived in the next entrance over and was a year older—the only advantage he had. He had been after her since spring: meeting her at the trolleybus after class and walking her to her entrance, bringing her tapes. Since sixteen he had picked up work in a friend’s garage—his hands were always black, no matter how hard he scrubbed them—and everything he earned went into his father’s old Lada: first it needed a muffler, then tires. He was only allowed the car itself on Sundays."
   },
   {
    "id": 5,
@@ -552,7 +552,7 @@
    "id": 10,
    "kind": "text",
    "ru": "У кассы он считал мелочь, а она смотрела в сторону, на плакат с клоуном, и делала вид, что изучает меню. Она сказала: «Давай я». Он сказал: «У меня есть». Мелочи не хватило на два больших.",
-   "en": "At the counter he counted out small change while she looked away, at a poster of the clown, pretending to study the menu. She said, “Let me.” He said, “I’ve got it.” The change fell short of two larges."
+   "en": "At the counter he counted out small change while she looked away, at a poster of the clown, pretending to study the menu. She said, “Let me.” He said, “I’ve got it.” The change fell short of two large fries."
   },
   {
    "id": 11,
@@ -606,7 +606,7 @@
    "id": 19,
    "kind": "text",
    "ru": "Квартира снятая, чужая: тяжёлые шторы, ровный паркет, ни одной фотографии на стенах.",
-   "en": "A rented apartment, someone else’s: heavy curtains, level parquet, not a single photograph on the walls."
+   "en": "A rented apartment, someone else’s: heavy curtains, smooth parquet, not a single photograph on the walls."
   },
   {
    "id": 20,
@@ -630,7 +630,7 @@
    "id": 23,
    "kind": "text",
    "ru": "Машина встала у бордюра, двигатель работал на холостых. Костя стоял у подъезда уже полчаса: пришёл без повода, в кармане лежала кассета, подписанная его почерком. Он шагнул назад, в тень у баков.",
-   "en": "The car pulled up to the curb, engine idling. Kostya had been standing outside the entrance for half an hour already: he’d come for no reason, a cassette labeled in his handwriting in his pocket. He stepped back into the shadow by the dumpsters."
+   "en": "The car pulled up to the curb, engine idling. Kostya had already been standing outside the entrance for half an hour: he’d come for no reason, a cassette labeled in his own handwriting in his pocket. He stepped back into the shadow by the dumpsters."
   },
   {
    "id": 24,
@@ -654,7 +654,7 @@
    "id": 27,
    "kind": "text",
    "ru": "Он постоял ещё немного, вышел из-за баков и сел на скамейку первым.",
-   "en": "He stood there a little longer, stepped out from behind the dumpsters, and sat down on the bench first."
+   "en": "He stood there a little longer, stepped out from behind the dumpsters, and was the first to sit down on the bench."
   },
   {
    "id": 28,
@@ -720,7 +720,7 @@
    "id": 38,
    "kind": "text",
    "ru": "«У меня нет даже своего собственного угла. И не предвидится. Не могу взять котёнка — мама будет против». — «Ну и что?» — «А то, Костя. Ничего хорошего».",
-   "en": "“I don’t even have a corner of my own. And there isn’t one in sight. I can’t even get a kitten—Mom wouldn’t allow it.” “So what?” “So everything, Kostya. There’s nothing good about it.”"
+   "en": "“I don’t even have a corner of my own. And there isn’t one in sight. I can’t even get a kitten—Mom wouldn’t allow it.” “So what?” “So that’s everything, Kostya. There’s nothing good about it.”"
   },
   {
    "id": 39,
@@ -801,7 +801,7 @@
    "en": "He didn’t ask about Tuesday. She didn’t bring it up. “Well, bye.” “Bye.” Both of them talked about nothing—and both knew perfectly well what they were keeping quiet about."
   }
  ],
- "cost": 5.1754,
+ "cost": 9.0526,
  "log": [
   {
    "step": "translate",
@@ -815,6 +815,14 @@
    "cost": 2.1974,
    "items": 52,
    "changed": 45
+  },
+  {
+   "step": "taste",
+   "model": "anthropic/claude-opus-4.8",
+   "cost": 3.8772,
+   "items": 52,
+   "changed": 7,
+   "applied": 6
   }
  ]
 }
