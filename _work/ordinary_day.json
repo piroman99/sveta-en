@@ -1,0 +1,1429 @@
+{
+ "story": "ordinary_day",
+ "src": "novella/sveta/assets/script.txt",
+ "title_ru": "Обычный день Светы",
+ "title_en": "An Ordinary Day of Sveta",
+ "blocks": [
+  {
+   "k": "raw",
+   "text": "# music: main | sveta_main.mp3"
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "utro",
+   "bg": "f01_room_morning",
+   "label": 0
+  },
+  {
+   "k": "text",
+   "item": 1
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 2
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f01_room_window"
+  },
+  {
+   "k": "text",
+   "item": 3
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f01_room_stand"
+  },
+  {
+   "k": "text",
+   "item": 4
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 5
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 6
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f01_room_morning"
+  },
+  {
+   "k": "text",
+   "item": 7
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 8
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 9
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "kuhnya",
+   "bg": "f02_kitchen_breakfast",
+   "label": 10
+  },
+  {
+   "k": "text",
+   "item": 11
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 12
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 13
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 14
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 15
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 16
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 17
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "doroga",
+   "bg": "f03a_tram_salon_morning",
+   "label": 18
+  },
+  {
+   "k": "raw",
+   "text": "@bg f01_yard_walk"
+  },
+  {
+   "k": "text",
+   "item": 19
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 20
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f03a_tram_salon_morning"
+  },
+  {
+   "k": "text",
+   "item": 21
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 22
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 23
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 24
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 25
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "lekciya",
+   "bg": "f03_lecture",
+   "label": 26
+  },
+  {
+   "k": "text",
+   "item": 27
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 28
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f03_lecture_back"
+  },
+  {
+   "k": "text",
+   "item": 29
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 30
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 31
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f03_lecture"
+  },
+  {
+   "k": "text",
+   "item": 32
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "koridor",
+   "bg": "f04_corridor",
+   "label": 33
+  },
+  {
+   "k": "text",
+   "item": 34
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 35
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 36
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 37
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 38
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 39
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f04_corridor_alone"
+  },
+  {
+   "k": "text",
+   "item": 40
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 41
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 42
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 43
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "vecher",
+   "bg": "f05_evening_stop",
+   "label": 44
+  },
+  {
+   "k": "text",
+   "item": 45
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 46
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 47
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f03a_tram_street"
+  },
+  {
+   "k": "text",
+   "item": 48
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f03a_tram_ride_evening"
+  },
+  {
+   "k": "text",
+   "item": 49
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f03a_tram_street_evening"
+  },
+  {
+   "k": "text",
+   "item": 50
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 51
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 52
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "klub",
+   "bg": "f06_club_door",
+   "label": 53
+  },
+  {
+   "k": "text",
+   "item": 54
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_club_back"
+  },
+  {
+   "k": "text",
+   "item": 55
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_club_hall"
+  },
+  {
+   "k": "text",
+   "item": 56
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_club_table"
+  },
+  {
+   "k": "text",
+   "item": 57
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 58
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 59
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 60
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_club_table_leave"
+  },
+  {
+   "k": "text",
+   "item": 61
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 62
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_club_hall"
+  },
+  {
+   "k": "text",
+   "item": 63
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 64
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 65
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_club_merc"
+  },
+  {
+   "k": "text",
+   "item": 66
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 67
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "mashina",
+   "bg": "f06_car_night",
+   "label": 68
+  },
+  {
+   "k": "text",
+   "item": 69
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 70
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 71
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 72
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 73
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 74
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "kvartira",
+   "bg": "f06_flat_door",
+   "label": 75
+  },
+  {
+   "k": "text",
+   "item": 76
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 77
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 78
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_flat_dark"
+  },
+  {
+   "k": "text",
+   "item": 79
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 80
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_flat_bed"
+  },
+  {
+   "k": "text",
+   "item": 81
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 82
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_flat_door"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_flat_door_late"
+  },
+  {
+   "k": "text",
+   "item": 83
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "doroga_dom",
+   "bg": "f06_car_night",
+   "label": 84
+  },
+  {
+   "k": "text",
+   "item": 85
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 86
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 87
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 88
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 89
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 90
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "dom",
+   "bg": "f07_home_hall",
+   "label": 91
+  },
+  {
+   "k": "text",
+   "item": 92
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 93
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 94
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 95
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 96
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 97
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 98
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 99
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 100
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 101
+  }
+ ],
+ "items": [
+  {
+   "id": 0,
+   "kind": "label",
+   "ru": "Утро",
+   "en": "Morning"
+  },
+  {
+   "id": 1,
+   "kind": "text",
+   "ru": "Восемь утра. Будильник на подушке трещит так, будто ему за это платят.",
+   "en": "Eight in the morning. The alarm clock on the pillow was rattling as if it were being paid to."
+  },
+  {
+   "id": 2,
+   "kind": "text",
+   "ru": "Света нашарила его рукой, не открывая глаз, и нажала кнопку. Тишина стала почти вкусной.",
+   "en": "Sveta groped for it without opening her eyes and pressed the button. The silence turned almost delicious."
+  },
+  {
+   "id": 3,
+   "kind": "text",
+   "ru": "За окном — серое октябрьское утро и панельные девятиэтажки, мокрые после ночного дождя. Тополь под окном ещё держал жёлтую листву, и где-то за домом жгли листья: дым стоял в воздухе слоями.",
+   "en": "Outside the window—a gray October morning and nine-storey panel blocks, wet from the night's rain. The poplar under the window still held its yellow leaves, and somewhere behind the building they were burning leaves: the smoke hung in the air in layers."
+  },
+  {
+   "id": 4,
+   "kind": "text",
+   "ru": "Ковёр на стене, сервант с хрусталём, телевизор «Рубин», который включается только с третьего щелчка.",
+   "en": "A carpet hung on the wall, a sideboard full of cut glass, a Rubin television set that only came on at the third click."
+  },
+  {
+   "id": 5,
+   "kind": "text",
+   "ru": "Квартира как квартира: панельная девятиэтажка, двор как двор, тополь под окном. А университет — не районный. Исторический факультет, куда из такого двора просто так не попадают.",
+   "en": "An apartment like any other: a nine-storey panel block, a courtyard like any courtyard, a poplar under the window. Yet the university wasn't a local one. The history faculty, where you don't just get in from a courtyard like that."
+  },
+  {
+   "id": 6,
+   "kind": "text",
+   "ru": "Мама работала в министерстве — в управлении железных дорог, — и один её звонок решал больше, чем у других родителей деньги. Света об этом старалась не думать.",
+   "en": "Mom worked at the ministry—in the railways department—and a single phone call from her settled more than other parents' money did. Sveta tried not to think about that."
+  },
+  {
+   "id": 7,
+   "kind": "text",
+   "ru": "Восемнадцать лет, первый курс, второй месяц самостоятельной жизни. Ну, почти самостоятельной.",
+   "en": "Eighteen years old, first year, the second month of living on her own. Well, almost on her own."
+  },
+  {
+   "id": 8,
+   "kind": "text",
+   "ru": "Света села на разложенном диване и потянулась. Вторник. Значит, сегодня утром — история, а вечером…",
+   "en": "Sveta sat up on the unfolded sofa and stretched. Tuesday. That meant history this morning, and in the evening…"
+  },
+  {
+   "id": 9,
+   "kind": "text",
+   "ru": "Она не стала додумывать. Просто встала и пошла умываться.",
+   "en": "She didn't let herself finish the thought. She just got up and went to wash."
+  },
+  {
+   "id": 10,
+   "kind": "label",
+   "ru": "Кухня",
+   "en": "The Kitchen"
+  },
+  {
+   "id": 11,
+   "kind": "text",
+   "ru": "На кухне пахло манной кашей и чуть подгоревшим молоком. Мама уже ушла: на столе записка и придавленный ею бумажный полтинник.",
+   "en": "The kitchen smelled of semolina porridge and slightly scorched milk. Mom had already left: on the table lay a note, pinning down a fifty-ruble note."
+  },
+  {
+   "id": 12,
+   "kind": "text",
+   "ru": "«К девяти будь дома. Целую, мама.»",
+   "en": "“Be home by nine. Love, Mom.”"
+  },
+  {
+   "id": 13,
+   "kind": "text",
+   "ru": "Записка была на обороте служебного бланка: мама никогда не выбрасывала хорошую бумагу.",
+   "en": "The note was written on the back of an official form: Mom never threw out good paper."
+  },
+  {
+   "id": 14,
+   "kind": "text",
+   "ru": "Света села за стол, подвинула к себе тарелку и раскрыла тетрадь.",
+   "en": "Sveta sat down at the table, pulled the plate toward her, and opened her notebook."
+  },
+  {
+   "id": 15,
+   "kind": "text",
+   "ru": "Конспект по истории. Три листа, и половина — не её почерком.",
+   "en": "History notes. Three sheets, half of them in someone else's handwriting."
+  },
+  {
+   "id": 16,
+   "kind": "text",
+   "ru": "Чай в подстаканнике обжигал пальцы. Во дворе кто-то упорно заводил «шестёрку», и она никак не хотела заводиться.",
+   "en": "The tea in the glass holder burned her fingers. Outside in the courtyard someone was stubbornly trying to start the old Lada, and it refused to catch."
+  },
+  {
+   "id": 17,
+   "kind": "text",
+   "ru": "День был длинный: пары, потом смена. Дальше она старалась не загадывать.",
+   "en": "It was going to be a long day: classes, then a shift. Beyond that, she tried not to plan."
+  },
+  {
+   "id": 18,
+   "kind": "label",
+   "ru": "Дорога",
+   "en": "The Commute"
+  },
+  {
+   "id": 19,
+   "kind": "text",
+   "ru": "В девять без пяти Света вышла из подъезда. Во дворе жгли листву, и дым стоял в воздухе слоями. Под ногами хлюпала слякоть, но куртку можно было не застёгивать: холодно ещё не стало.",
+   "en": "At five to nine Sveta stepped out of the entrance. In the courtyard they were burning leaves, and the smoke hung in the air in layers. Slush squelched underfoot, though she could leave her jacket unbuttoned: it hadn't turned cold yet."
+  },
+  {
+   "id": 20,
+   "kind": "text",
+   "ru": "До университета — троллейбус, шесть остановок. Минут пятнадцать, и это если не стоять в пробке. Первая пара в половине десятого, так что выходила она с запасом.",
+   "en": "The university was six stops away by trolleybus. Fifteen minutes, assuming there was no traffic. First class was at half past nine, so she was leaving with time to spare."
+  },
+  {
+   "id": 21,
+   "kind": "text",
+   "ru": "Троллейбус пришёл полупустой. Света села на двойное сиденье у окна и поставила сумку рядом.",
+   "en": "The trolleybus arrived half empty. Sveta took a double seat by the window and set her bag beside her."
+  },
+  {
+   "id": 22,
+   "kind": "text",
+   "ru": "Талон она пробила в компостере — тот щёлкнул так, будто поставил печать на весь день.",
+   "en": "She punched her ticket in the ticket punch—it clicked as if stamping the whole day."
+  },
+  {
+   "id": 23,
+   "kind": "text",
+   "ru": "За окном поплыли витрины, ларьки, голые деревья, чёрная размокшая листва под колёсами.",
+   "en": "Outside the window, shop windows, kiosks, bare trees, and black, sodden leaves under the wheels drifted past."
+  },
+  {
+   "id": 24,
+   "kind": "text",
+   "ru": "На третьей остановке в салон набились люди, и свободное место рядом с ней тут же заняли.",
+   "en": "At the third stop people crowded aboard, and the empty seat beside her was taken right away."
+  },
+  {
+   "id": 25,
+   "kind": "text",
+   "ru": "Пока что просто едем.",
+   "en": "For now, just riding."
+  },
+  {
+   "id": 26,
+   "kind": "label",
+   "ru": "Аудитория",
+   "en": "The Lecture Room"
+  },
+  {
+   "id": 27,
+   "kind": "text",
+   "ru": "Аудитория на третьем этаже пахла мелом и мокрыми пальто. Окна текли, батарея под ними щёлкала через раз.",
+   "en": "The lecture room on the third floor smelled of chalk and wet coats. Condensation ran down the windows; the radiator beneath them clicked every other beat."
+  },
+  {
+   "id": 28,
+   "kind": "text",
+   "ru": "Преподаватель вёл указкой по карте и говорил про перестройку так, будто читал сводку с фронта.",
+   "en": "The lecturer ran his pointer across the map, speaking of perestroika as if reading a dispatch from the front."
+  },
+  {
+   "id": 29,
+   "kind": "text",
+   "ru": "Света записывала через строчку. Половина группы дремала, вторая половина дорисовывала в тетрадях.",
+   "en": "Sveta took notes on every other line. Half the group was dozing; the other half was doodling in their notebooks."
+  },
+  {
+   "id": 30,
+   "kind": "text",
+   "ru": "Она поймала себя на том, что смотрит в окно уже минуты три.",
+   "en": "She caught herself staring out the window—she had been at it for three minutes already."
+  },
+  {
+   "id": 31,
+   "kind": "text",
+   "ru": "«Светланова, вы с нами?» — спросил преподаватель, не оборачиваясь.",
+   "en": "“Svetlanova, are you with us?” the lecturer asked without turning around."
+  },
+  {
+   "id": 32,
+   "kind": "text",
+   "ru": "«С вами», — сказала Света, хотя не была уверена.",
+   "en": "“I'm with you,” Sveta said, though she wasn't sure."
+  },
+  {
+   "id": 33,
+   "kind": "label",
+   "ru": "Коридор",
+   "en": "The Corridor"
+  },
+  {
+   "id": 34,
+   "kind": "text",
+   "ru": "После пары Оля поймала её за рукав у раздевалки.",
+   "en": "After class, Olya caught her by the sleeve near the cloakroom."
+  },
+  {
+   "id": 35,
+   "kind": "text",
+   "ru": "«Ты сегодня свободна?» — спросила она, не здороваясь: у Оли всегда было так, будто они разговаривают без паузы с прошлого раза.",
+   "en": "“Are you free tonight?” she asked without saying hello: with Olya it was always as if they had been talking nonstop since the last time."
+  },
+  {
+   "id": 36,
+   "kind": "text",
+   "ru": "«Вечером занята.»",
+   "en": "“I'm busy tonight.”"
+  },
+  {
+   "id": 37,
+   "kind": "text",
+   "ru": "«Опять?» — Оля прищурилась. — «Ты уже третий вторник занята.»",
+   "en": "“Again?” Olya narrowed her eyes. “That's the third Tuesday in a row you've been busy.”"
+  },
+  {
+   "id": 38,
+   "kind": "text",
+   "ru": "Света пожала плечами и стала застёгивать куртку.",
+   "en": "Sveta shrugged and started buttoning her jacket."
+  },
+  {
+   "id": 39,
+   "kind": "text",
+   "ru": "«Ну и ладно», — сказала Оля без обиды. — «Только не пропадай совсем.»",
+   "en": "“All right, then,” Olya said, unoffended. “Just don't disappear for good.”"
+  },
+  {
+   "id": 40,
+   "kind": "text",
+   "ru": "Света пошла по коридору одна. Оля бы спросила ещё раз — она всегда спрашивала ещё раз, — и не отстала бы, пока не вытрясла всё до конца.",
+   "en": "Sveta walked down the corridor alone. Olya would have asked again—she always asked again—and wouldn't have let up until she'd shaken the whole truth out of her."
+  },
+  {
+   "id": 41,
+   "kind": "text",
+   "ru": "Но что она могла ответить? «Я работаю» звучало слишком просто для того, что она делала на самом деле.",
+   "en": "But what could she say? “I'm working” sounded too simple for what she actually did."
+  },
+  {
+   "id": 42,
+   "kind": "text",
+   "ru": "Утро — университет, вечер — клуб. Между ними — дорога через полгорода, которую она уже знала наизусть.",
+   "en": "Morning—the university; evening—the club. In between, a ride across half the city she already knew by heart."
+  },
+  {
+   "id": 43,
+   "kind": "text",
+   "ru": "Впереди были обед в столовой и ещё две пары. День надо было дожить до трёх, а там — как получится.",
+   "en": "Ahead lay lunch in the canteen and two more classes. She had to make it through the day until three, and after that—whatever happened."
+  },
+  {
+   "id": 44,
+   "kind": "label",
+   "ru": "Остановка",
+   "en": "The Bus Stop"
+  },
+  {
+   "id": 45,
+   "kind": "text",
+   "ru": "Последняя пара кончилась в три. В половине четвёртого Света вышла из корпуса: небо висело низко, деревья стояли голые, под ногами хлюпала слякоть. Холодно ещё не было.",
+   "en": "Her last class ended at three. At half past three Sveta walked out of the building: the sky hung low, the trees stood bare, slush squelched underfoot. It still wasn't cold."
+  },
+  {
+   "id": 46,
+   "kind": "text",
+   "ru": "До клуба — троллейбус и двор наперерез. Сапоги на ногах, сумка на плече, а в руках пакет со сменными туфлями: в зале в сапогах не ходят.",
+   "en": "To get to the club took a trolleybus and a shortcut through a courtyard. Boots on her feet, bag on her shoulder, and a plastic bag in her hand with a change of shoes: no boots allowed on the floor."
+  },
+  {
+   "id": 47,
+   "kind": "text",
+   "ru": "Троллейбус всё не шёл. В лужах дрожали витрины, у ларька двое считали мелочь на бутылку.",
+   "en": "Still no sign of the trolleybus. Shop windows shimmered in the puddles; by a kiosk, two men were counting out small change for a bottle."
+  },
+  {
+   "id": 48,
+   "kind": "text",
+   "ru": "Наконец из-за поворота вынырнул троллейбус — полный, с мокрыми стёклами и жёлтым светом в салоне.",
+   "en": "At last a trolleybus nosed around the corner—packed, with wet windows and yellow light inside."
+  },
+  {
+   "id": 49,
+   "kind": "text",
+   "ru": "Света втиснулась на заднюю площадку и поехала стоя, придерживая пакет коленом. Пять остановок она ехала молча, глядя в запотевшее стекло на своё отражение.",
+   "en": "Sveta squeezed onto the rear platform and stood for the ride, bracing the plastic bag against her knee. She rode five stops in silence, watching her reflection in the fogged-up glass."
+  },
+  {
+   "id": 50,
+   "kind": "text",
+   "ru": "Потом вышла на своей остановке и осталась стоять на тротуаре.",
+   "en": "Then she got off at her stop and stood there on the sidewalk."
+  },
+  {
+   "id": 51,
+   "kind": "text",
+   "ru": "На той стороне улицы горела вывеска, и Света, не глядя, знала, какая именно.",
+   "en": "Across the street a sign was lit, and without looking Sveta knew just which one."
+  },
+  {
+   "id": 52,
+   "kind": "text",
+   "ru": "Пора было переходить.",
+   "en": "It was time to cross."
+  },
+  {
+   "id": 53,
+   "kind": "label",
+   "ru": "Клуб",
+   "en": "The Club"
+  },
+  {
+   "id": 54,
+   "kind": "text",
+   "ru": "Вывеска над дверью горела розовым и мигала на ветру. У входа — охранник в куртке и двое куривших на ступеньках.",
+   "en": "The sign above the door glowed pink, flickering in the wind. By the entrance stood the guard in a jacket and two people smoking on the steps."
+  },
+  {
+   "id": 55,
+   "kind": "text",
+   "ru": "В подсобке пахло пудрой и чужими духами. Юбка, короткая блузка, фартук на завязках — форма висела на плечиках, как чужая жизнь. Сумку Света повесила на гвоздь рядом, пакет с сапогами поставила под табурет.",
+   "en": "The back room smelled of face powder and strangers' perfume. A skirt, a cropped blouse, a tie-on apron—the uniform hung on its hanger like someone else's life. Sveta hooked her bag on a nail nearby and tucked the plastic bag with her boots under a stool."
+  },
+  {
+   "id": 56,
+   "kind": "text",
+   "ru": "Смена начиналась в четыре. К пяти зал был полон, и Света уже не считала столики.",
+   "en": "Her shift started at four. By five the room was full, and Sveta had lost count of the tables."
+  },
+  {
+   "id": 57,
+   "kind": "text",
+   "ru": "За третьим у окна сидел мужчина в пиджаке. Он не пил, не смотрел на сцену и не махал рукой — просто ждал, когда она подойдёт.",
+   "en": "At the third table by the window sat a man in a suit jacket. He wasn't drinking, wasn't watching the stage, wasn't waving her over—just waiting for her to come to him."
+  },
+  {
+   "id": 58,
+   "kind": "text",
+   "ru": "«Ты новенькая», — сказал он.",
+   "en": "“You're new,” he said."
+  },
+  {
+   "id": 59,
+   "kind": "text",
+   "ru": "«Второй вторник», — сказала Света.",
+   "en": "“My second Tuesday,” Sveta said."
+  },
+  {
+   "id": 60,
+   "kind": "text",
+   "ru": "«Значит, первый. Всё, что до меня, не считается». Он улыбнулся так, будто это была шутка, понятная только ему.",
+   "en": "“Then it's your first. Nothing before me counts.” He smiled as if at a private joke."
+  },
+  {
+   "id": 61,
+   "kind": "text",
+   "ru": "В шесть он встал и надел пиджак. На столе остались конверт и остывший коньяк, к которому он так и не притронулся.",
+   "en": "At six he stood up and put on his suit jacket. Left on the table were an envelope and a glass of cognac gone warm, which he hadn't touched."
+  },
+  {
+   "id": 62,
+   "kind": "text",
+   "ru": "«Это тебе, — сказал он. — Не открывай при всех.» Света сунула конверт во внутренний карман куртки.",
+   "en": "“This is for you,” he said. “Don't open it in front of everyone.” Sveta slipped the envelope into the inside pocket of her jacket."
+  },
+  {
+   "id": 63,
+   "kind": "text",
+   "ru": "Смена кончалась в девять, но за столик у окна заплатили и за неё — бармен знал это раньше, чем она сама. Он только кивнул.",
+   "en": "Her shift ended at nine, though the table by the window had paid for her time as well—the barman knew it before she did. He gave a single nod."
+  },
+  {
+   "id": 64,
+   "kind": "text",
+   "ru": "«Всё хорошо, — сказала Света. — Поехала к клиенту.»",
+   "en": "“It's all fine,” Sveta said. “Heading off to a client.”"
+  },
+  {
+   "id": 65,
+   "kind": "text",
+   "ru": "Куртку накинула прямо поверх формы, фартук остался на гвозде в подсобке.",
+   "en": "She threw her jacket right on over her uniform, leaving the apron on its nail in the back room."
+  },
+  {
+   "id": 66,
+   "kind": "text",
+   "ru": "Под розовой вывеской стоял чёрный «мерс» — длинный, с блестящей решёткой, каких в её дворе не было ни у кого.",
+   "en": "Under the pink sign sat a black Merc—long, with a gleaming grille, the kind nobody in her courtyard owned."
+  },
+  {
+   "id": 67,
+   "kind": "text",
+   "ru": "Он открыл ей правую дверь и не сказал ни слова.",
+   "en": "He opened the passenger door for her without a word."
+  },
+  {
+   "id": 68,
+   "kind": "label",
+   "ru": "Машина",
+   "en": "The Car"
+  },
+  {
+   "id": 69,
+   "kind": "text",
+   "ru": "В салоне пахло кожей и чужими духами. Дворники смахивали воду, фары выхватывали мокрый асфальт, витрины плыли назад.",
+   "en": "Inside, the car smelled of leather and someone else's cologne. The wipers swept the water clear, the headlights picked out the wet asphalt, shop windows drifted backward."
+  },
+  {
+   "id": 70,
+   "kind": "text",
+   "ru": "«Домой?» — спросил он, не оборачиваясь.",
+   "en": "“Home?” he asked without turning around."
+  },
+  {
+   "id": 71,
+   "kind": "text",
+   "ru": "Света посмотрела на часы на панели — двадцать минут седьмого. Потом придавила ладонью внутренний карман куртки: конверт лежал там тяжело и приятно.",
+   "en": "Sveta glanced at the dashboard clock—twenty past six. Then she pressed her palm against the inside pocket of her jacket: the envelope sat there, a pleasant, solid weight."
+  },
+  {
+   "id": 72,
+   "kind": "text",
+   "ru": "«Не домой», — сказала она.",
+   "en": "“Not home,” she said."
+  },
+  {
+   "id": 73,
+   "kind": "text",
+   "ru": "Он накрыл её руку своей и не убрал до самого двора. Она не отняла.",
+   "en": "He laid his hand over hers and kept it there all the way to the courtyard. She didn't pull away."
+  },
+  {
+   "id": 74,
+   "kind": "text",
+   "ru": "Он свернул налево, во двор, где не было ни одного фонаря.",
+   "en": "He turned left into a courtyard without a single streetlight."
+  },
+  {
+   "id": 75,
+   "kind": "label",
+   "ru": "Квартира",
+   "en": "The Apartment"
+  },
+  {
+   "id": 76,
+   "kind": "text",
+   "ru": "В квартире было тихо и слишком тепло. В прихожей горела одна лампа, на спинке стула висел его галстук.",
+   "en": "The apartment was quiet and overly warm. A single lamp burned in the front hall; his tie hung over the back of a chair."
+  },
+  {
+   "id": 77,
+   "kind": "text",
+   "ru": "Света положила конверт на тумбочку, повесила куртку на свободный крючок — аккуратно, как дома — и поставила сумку на пол у тумбочки. Сапоги поставила ровно, рядом.",
+   "en": "Sveta set the envelope on the hall stand, hung her jacket on a spare hook—neatly, the way she did at home—and placed her bag on the floor beside the stand. She lined her boots up neatly next to it."
+  },
+  {
+   "id": 78,
+   "kind": "text",
+   "ru": "Дверь закрылась за ними в половине седьмого. Щёлкнул замок — тихо, будто из вежливости.",
+   "en": "The door closed behind them at half past six. The lock clicked—softly, as if out of politeness."
+  },
+  {
+   "id": 79,
+   "kind": "text",
+   "ru": "В прихожей стало темно. Из-под закрытой двери шла полоса света — узкая, ровная, как под линейку. Конверт лежал на тумбочке нетронутый.",
+   "en": "The front hall went dark. From beneath the closed door came a strip of light—narrow and straight, as if drawn with a ruler. The envelope lay on the stand, untouched."
+  },
+  {
+   "id": 80,
+   "kind": "text",
+   "ru": "На кухне тикали часы. Без четверти семь.",
+   "en": "In the kitchen, a clock ticked. A quarter to seven."
+  },
+  {
+   "id": 81,
+   "kind": "text",
+   "ru": "Кровать была смята, покрывало сбито на сторону, одна её туфля осталась стоять посреди комнаты — носками к двери.",
+   "en": "The bed was rumpled, the bedspread shoved aside, one of her shoes left standing in the middle of the room—toes pointing toward the door."
+  },
+  {
+   "id": 82,
+   "kind": "text",
+   "ru": "Больше в этой истории ничего не показывают.",
+   "en": "Nothing more is shown in this story."
+  },
+  {
+   "id": 83,
+   "kind": "text",
+   "ru": "Без десяти восемь. Без пяти. Света вышла в прихожую и забрала конверт — он лежал там же, где она его оставила, только чуть сдвинулся. Галстука на стуле уже не было.",
+   "en": "Ten to eight. Five to. Sveta stepped out into the front hall and picked up the envelope—it was right where she had left it, only slightly shifted. The tie on the chair was gone."
+  },
+  {
+   "id": 84,
+   "kind": "label",
+   "ru": "Дорога домой",
+   "en": "The Ride Home"
+  },
+  {
+   "id": 85,
+   "kind": "text",
+   "ru": "В восемь они выехали со двора и встали на первом же светофоре.",
+   "en": "At eight they pulled out of the courtyard and got stuck at the very first light."
+  },
+  {
+   "id": 86,
+   "kind": "text",
+   "ru": "Москва стояла. Красные стоп-сигналы тянулись до самой площади, дворники работали в такт, по радио пели что-то английское.",
+   "en": "Moscow was gridlocked. Red taillights stretched all the way to the square, the wipers kept steady time, and someone on the radio was singing in English."
+  },
+  {
+   "id": 87,
+   "kind": "text",
+   "ru": "«Так каждый вечер», — сказал он и выключил радио.",
+   "en": "“It's like this every evening,” he said, and switched off the radio."
+  },
+  {
+   "id": 88,
+   "kind": "text",
+   "ru": "Света смотрела на часы на панели: без двадцати девять, потом без десяти. Конверт лежал в кармане куртки и мешал сидеть.",
+   "en": "Sveta watched the dashboard clock: twenty to nine, then ten to. The envelope sat in her jacket pocket, digging into her as she sat."
+  },
+  {
+   "id": 89,
+   "kind": "text",
+   "ru": "Без пяти девять машина остановилась у её подъезда. Он не вышел — только смотрел, как она идёт по мокрому тротуару.",
+   "en": "At five to nine the car pulled up by her entrance. He didn't get out—just watched her walk along the wet sidewalk."
+  },
+  {
+   "id": 90,
+   "kind": "text",
+   "ru": "Она шла и думала, что день вышел длинный и совсем не про неё. Рассказать о нём было некому — разве что Оле, которая просила не пропадать. Но Оля спросит снова, и Света снова соврёт.",
+   "en": "As she walked, she thought what a long day it had been, and how none of it had really been about her. There was no one she could tell—except maybe Olya, who had asked her not to disappear. Yet Olya would ask again, and Sveta would lie again."
+  },
+  {
+   "id": 91,
+   "kind": "label",
+   "ru": "Дом",
+   "en": "Home"
+  },
+  {
+   "id": 92,
+   "kind": "text",
+   "ru": "Ровно в девять Света открыла дверь своим ключом — тихо, как научилась за два месяца. За окном фыркнул мотор и уехал.",
+   "en": "At nine sharp Sveta unlocked the door with her own key—quietly, the way she had learned to in two months. Outside the window an enginecoughed and pulled away."
+  },
+  {
+   "id": 93,
+   "kind": "text",
+   "ru": "Мама не спала. На кухне горел свет, и на столе стояли два стакана в подстаканниках.",
+   "en": "Mom was still up. The kitchen light was on, and two glasses in glass holders sat on the table."
+  },
+  {
+   "id": 94,
+   "kind": "text",
+   "ru": "Она была в халате, но газета у неё была не районная, а «Известия», и читала она её с тем же лицом, с каким подписывала бумаги на службе.",
+   "en": "She was wearing a bathrobe, yet the paper she held wasn’t the local rag, it was Izvestia, and she read it with the same expression she wore when signing documents at the office."
+  },
+  {
+   "id": 95,
+   "kind": "text",
+   "ru": "«Ровно девять», — сказала мама, не поднимая глаз от газеты. — «Молодец.»",
+   "en": "“Nine on the dot,” Mom said without looking up from the paper. “Good girl.”"
+  },
+  {
+   "id": 96,
+   "kind": "text",
+   "ru": "Только теперь мама подняла глаза от газеты.",
+   "en": "Only then did Mom look up from the paper."
+  },
+  {
+   "id": 97,
+   "kind": "text",
+   "ru": "Не осуждение и не вопрос. Просто догадка.",
+   "en": "Not judgment, not a question. Just a guess."
+  },
+  {
+   "id": 98,
+   "kind": "text",
+   "ru": "Мама не знала наверняка. Догадывалась — и молчала.",
+   "en": "Mom didn’t know for sure. She guessed—and kept quiet."
+  },
+  {
+   "id": 99,
+   "kind": "text",
+   "ru": "Света повесила куртку на крючок. Куртка пахла не только дымом. Конверт остался во внутреннем кармане — при маме она его не достала.",
+   "en": "Sveta hung her jacket on the hook. It smelled of more than just smoke. The envelope stayed in the inside pocket—she didn’t take it out in front of Mom."
+  },
+  {
+   "id": 100,
+   "kind": "text",
+   "ru": "В ванной шумела вода. В комнате ждал учебник истории, открытый на той же странице, что утром.",
+   "en": "Water was running in the bathroom. In her room, the history textbook waited, open to the same page as that morning."
+  },
+  {
+   "id": 101,
+   "kind": "text",
+   "ru": "В одиннадцать она легла. За стеной мама выключила телевизор, и стало слышно, как во дворе кто-то упорно заводит «шестёрку».",
+   "en": "At eleven she went to bed. Through the wall, Mom turned off the television, and in the sudden quiet she could hear someone down in the courtyard stubbornly trying to start an old Lada."
+  }
+ ],
+ "cost": 6.9226,
+ "log": [
+  {
+   "step": "translate",
+   "model": "anthropic/claude-opus-4.8",
+   "cost": 4.0784,
+   "items": 102
+  },
+  {
+   "step": "edit",
+   "model": "google/gemini-4-carbon",
+   "cost": 2.8442,
+   "items": 102,
+   "changed": 82
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+# Script: An Ordinary Day of Sveta. Moscow, 1996.
+# Format: a line "# node: id | Chapter | frame" starts a node, a blank line
+# separates pages and everything else is the text of a page.
+# "# music: key | file.mp3" turns the music on for the whole novella.
+# "@bg name" gives a page its own frame; "@music/@fx/@sfx key" — page effects.
+# "# fork: node | label A | node A | label B | node B" — a choice at the end of a node.
+# music: main | sveta_main.mp3
+
+# node: utro | Morning | f01_room_morning
+Eight in the morning. The alarm clock on the pillow was rattling as if it were getting paid for it.
+
+Sveta groped for it without opening her eyes and pressed the button. The silence turned almost delicious.
+
+@bg f01_room_window
+Outside the window—a gray October morning and nine-storey panel blocks, wet from the night’s rain. The poplar under the window still held its yellow leaves, and somewhere behind the building they were burning leaves: the smoke hung in the air in layers.
+
+@bg f01_room_stand
+A carpet hung on the wall, a sideboard full of cut glass, a Rubin television set that only came on at the third click.
+
+An apartment like any other: a nine-storey panel block, a courtyard like any courtyard, a poplar under the window. Yet the university wasn’t a local one. The history faculty, where you don’t just get in from a courtyard like that.
+
+Mom worked at the ministry—in the railways department—and a single phone call from her settled more than other parents’ money did. Sveta tried not to think about that.
+
+@bg f01_room_morning
+Eighteen years old, first year, the second month of living on her own. Well, almost on her own.
+
+Sveta sat up on the unfolded sofa and stretched. Tuesday. That meant history this morning, and in the evening…
+
+She didn’t let herself finish the thought. She just got up and went to wash.
+
+# node: kuhnya | The Kitchen | f02_kitchen_breakfast
+The kitchen smelled of semolina porridge and milk just barely scalded. Mom had already left: on the table lay a note, and pinned under it a fifty-ruble bill.
+
+“Be home by nine. Love, Mom.”
+
+The note was written on the back of an official form: Mom never threw out good paper.
+
+Sveta sat down at the table, pulled the plate toward her, and opened her notebook.
+
+History notes. Three sheets, half of them in someone else’s handwriting.
+
+The tea in its glass holder burned her fingers. Out in the courtyard someone was stubbornly trying to start an old Lada, and it would not catch.
+
+It was going to be a long day: classes, then a shift. Beyond that, she tried not to plan.
+
+# node: doroga | The Commute | f03a_tram_salon_morning
+@bg f01_yard_walk
+At five to nine Sveta stepped out of the entrance. In the courtyard they were burning leaves, and the smoke hung in the air in layers. Slush squelched underfoot, though she could leave her jacket unbuttoned: it hadn’t turned cold yet.
+
+The university was six stops away by trolleybus. Fifteen minutes, assuming there was no traffic. First class was at half past nine, so she was leaving with time to spare.
+
+@bg f03a_tram_salon_morning
+The trolleybus arrived half empty. Sveta took a double seat by the window and set her bag beside her.
+
+She punched her ticket in the ticket punch—it clicked as if stamping the whole day.
+
+Outside the window, shop windows, kiosks, bare trees, and black, sodden leaves under the wheels drifted past.
+
+At the third stop people crowded aboard, and the empty seat beside her was taken right away.
+
+For now, just riding.
+
+# node: lekciya | The Lecture Room | f03_lecture
+The lecture room on the third floor smelled of chalk and wet coats. Condensation ran down the windows; the radiator beneath them clicked every other beat.
+
+The lecturer ran his pointer across the map, speaking of perestroika as if reading a dispatch from the front.
+
+@bg f03_lecture_back
+Sveta took notes on every other line. Half the group was dozing; the other half was doodling in their notebooks.
+
+She caught herself staring out the window—she had been at it for three minutes already.
+
+“Svetlanova, are you with us?” the lecturer asked without turning around.
+
+@bg f03_lecture
+“I’m with you,” Sveta said, though she wasn’t sure.
+
+# node: koridor | The Corridor | f04_corridor
+After class, Olya caught her by the sleeve near the cloakroom.
+
+“Are you free tonight?” she asked without saying hello: with Olya it was always as if they had been talking nonstop since the last time.
+
+“I’m busy tonight.”
+
+“Again?” Olya narrowed her eyes. “That’s the third Tuesday in a row you’ve been busy.”
+
+Sveta shrugged and started buttoning her jacket.
+
+“Never mind, then,” Olya said, not in the least offended. “Just don’t vanish on me altogether.”
+
+@bg f04_corridor_alone
+Sveta walked down the corridor alone. Olya would have asked again—she always asked again—and wouldn’t have let up until she’d shaken the whole truth out of her.
+
+But what could she say? “I’m working” sounded too simple for what she actually did.
+
+Morning—the university; evening—the club. In between, a ride across half the city she already knew by heart.
+
+Ahead lay lunch in the canteen and two more classes. She had to make it through the day until three, and after that—whatever happened.
+
+# node: vecher | The Bus Stop | f05_evening_stop
+Her last class ended at three. At half past three Sveta walked out of the building: the sky hung low, the trees stood bare, slush squelched underfoot. It still wasn’t cold.
+
+Getting to the club meant a trolleybus and a courtyard cut across on the diagonal. Boots on her feet, bag on her shoulder, and in her hands a plastic bag with a change of shoes: nobody wore boots out on the floor.
+
+The trolleybus still didn’t come. Shop windows trembled in the puddles; at a kiosk two people were counting out small change for a bottle.
+
+@bg f03a_tram_street
+At last a trolleybus nosed around the corner—packed, with wet windows and yellow light inside.
+
+@bg f03a_tram_ride_evening
+Sveta squeezed onto the rear platform and stood for the ride, bracing the plastic bag against her knee. She rode five stops in silence, watching her reflection in the fogged-up glass.
+
+@bg f03a_tram_street_evening
+Then she got off at her stop and stood there on the sidewalk.
+
+Across the street a sign was lit, and without looking Sveta knew just which one.
+
+It was time to cross.
+
+# node: klub | The Club | f06_club_door
+The sign above the door glowed pink, flickering in the wind. By the entrance stood the guard in a jacket and two people smoking on the steps.
+
+@bg f06_club_back
+The back room smelled of face powder and strangers’ perfume. A skirt, a cropped blouse, a tie-on apron—the uniform hung on its hanger like someone else’s life. Sveta hooked her bag on a nail nearby and tucked the plastic bag with her boots under a stool.
+
+@bg f06_club_hall
+Her shift started at four. By five the room was full, and Sveta had lost count of the tables.
+
+@bg f06_club_table
+At the third table by the window sat a man in a suit jacket. He wasn’t drinking, wasn’t watching the stage, wasn’t waving her over—just waiting for her to come to him.
+
+“You’re new,” he said.
+
+“My second Tuesday,” Sveta said.
+
+“Then it’s your first. Nothing before me counts.” He smiled as if at a private joke.
+
+@bg f06_club_table_leave
+At six he stood up and put his jacket on. On the table remained an envelope and a glass of cognac gone cold, which he had never touched.
+
+“This is for you,” he said. “Don’t open it in front of everyone.” Sveta slipped the envelope into the inside pocket of her jacket.
+
+@bg f06_club_hall
+Her shift ended at nine, though the table by the window had paid for her time as well—the barman knew it before she did. He gave a single nod.
+
+“It’s all fine,” Sveta said. “Heading off to a client.”
+
+She slipped her jacket on right over her uniform; the apron stayed on its nail in the back room.
+
+@bg f06_club_merc
+Under the pink sign sat a black Merc—long, with a gleaming grille, the kind nobody in her courtyard owned.
+
+He opened the right-hand door for her and didn’t say a word.
+
+# node: mashina | The Car | f06_car_night
+Inside it smelled of leather and someone else’s perfume. The wipers swept the water aside, the headlights caught the wet asphalt, shop windows slid backward.
+
+“Home?” he asked without turning around.
+
+Sveta glanced at the dashboard clock—twenty past six. Then she pressed her palm against the inside pocket of her jacket: the envelope sat there, a pleasant, solid weight.
+
+“Not home,” she said.
+
+He laid his hand over hers and kept it there all the way to the courtyard. She didn’t pull away.
+
+He turned left into a courtyard without a single streetlight.
+
+# node: kvartira | The Apartment | f06_flat_door
+The apartment was quiet and overly warm. A single lamp burned in the front hall; his tie hung over the back of a chair.
+
+Sveta set the envelope on the hall stand, hung her jacket on a spare hook—neatly, the way she did at home—and placed her bag on the floor beside the stand. She lined her boots up neatly next to it.
+
+The door closed behind them at half past six. The lock clicked—softly, as if out of politeness.
+
+@bg f06_flat_dark
+The front hall went dark. From beneath the closed door came a strip of light—narrow and straight, as if drawn with a ruler. The envelope lay on the stand, untouched.
+
+In the kitchen, a clock ticked. A quarter to seven.
+
+@bg f06_flat_bed
+The bed was rumpled, the bedspread shoved aside, one of her shoes left standing in the middle of the room—toes pointing toward the door.
+
+Nothing more is shown in this story.
+
+@bg f06_flat_door
+@bg f06_flat_door_late
+Ten to eight. Five to. Sveta stepped out into the front hall and picked up the envelope—it was right where she had left it, only slightly shifted. The tie on the chair was gone.
+
+# node: doroga_dom | The Ride Home | f06_car_night
+At eight they pulled out of the courtyard and got stuck at the very first light.
+
+Moscow was gridlocked. Red taillights stretched all the way to the square, the wipers kept steady time, and someone on the radio was singing in English.
+
+“It’s like this every evening,” he said, and switched off the radio.
+
+Sveta watched the dashboard clock: twenty to nine, then ten to. The envelope sat in her jacket pocket, digging into her as she sat.
+
+At five to nine the car pulled up by her entrance. He didn’t get out—just watched her walk along the wet sidewalk.
+
+As she walked, she thought what a long day it had been, and how none of it had really been about her. There was no one she could tell—except maybe Olya, who had asked her not to disappear. Yet Olya would ask again, and Sveta would lie again.
+
+# node: dom | Home | f07_home_hall
+At exactly nine Sveta let herself in with her own key—quietly, the way she had learned to over two months. Outside the window an engine coughed and drove off.
+
+Mom was still up. The kitchen light was on, and two glasses in glass holders sat on the table.
+
+She was in her dressing gown, but the paper she was reading wasn’t the local one—it was Izvestia, and she read it with the same face she wore when signing documents at the office.
+
+“Nine on the dot,” Mom said without looking up from the paper. “Good girl.”
+
+Only then did Mom look up from the paper.
+
+Not judgment, not a question. Just a guess.
+
+Mom didn’t know for sure. She guessed—and kept quiet.
+
+Sveta hung her jacket on the hook. It smelled of more than just smoke. The envelope stayed in the inside pocket—she didn’t take it out in front of Mom.
+
+Water was running in the bathroom. In her room, the history textbook waited, open to the same page as that morning.
+
+At eleven she went to bed. Through the wall, Mom turned off the television, and in the sudden quiet she could hear someone down in the courtyard stubbornly trying to start an old Lada.

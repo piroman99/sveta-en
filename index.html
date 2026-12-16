@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sveta · Stories — Moscow, 1996</title>
+<meta name="description" content="Three stories about a student in Moscow, 1996. A visual novel: text, painted frames, voice-over. 18+">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sveta · Stories — Moscow, 1996">
+<meta property="og:description" content="Three stories about a student in Moscow, 1996. A visual novel: text, painted frames, voice-over. 18+">
+<meta property="og:image" content="img/poster.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="img/icon.png" type="image/png">
+<style>
+  :root { color-scheme: dark; --line:#232a36; --muted:#9aa0aa; --dim:#6f7684; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#0d0f14; color:#e8e6e1;
+         font-family: Georgia, "Times New Roman", serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 44px 20px 64px; }
+  h1 { font-size: clamp(28px, 5vw, 44px); margin: 0 0 6px; letter-spacing: .02em; }
+  .sub { color: var(--muted); font-size: 15px; margin-bottom: 30px; }
+  .age { display:inline-block; border:2px solid #c0392b; color:#c0392b;
+         font: 700 13px/1 Arial, sans-serif; padding: 5px 7px; border-radius: 4px;
+         vertical-align: middle; margin-left: 10px; }
+  .card { display:flex; gap:18px; align-items:center; text-decoration:none; color:inherit;
+          background:#141821; border:1px solid var(--line); border-radius:12px;
+          padding:14px; margin-bottom:14px; transition:border-color .15s, transform .15s; }
+  a.card:hover { border-color:#3d4a60; transform: translateY(-1px); }
+  .card img { width:220px; height:124px; object-fit:cover; border-radius:8px;
+              flex:0 0 auto; display:block; }
+  .card .txt { min-width:0; }
+  .card h2 { margin:0 0 6px; font-size:20px; line-height:1.25; }
+  .card p { margin:0; color: var(--muted); font-size:14px; }
+  .meta { color: var(--dim); font-size:13px; margin-top:8px; }
+  /* слот для ещё не вышедшей истории: та же карточка, но не ссылка */
+  .card.soon { opacity:.6; border-style:dashed; }
+  .card.soon .ph { width:220px; height:124px; flex:0 0 auto; border-radius:8px;
+                   border:1px solid var(--line); display:flex; align-items:center;
+                   justify-content:center; font: 600 15px/1 Arial, sans-serif;
+                   letter-spacing:.14em; color: var(--dim); }
+  .tag { display:inline-block; border:1px solid var(--line); color:var(--dim);
+         font: 600 11px/1 Arial, sans-serif; letter-spacing:.1em; text-transform:uppercase;
+         padding:4px 6px; border-radius:4px; margin-left:8px; vertical-align:middle; }
+  h3 { font-size:15px; text-transform:uppercase; letter-spacing:.12em;
+       color: var(--dim); margin: 40px 0 14px; font-family: Arial, sans-serif; font-weight:600; }
+  .teaser { background:#141821; border:1px solid var(--line); border-radius:12px;
+            padding:14px; }
+  video { width:100%; display:block; border-radius:8px; background:#000; }
+  .links { display:grid; gap:10px; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); }
+  .link { display:block; text-decoration:none; color:inherit; background:#141821;
+          border:1px solid var(--line); border-radius:10px; padding:14px 16px;
+          transition:border-color .15s; }
+  .link:hover { border-color:#3d4a60; }
+  .link b { display:block; font-size:15px; font-weight:600; margin-bottom:4px; }
+  .link span { color: var(--dim); font-size:13px; }
+  footer { color: var(--dim); font-size:13px; margin-top:40px; line-height:1.65;
+           border-top:1px solid var(--line); padding-top:20px; }
+  a { color:#8fb6d9; }
+  @media (max-width: 640px) {
+    .wrap { padding: 28px 16px 48px; }
+    .card { flex-direction: column; align-items: stretch; }
+    .card img, .card.soon .ph { width:100%; height:170px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Sveta · Stories<span class="age">18+</span></h1>
+  <div class="sub">Moscow, 1996. Three stories about one student. A visual novel: text, painted frames, voice.</div>
+
+  <a class="card" href="ordinary-day/">
+    <img src="img/thumb_1.jpg" alt="A trolleybus on an autumn street" loading="lazy">
+    <div class="txt">
+      <h2>An Ordinary Day of Sveta</h2>
+      <p>Morning, classes, a shift at the club and the ride home. One whole day.</p>
+      <div class="meta">11 scenes</div>
+    </div>
+  </a>
+
+  <a class="card" href="weekend/">
+    <img src="img/thumb_2.jpg" alt="A white Lada in a courtyard" loading="lazy">
+    <div class="txt">
+      <h2>How Sveta Spent Her Day Off and What Came of It</h2>
+      <p>Sunday, the cinema, McDonald’s and a conversation that changes everything.</p>
+      <div class="meta">6 scenes</div>
+    </div>
+  </a>
+
+  <a class="card" href="stayed/">
+    <img src="img/thumb_3.jpg" alt="A winter street and a trolleybus" loading="lazy">
+    <div class="txt">
+      <h2>How Sveta Stayed</h2>
+      <p>The seventh of November, a student theatre, three tickets. A choice at the end.</p>
+      <div class="meta">7 scenes · two endings</div>
+    </div>
+  </a>
+
+  <!-- слот под следующую историю: заменить на <a class="card" href="new-year/">,
+       когда появится текст и первый кадр (стоп-флаг до слова Ивана) -->
+  <div class="card soon" aria-disabled="true">
+    <div class="ph">31 XII</div>
+    <div class="txt">
+      <h2>How Sveta Met the New Year<span class="tag">in progress</span></h2>
+      <p>31 December 1997. The next story in the line.</p>
+      <div class="meta">not out yet</div>
+    </div>
+  </div>
+
+  <h3>More</h3>
+  <div class="links">
+    <a class="link" href="https://vk.ru/sveta_vn_1996" target="_blank" rel="noopener">
+      <b>The VK group</b>
+      <span>news, stills and posts about the stories</span>
+    </a>
+    <a class="link" href="https://archive.org/details/sveta-moskva-1996" target="_blank" rel="noopener">
+      <b>The music</b>
+      <span>the album “Moscow, 1996”, five tracks on archive.org</span>
+    </a>
+    <a class="link" href="https://sveta1996.ru/" target="_blank" rel="noopener">
+      <b>По-русски</b>
+      <span>русская версия — sveta1996.ru</span>
+    </a>
+  </div>
+
+  <footer>
+    Text, frames and voice were created with the help of AI. The characters are
+    fictional, any resemblance is coincidental. The material contains scenes of
+    smoking, alcohol, violence and the death of a character — for readers of
+    18 years and older only.<br>
+    This site is non-commercial. Contact — through the VK group.
+  </footer>
+</div>
+</body>
+</html>
