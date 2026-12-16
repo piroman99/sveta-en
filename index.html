@@ -47,6 +47,14 @@
             padding:14px; }
   video { width:100%; display:block; border-radius:8px; background:#000; }
   .links { display:grid; gap:10px; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); }
+  .note { background:#141821; border:1px solid var(--line); border-radius:12px;
+          padding:16px 18px; font-size:14px; line-height:1.6; color:var(--muted); }
+  .note p { margin:0 0 10px; }
+  .note p:last-child { margin-bottom:0; }
+  .note b { color:#e8e6e1; font-weight:600; }
+  .note ul { margin:4px 0 10px; padding-left:20px; }
+  .note li { margin:0 0 5px; }
+  .note li:last-child { margin-bottom:0; }
   .link { display:block; text-decoration:none; color:inherit; background:#141821;
           border:1px solid var(--line); border-radius:10px; padding:14px 16px;
           transition:border-color .15s; }
@@ -120,6 +128,29 @@
       <b>По-русски</b>
       <span>русская версия — sveta1996.ru</span>
     </a>
+  </div>
+
+  <h3>On the translation</h3>
+  <div class="note">
+    <p>These stories were written in Russian and translated for the English edition:
+    the first pass is <b>Claude Opus 4.8</b>, the line-by-line edit is
+    <b>Gemini 4 Carbon</b>, a few places were corrected by hand. Nothing was cut or
+    softened: the English follows the Russian line by line, one screen at a time.</p>
+    <p><b>Sveta</b> is the short form of Svetlana — “the bright one”. Nobody calls her
+    Svetlana to her face: at the university the lecturer uses her surname,
+    Svetlanova. <b>Kostya</b>, <b>Olya</b> and <b>Arkady</b> keep their names and
+    their Russian diminutives; <b>Mom</b> is “мама”.</p>
+    <p>Some words of 1996 Moscow have no English twin. Here is what they are:</p>
+    <ul>
+      <li><b>the old Lada</b> (or “the sixer”) — a VAZ-2106, the boxy Soviet saloon
+      every second yard in Moscow had;</li>
+      <li><b>panel block</b> — a nine-storey prefabricated flat block, the Moscow outskirts;</li>
+      <li><b>trolleybus</b> — the electric bus on poles; the way across town in 1996;</li>
+      <li><b>glass holder</b> — a metal frame for a glass of hot tea, a train-carriage classic;</li>
+      <li><b>the ticket punch</b> — a small clipper on a trolleybus that stamps a paper ticket;</li>
+      <li><b>the Merc</b> — a black Mercedes W124, the kind nobody in her yard owned;</li>
+      <li><b>Izvestia</b> — one of the big national newspapers, the one her mother reads.</li>
+    </ul>
   </div>
 
   <footer>
