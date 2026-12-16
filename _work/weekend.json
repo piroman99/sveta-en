@@ -1,0 +1,820 @@
+{
+ "story": "weekend",
+ "src": "novella/sveta_stories/assets/script.txt",
+ "title_ru": "Как Света провела выходной и что из этого вышло",
+ "title_en": "How Sveta Spent Her Day Off and What Came of It",
+ "blocks": [
+  {
+   "k": "raw",
+   "text": "# music: vyhodnoy | stories_vyhodnoy5b.mp3"
+  },
+  {
+   "k": "raw",
+   "text": "# music: buden | stories_buden.mp3"
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "utro",
+   "bg": "k00_utro_room",
+   "label": 0
+  },
+  {
+   "k": "text",
+   "item": 1
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 2
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 3
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 4
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k00b_kitchen"
+  },
+  {
+   "k": "text",
+   "item": 5
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k00c_window"
+  },
+  {
+   "k": "text",
+   "item": 6
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "vyhodnoy",
+   "bg": "k02_mcdonalds",
+   "label": 7
+  },
+  {
+   "k": "raw",
+   "text": "@bg k02d_shestyorka"
+  },
+  {
+   "k": "text",
+   "item": 8
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k02b_cinema"
+  },
+  {
+   "k": "text",
+   "item": 9
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k02c_cash"
+  },
+  {
+   "k": "text",
+   "item": 10
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 11
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k02_mcdonalds"
+  },
+  {
+   "k": "text",
+   "item": 12
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 13
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "vtornik",
+   "bg": "f06_club_door",
+   "label": 14
+  },
+  {
+   "k": "raw",
+   "text": "@music buden"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k03d_club_door_crowd"
+  },
+  {
+   "k": "text",
+   "item": 15
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_club_back"
+  },
+  {
+   "k": "text",
+   "item": 16
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_club_table"
+  },
+  {
+   "k": "text",
+   "item": 17
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_club_merc"
+  },
+  {
+   "k": "text",
+   "item": 18
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_flat_door"
+  },
+  {
+   "k": "text",
+   "item": 19
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_flat_dark"
+  },
+  {
+   "k": "text",
+   "item": 20
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_flat_bed"
+  },
+  {
+   "k": "text",
+   "item": 21
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg f06_car_night2"
+  },
+  {
+   "k": "text",
+   "item": 22
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k03_yard_merc_night"
+  },
+  {
+   "k": "text",
+   "item": 23
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 24
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 25
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "skameyka",
+   "bg": "k05a_bench_shoulder",
+   "label": 26
+  },
+  {
+   "k": "raw",
+   "text": "@music buden"
+  },
+  {
+   "k": "text",
+   "item": 27
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 28
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 29
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k05e_bench_face"
+  },
+  {
+   "k": "text",
+   "item": 30
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k05k_bench_leaf_grip"
+  },
+  {
+   "k": "text",
+   "item": 31
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 32
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k05a_bench_shoulder"
+  },
+  {
+   "k": "text",
+   "item": 33
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 34
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k05e_bench_face"
+  },
+  {
+   "k": "text",
+   "item": 35
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k05a_bench_shoulder"
+  },
+  {
+   "k": "text",
+   "item": 36
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 37
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 38
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k05e_bench_face"
+  },
+  {
+   "k": "text",
+   "item": 39
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k05a_bench_shoulder"
+  },
+  {
+   "k": "text",
+   "item": 40
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k05g_bench_look"
+  },
+  {
+   "k": "text",
+   "item": 41
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k05c_bench_leaving"
+  },
+  {
+   "k": "text",
+   "item": 42
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "sreda",
+   "bg": "k01_yard_day",
+   "label": 43
+  },
+  {
+   "k": "raw",
+   "text": "@music buden"
+  },
+  {
+   "k": "text",
+   "item": 44
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "node",
+   "id": "vecher",
+   "bg": "k01_vecher_phone",
+   "label": 45
+  },
+  {
+   "k": "raw",
+   "text": "@music buden"
+  },
+  {
+   "k": "raw",
+   "text": "@bg k01_vecher_phone"
+  },
+  {
+   "k": "text",
+   "item": 46
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 47
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 48
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 49
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 50
+  },
+  {
+   "k": "blank"
+  },
+  {
+   "k": "text",
+   "item": 51
+  }
+ ],
+ "items": [
+  {
+   "id": 0,
+   "kind": "label",
+   "ru": "Воскресенье",
+   "en": "Sunday"
+  },
+  {
+   "id": 1,
+   "kind": "text",
+   "ru": "Будильник она не завела с вечера: в выходной он не нужен. И проснулась сама — от солнца. Полоса света лежала поперёк обоев, и в ней медленно поворачивалась пыль.",
+   "en": "She hadn’t set her alarm the night before: no need for it on a day off. And she woke on her own—from the sun. A strip of light lay across the wallpaper, and dust turned slowly inside it."
+  },
+  {
+   "id": 2,
+   "kind": "text",
+   "ru": "Половина двенадцатого. Форточка была открыта всю ночь, и в комнате стоял холод. В квартире тихо, на кухне бормотало радио, во дворе кто-то выбивал ковёр — глухо, с паузами.",
+   "en": "Half past eleven. The vent window had stood open all night, and the room was cold. The apartment was quiet, the radio muttered in the kitchen, and out in the yard someone was beating a carpet—dully, with pauses."
+  },
+  {
+   "id": 3,
+   "kind": "text",
+   "ru": "На столе лежали конспекты, чашка от вчерашнего чая и две кассеты. На коробках чужой рукой, крупно, синей пастой: «Наутилус» и «Чиж». Кассеты были переписаны с чужого магнитофона, и она знала, чей это почерк.",
+   "en": "On the desk lay her lecture notes, a cup left from yesterday’s tea, and two cassettes. Across the cases, in someone else’s hand, in large blue ballpoint letters: “Nautilus” and “Chizh.” The tapes had been dubbed off someone else’s deck, and she knew the handwriting."
+  },
+  {
+   "id": 4,
+   "kind": "text",
+   "ru": "Костя жил в соседнем подъезде и был на год старше — единственное преимущество, которое у него было. Он добивался её с весны: встречал у троллейбуса после пар и шёл с ней до подъезда, приносил кассеты. С шестнадцати подрабатывал в гараже у знакомого — руки всегда чёрные, как ни отмывай, — и всё, что зарабатывал, уходило в отцовскую «шестёрку»: она просила то глушитель, то резину. Саму машину ему давали только по воскресеньям.",
+   "en": "Kostya lived in the next entrance over and was a year older—the only advantage he had. He had been after her since spring: meeting her at the trolleybus after class and walking her to her entrance, bringing her tapes. Since sixteen he had picked up work in a friend’s garage—his hands were always black, no matter how hard he scrubbed them—and everything he earned went into his father’s old Lada: first it needed a muffler, then tires. He was only let have the car itself on Sundays."
+  },
+  {
+   "id": 5,
+   "kind": "text",
+   "ru": "На кухне мама пила чай и слушала «Маяк». «Ты бы хоть вставала как человек», — сказала она без злости. «Выходной». — «Вот именно». Про Костю у мамы была одна фраза, всегда одна и та же: «сын слесаря с третьего этажа». Дальше можно было не продолжать — там уже всё было сказано, просто вслух не произносилось.",
+   "en": "In the kitchen Mom was drinking tea and listening to Mayak. “You could at least get up like a human being,” she said without malice. “It’s my day off.” “Exactly.” For Kostya, Mom had a single phrase, always the same: “the locksmith’s son from the third floor.” There was no need to go on—everything had already been said, just never spoken aloud."
+  },
+  {
+   "id": 6,
+   "kind": "text",
+   "ru": "Она стояла у окна с чашкой и никуда не спешила. Двор был залит солнцем, листва лежала вдоль бордюра, из форточки тянуло мокрой листвой и дымом. До вечера от неё ничего не требовалось.",
+   "en": "She stood by the window with her cup, in no hurry to go anywhere. The yard was flooded with sun, fallen leaves lay along the curb, and the smell of wet leaves and smoke drifted in through the vent window. Nothing was expected of her until evening."
+  },
+  {
+   "id": 7,
+   "kind": "label",
+   "ru": "Кино и Макдональдс",
+   "en": "The Movies and McDonald's"
+  },
+  {
+   "id": 8,
+   "kind": "text",
+   "ru": "В воскресенье ему дали отцовскую «шестёрку», и он вёл осторожно, обеими руками на руле, будто ему доверили что-то очень дорогое. За всю дорогу он сказал три слова, и все три — про машину.",
+   "en": "On Sunday he was given his father’s old Lada, and he drove carefully, both hands on the wheel, as though he’d been trusted with something priceless. The whole way there he said three words, and all three were about the car."
+  },
+  {
+   "id": 9,
+   "kind": "text",
+   "ru": "Денег хватило на кино и на «Макдональдс». В кино она положила голову ему на плечо — просто потому, что было неудобно сидеть, — а он до конца сеанса боялся вздохнуть.",
+   "en": "There was enough money for the movies and for McDonald's. At the movies she rested her head on his shoulder—only because the seat was uncomfortable—and he barely dared breathe until the credits rolled."
+  },
+  {
+   "id": 10,
+   "kind": "text",
+   "ru": "У кассы он считал мелочь, а она смотрела в сторону, на плакат с клоуном, и делала вид, что изучает меню. Она сказала: «Давай я». Он сказал: «У меня есть». Мелочи не хватило на два больших.",
+   "en": "At the counter he counted out small change while she looked away, at a poster of the clown, pretending to study the menu. She said, “Let me.” He said, “I’ve got it.” The change fell short of two larges."
+  },
+  {
+   "id": 11,
+   "kind": "text",
+   "ru": "У неё в сумке лежало больше, чем у него в кармане. Она промолчала — не из жадности, а потому, что не знала, как это сказать, чтобы не обидеть.",
+   "en": "She had more in her bag than he had in his pocket. She kept quiet—not out of stinginess, but because she didn’t know how to say it without hurting his pride."
+  },
+  {
+   "id": 12,
+   "kind": "text",
+   "ru": "Потом они сидели у окна. Она ела картошку, облизывала пальцы и смеялась над парнем, который не мог открыть коробку. Он смотрел, как она смеётся, и запоминал.",
+   "en": "Afterward they sat by the window. She ate her fries, licked her fingers, and laughed at a guy struggling to open his box. He watched her laugh and committed it to memory."
+  },
+  {
+   "id": 13,
+   "kind": "text",
+   "ru": "С этого дня он стал на что-то надеяться. Надежда была нелепая и тихая: позвонить, придумать повод, принести гвоздики. Она брала трубку. Она не отказывала. Она и не обещала — так умеют только в восемнадцать, когда вся жизнь ещё впереди и ни одна дверь не захлопнулась.",
+   "en": "From that day on he started hoping for something. It was a foolish, quiet hope: to call, to make up an excuse, to bring carnations. She picked up the phone. She didn’t turn him down. She didn’t promise anything either—you only know how to do that at eighteen, when your whole life is still ahead of you and not a single door has slammed shut."
+  },
+  {
+   "id": 14,
+   "kind": "label",
+   "ru": "Вторник",
+   "en": "Tuesday"
+  },
+  {
+   "id": 15,
+   "kind": "text",
+   "ru": "Во вторник у неё была смена в клубе. Четвёртый вторник подряд — она уже не считала.",
+   "en": "On Tuesday she had a shift at the club. Her fourth Tuesday in a row—she’d stopped keeping count."
+  },
+  {
+   "id": 16,
+   "kind": "text",
+   "ru": "Подсобка, фартук на гвозде, к девяти ног не чувствуешь.",
+   "en": "The back room, her apron on a nail, and by nine you can’t feel your legs."
+  },
+  {
+   "id": 17,
+   "kind": "text",
+   "ru": "За угловым столиком сидел Аркадий. Конверт он оставлял на столике, не в руки.",
+   "en": "Arkady sat at the corner table. He always left the envelope on the table, never handed it to her."
+  },
+  {
+   "id": 18,
+   "kind": "text",
+   "ru": "В начале седьмого она села в чёрный «мерседес», и машина поехала не домой.",
+   "en": "Just past six she got into the black Mercedes, and the car didn’t head toward home."
+  },
+  {
+   "id": 19,
+   "kind": "text",
+   "ru": "Квартира снятая, чужая: тяжёлые шторы, ровный паркет, ни одной фотографии на стенах.",
+   "en": "A rented apartment, someone else’s: heavy curtains, level parquet, not a single photograph on the walls."
+  },
+  {
+   "id": 20,
+   "kind": "text",
+   "ru": "Дверь закрылась. В прихожей остался свет, а на стуле — галстук.",
+   "en": "The door clicked shut. The light stayed on in the hall, and a tie lay across the chair."
+  },
+  {
+   "id": 21,
+   "kind": "text",
+   "ru": "Смятая кровать, одна туфля на полу, часы на тумбочке.",
+   "en": "A rumpled bed, one shoe on the floor, a watch on the nightstand."
+  },
+  {
+   "id": 22,
+   "kind": "text",
+   "ru": "Обратно её вёз тот же «мерседес».",
+   "en": "The same Mercedes took her back."
+  },
+  {
+   "id": 23,
+   "kind": "text",
+   "ru": "Машина встала у бордюра, двигатель работал на холостых. Костя стоял у подъезда уже полчаса: пришёл без повода, в кармане лежала кассета, подписанная его почерком. Он шагнул назад, в тень у баков.",
+   "en": "The car pulled up to the curb, engine idling. Kostya had been standing outside the entrance for half an hour already: he’d come for no reason, a cassette labeled in his handwriting in his pocket. He stepped back into the shadow by the dumpsters."
+  },
+  {
+   "id": 24,
+   "kind": "text",
+   "ru": "Она вышла первой, не спеша, поправляя куртку. Мужчина в пальто обошёл машину и придержал ей дверь — не потому, что было тяжело, а потому, что так было принято в его мире. Часы с браслетом блеснули.",
+   "en": "She got out first, unhurried, adjusting her jacket. The man in the overcoat walked around the car and held her door—not because it was heavy, but because that was how things were done in his world. A watch with a metal band caught the light."
+  },
+  {
+   "id": 25,
+   "kind": "text",
+   "ru": "Окликнуть не получилось — горло не дало. Машина уехала. Кассета осталась в кармане, и он весь вечер чувствовал её ребро через подкладку.",
+   "en": "He tried to call out, but his throat closed up. The car pulled away. The cassette stayed in his pocket, its edge pressing through the lining all evening."
+  },
+  {
+   "id": 26,
+   "kind": "label",
+   "ru": "Скамейка",
+   "en": "The Bench"
+  },
+  {
+   "id": 27,
+   "kind": "text",
+   "ru": "Он постоял ещё немного, вышел из-за баков и сел на скамейку первым.",
+   "en": "He stood there a little longer, stepped out from behind the dumpsters, and sat down on the bench first."
+  },
+  {
+   "id": 28,
+   "kind": "text",
+   "ru": "«Ты чего?» — «Ничего. Просто». Она села рядом, будто делала ему одолжение.",
+   "en": "“What’s up with you?” “Nothing. Just sitting.” She sat down beside him as if doing him a favor."
+  },
+  {
+   "id": 29,
+   "kind": "text",
+   "ru": "Он спросил не про машину, а про марку. «Это «мерседес»?» — «Не знаю. Чёрный». Он кивнул, будто это что-то объясняло.",
+   "en": "He didn’t ask about the car—he asked about the make. “Was that a Mercedes?” “I don’t know. A black one.” He nodded, as if that explained something."
+  },
+  {
+   "id": 30,
+   "kind": "text",
+   "ru": "Потом всё-таки: «Кто он?» — «Аркадий». — «И?» — «И ничего». Она смотрела прямо, без вины, и от этого было хуже, чем если бы она врала.",
+   "en": "Then, finally: “Who is he?” “Arkady.” “And?” “And nothing.” She looked straight ahead, without guilt, which was worse than if she had lied."
+  },
+  {
+   "id": 31,
+   "kind": "text",
+   "ru": "«Ты у него была?» Она подняла с асфальта мокрый лист и стала отрывать от него по кусочку. «Была». И больше ничего. В темноте это звучало не как признание, а как погода.",
+   "en": "“Were you at his place?” She picked a wet leaf off the asphalt and began tearing it apart piece by piece. “I was.” Nothing more. In the dark it didn’t sound like a confession—it sounded like the weather."
+  },
+  {
+   "id": 32,
+   "kind": "text",
+   "ru": "Он ждал, что она начнёт объяснять, скажет, что вышло случайно, что ничего не значит. Она молчала, и в этом молчании было всё: за него не держались.",
+   "en": "He waited for her to start explaining, to say it had happened by accident, that it didn’t mean anything. She stayed quiet, and everything was right there in that silence: she wasn’t holding on to him."
+  },
+  {
+   "id": 33,
+   "kind": "text",
+   "ru": "«Он тебе нравится?» — «Он мне ничего не обещает». — «А я?» — «Ты хороший, Костя». Он засмеялся коротко и нехорошо. «Ты это как приговор сказала». — «Я это как есть сказала».",
+   "en": "“Do you like him?” “He doesn’t make me any promises.” “What about me?” “You’re a good guy, Kostya.” He gave a short, ugly laugh. “You said that like a sentence.” “I said it the way it is.”"
+  },
+  {
+   "id": 34,
+   "kind": "text",
+   "ru": "«Мне с тобой легко. Как с братом». Она сказала и сама поморщилась — понимала, что жестоко, но мягче не выходило.",
+   "en": "“It’s easy with you. Like with a brother.” She winced as soon as she said it—she knew it was cruel, but there was no softer way to put it."
+  },
+  {
+   "id": 35,
+   "kind": "text",
+   "ru": "«А с ним?» — «А с ним ничего не легко». Она наконец отбросила лист. «Я не хочу всю жизнь считать мелочь у кассы. И дело не в тебе. Я про себя».",
+   "en": "“And with him?” “Nothing’s easy with him.” She finally tossed the stem of the leaf aside. “I don’t want to spend my whole life counting small change at a counter. And it’s not about you. I’m talking about myself.”"
+  },
+  {
+   "id": 36,
+   "kind": "text",
+   "ru": "«Всё, что у нас есть, — это кино и «Макдональдс». Раз в неделю. И то не всегда». — «А я?» Она не ответила.",
+   "en": "“All we’ve got is the movies and McDonald's. Once a week. And not even every week.” “What about me?” She didn’t answer."
+  },
+  {
+   "id": 37,
+   "kind": "text",
+   "ru": "«А вдруг я заболею? — сказала она тише. — Кто тогда будет считать эту мелочь?»",
+   "en": "“What if I get sick?” she said more quietly. “Who’s going to count that small change then?”"
+  },
+  {
+   "id": 38,
+   "kind": "text",
+   "ru": "«У меня нет даже своего собственного угла. И не предвидится. Не могу взять котёнка — мама будет против». — «Ну и что?» — «А то, Костя. Ничего хорошего».",
+   "en": "“I don’t even have a corner of my own. And there isn’t one in sight. I can’t even get a kitten—Mom wouldn’t allow it.” “So what?” “So everything, Kostya. There’s nothing good about it.”"
+  },
+  {
+   "id": 39,
+   "kind": "text",
+   "ru": "«Я на истфаке. Историей сейчас много не заработаешь. Увы». Она сказала это почти весело, и от этого стало совсем плохо.",
+   "en": "“I’m in the history faculty. You don’t make much money in history these days. Alas.” She said it almost brightly, which made the whole thing unbearable."
+  },
+  {
+   "id": 40,
+   "kind": "text",
+   "ru": "Он смотрел на свои руки и молчал так долго, что стало слышно, как где-то на пятом этаже включили чайник.",
+   "en": "He stared at his hands, silent for so long that from somewhere up on the fifth floor came the click of a kettle switching on."
+  },
+  {
+   "id": 41,
+   "kind": "text",
+   "ru": "Он открыл рот, чтобы сказать что-то взрослое и окончательное, и не сказал.",
+   "en": "He opened his mouth to say something grown-up and final, and didn’t."
+  },
+  {
+   "id": 42,
+   "kind": "text",
+   "ru": "Она не стала ему помогать. Он встал, сунул руки в карманы и пошёл к своему подъезду — не прощаясь, но и не так, как уходят насовсем.",
+   "en": "She didn’t make it any easier for him. He stood up, shoved his hands into his pockets, and walked toward his entrance—without saying goodbye, though not like someone leaving for good, either."
+  },
+  {
+   "id": 43,
+   "kind": "label",
+   "ru": "Среда",
+   "en": "Wednesday"
+  },
+  {
+   "id": 44,
+   "kind": "text",
+   "ru": "В среду утром она шла на пары и думала, что ничего не решила. За окнами жгли листву, в троллейбусе пахло мокрым пальто. Денег у неё было достаточно: стипендия, мамины, и конверты, которые она не тратила, а складывала в коробку из-под чая.",
+   "en": "On Wednesday morning she rode to class thinking she hadn’t decided anything. Outside the windows they were burning leaves; inside the trolleybus it smelled of wet wool coats. She had plenty of money: her stipend, what Mom gave her, and the envelopes she didn’t spend, tucking them away instead in an old tea tin."
+  },
+  {
+   "id": 45,
+   "kind": "label",
+   "ru": "Вечер",
+   "en": "Evening"
+  },
+  {
+   "id": 46,
+   "kind": "text",
+   "ru": "Домой она пришла в начале девятого, и в прихожей уже пахло жареной картошкой. Мама сидела на кухне с газетой; за окном было темно, и в стекле отражалась лампа.",
+   "en": "She got home just after eight, and the hallway already smelled of fried potatoes. Mom was sitting in the kitchen with the paper; it was dark outside, the lamp reflected in the windowpane."
+  },
+  {
+   "id": 47,
+   "kind": "text",
+   "ru": "Телефон зазвонил, когда она осталась в носках и ещё не решила, куда себя деть. Мама не встала: в этом доме к телефону шёл тот, кто ближе.",
+   "en": "The phone rang while she was standing there in her socks, still unsure what to do with herself. Mom didn’t get up: in their apartment, whoever was closer answered the phone."
+  },
+  {
+   "id": 48,
+   "kind": "text",
+   "ru": "«Алло». — «Это я». Он сказал это так, будто они виделись час назад, а не вчера вечером. Она прислонилась плечом к стене, прижала трубку и стала смотреть на своё отражение в зеркале.",
+   "en": "“Hello.” “It’s me.” He said it as if they’d seen each other an hour ago rather than the night before. She leaned one shoulder against the wall, pressed the receiver to her ear, and watched her reflection in the mirror."
+  },
+  {
+   "id": 49,
+   "kind": "text",
+   "ru": "Говорили о пустяках: что на выходных в кино идёт новый фильм, что у него в гараже опять что-то стучит, что к утру обещали заморозки.",
+   "en": "They talked about nothing in particular: a new movie opening that weekend, a knocking sound that had started up again in the garage, frost forecast before morning."
+  },
+  {
+   "id": 50,
+   "kind": "text",
+   "ru": "Из кухни, не оборачиваясь: «Кто это?» — «Костя». — «А». И перевернула страницу.",
+   "en": "From the kitchen, without turning around: “Who was that?” “Kostya.” “Oh.” And she turned the page."
+  },
+  {
+   "id": 51,
+   "kind": "text",
+   "ru": "Он не спросил про вторник. Она не сказала. «Ну, пока». — «Пока». Оба говорили о пустяках — и оба знали, о чём они на самом деле молчат.",
+   "en": "He didn’t ask about Tuesday. She didn’t bring it up. “Well, bye.” “Bye.” Both of them talked about nothing—and both knew perfectly well what they were keeping quiet about."
+  }
+ ],
+ "cost": 5.1754,
+ "log": [
+  {
+   "step": "translate",
+   "model": "anthropic/claude-opus-4.8",
+   "cost": 2.978,
+   "items": 52
+  },
+  {
+   "step": "edit",
+   "model": "google/gemini-4-carbon",
+   "cost": 2.1974,
+   "items": 52,
+   "changed": 45
+  }
+ ]
+}

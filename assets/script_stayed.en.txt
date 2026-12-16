@@ -1,0 +1,533 @@
+# Script: How Sveta Stayed. Moscow, 1996.
+# Format: a line "# node: id | Chapter | frame" starts a node, a blank line
+# separates pages and everything else is the text of a page.
+# "# music: key | file.mp3" turns the music on for the whole novella.
+# "@bg name" gives a page its own frame; "@music/@fx/@sfx key" — page effects.
+# "# fork: node | label A | node A | label B | node B" — a choice at the end of a node.
+# end: End of Episode Two
+# title: How Sveta Stayed
+# episode: November 1996
+# music: vyhodnoy | stories_vyhodnoy5b.mp3
+# music: buden | stories_buden.mp3
+# music: pusto | stories_posle_pusto.mp3
+# music: zhizn | stories_posle_zhizn.mp3
+
+# node: chetverg | November Seventh | n01_november
+@music vyhodnoy
+On November seventh there were no classes at the university. At ten Olya called: “Three tickets to our Moscow State University student theatre just fell out of the sky, for ‘The Ingenious Lover.’ Me, you—who’s our third?”
+
+Olya had gotten the tickets. Olya was a go-getter: she knew how to talk to the department and to the woman at the front desk in the exact same tone, and at the box office things opened up for her that stayed shut to everyone else.
+
+Getting three tickets was easier for her than getting one was for a single person.
+
+@bg k01_utro_phone3
+
+Sveta went quiet for a moment. She wanted to invite Arkady—and didn’t: he was thirteen years older than everyone else in her life all at once, and there was no inviting him to the theatre with two eighteen-year-olds, even if he would have come.
+
+So she said, “There’s a guy. Kostya.” She called him: “Come on, let’s get out for a bit, enjoy the holiday.” Kostya stayed quiet so long she had time to regret asking.
+
+Then he said, “I’ll pick you up at two-thirty.” And he pulled up in his father’s old Lada—they’d given him the car for the whole day—driving with both hands on the wheel, the way people drive something that isn’t theirs.
+
+@bg n02a_theatre_entrance
+Olya was waiting by the entrance. Sveta didn’t introduce them: Olya was in the same year as her at university, while she had known Kostya since school—the two of them laid eyes on each other for the first time.
+
+“Olya.” “Kostya.” Olya offered her hand, Kostya shook it like a grown man, and both of them immediately turned toward the playbill.
+
+Outside the theatre it smelled of wet asphalt and fried pies from the snack bar. The woman in the cloakroom took three coats and handed back three tags, mixing up whose was whose.
+
+@bg n02b_theatre_hall
+The hall was small, two hundred seats or so, and people kept their coats on: the heat barely worked.
+
+They were putting on “The Ingenious Lover.” On stage a girl wanted one thing and said another: she laughed when she wanted to cry, turned down the man she had chosen, and led everyone around by the nose so neatly that the object of her affection trailed after her as if tethered, without the faintest idea what was going on.
+
+Sveta watched the stage and recognized it. She had staged a play of her own today: she hadn’t invited Kostya because she wanted to go to the theatre.
+
+She needed to see how he would carry himself next to another girl. To see whether he would choose her if the choice cost him anything at all.
+
+Between the second and third acts the love game grew more brazen still: the heroine handed the hero over to her rival so he would come back on his own. The audience laughed; Sveta didn’t.
+
+She kept waiting for Kostya to turn to her, ask something, lean in.
+
+Kostya kept his eyes on the stage.
+
+@bg n02c_theatre_buffet
+At intermission there was the snack bar: buttercream pastries, soda, coffee out of a big urn.
+
+Sveta took a pastry and a coffee. The coffee was watery and hot, in a thick cup, and she held it with both hands to warm up.
+
+When she came back, Olya and Kostya were standing by the window. Olya had taken his arm—easily, the way you take an acquaintance’s arm—and was saying something right into his ear, and Kostya was laughing the way he had never once laughed around Sveta.
+
+Sveta ate her pastry alone by a column. The buttercream stuck to the roof of her mouth, the coffee went cold, and neither was to blame.
+
+She watched them and understood that the play had ended here, not on stage, and that she had lost it.
+
+Only it wasn’t Kostya she had lost.
+
+Herself. She was the one who had set up the test—to see whether he would stay. He hadn’t stayed. And it was the most honest thing that happened all evening.
+
+@bg k02d_shestyorka_night
+They drove back in the old Lada: Olya in front, Sveta in back behind the driver. The whole way she stared at the backs of two heads.
+
+Outside her entrance Kostya pulled over, got out, and opened her door—the back right—and stood waiting until she went into the entrance.
+
+Then the car turned around and drove off home, to Olya’s. Sveta watched it from the stairwell window between the third and fourth floors.
+
+@bg k01_vecher_phone
+That evening Olya called on her own and came straight out with it, no run-up: “I like him. I don’t know how it happened.”
+
+“So?” “You’re not mad?”
+
+“I’m not mad,” Sveta said. And it was true: she remembered the bench, the wet leaf between her fingers, and how she had told him about her brother.
+
+“He’s a good guy,” she said. “Only he’s always counting small change at the register.” “I know.” “And you’re going to count it with him?” Olya went quiet for a beat. “I am.”
+
+Sveta hung up and stood by the window a little longer. Outside the glass it was raining, and nothing was reflected in it.
+
+# node: vtornik | Tuesday | n03_snow_tuesday
+@music buden
+On Tuesday it snowed—the first snow, wet. It lay on the lawns, melted at once on the asphalt, and the city grew quieter.
+
+@bg k03d_club_door_crowd_two
+She got to the club by four. It was an ordinary shift: apron, tray, six tables, and by nine you couldn’t feel your feet.
+
+@bg f06_club_table
+Arkady was sitting at the corner table. He didn’t motion her over or look her way—he was simply there, and that was enough. The envelope he left on the table, not in her hand.
+
+@bg n03b_club_door_police
+Shortly after six she stepped outside—not to smoke, just to breathe—and saw Arkady by his car.
+
+A policeman from the patrol walked up to him, the one who had been hanging around outside the building next door all evening. Walked up and drew himself straight—not by the book, just the way men straighten up before someone they’ve known a long time.
+
+“Arkady Alexandrovich. And here I thought you were away.”
+
+“I’m back,” Arkady said.
+
+“Understood.” The policeman paused a moment. “Only around here without you…” He left it unfinished. “Well, welcome back.”
+
+Arkady gave him a nod, the way you nod to your own, and nothing more. The policeman looked at Sveta a second longer than necessary and stepped away.
+
+@bg n03c_club_merc_snow
+She said, “I need to talk to you.” And she got into the car first.
+
+@bg f06_car_night2_rain
+The car moved along the embankment while snow fell outside: the wipers swept it off the windshield, the streetlights blurred, white flakes rushed toward them. She said, “I’m leaving the club.”
+
+He didn’t ask why. He asked, “Where to?” “Nowhere. I’m studying at the history faculty.”
+
+“Then I’ll pick you up from the university,” he said. “Do you know where it is?” “I know. There’s more than one history faculty in Moscow, and I found yours.” “As if you had the right?” “As if I did.”
+
+She laughed—for the first time that evening and, probably, the first time in front of him.
+
+# node: noch | The Apartment | f06_flat_dark
+@music buden
+The same apartment: heavy curtains, even parquet, not a single photograph on the walls.
+
+@bg f06_flat_bed
+Afterward she sat on the edge of the bed doing up her buttons while he lay staring at the ceiling. The clock on the nightstand ticked loudly.
+
+“I finished a piece of business,” he said. “One long one.” She didn’t ask what kind. He waited, and didn’t explain.
+
+“Now I’m free.” She thought he meant his wife, when he meant the business.
+
+He turned to her, and his voice was different—not the one he used in the car and at the club.
+
+“Aren’t you scared?” he asked. “Right now?” “With me. I’m not a simple man, and the business I run isn’t simple. And our difference in age, if you count it up, is thirteen years. When you were born, I was in seventh grade.” “So what?” “I’ll have time to grow tired before you even begin.”
+
+“Then don’t count,” she said.
+
+He went quiet for a moment. “All right. I won’t.” And it was the first thing he’d said all evening not like a man who had already decided everything.
+
+“Only I don’t know how to do anything. I’m in my first year.”
+
+He sat up. “You’ll learn.” “And if I don’t?” “Then I’ll teach you.”
+
+She wanted to say something grown-up and cautious—and didn’t. Instead she said, “Yes.” Simply, out loud, once.
+
+He looked at her as if she’d tricked him, and laughed. She laughed too—and it came easier than anything she had said all year.
+
+“Then let’s drive over to your Mom’s,” he said. “Have a talk. I think our paths crossed somewhere.”
+
+“Now? At night?” “Why wait?” “She’s asleep.” “We’ll wake her.”
+
+Sveta pictured Mom in her housecoat, the kitchen, the bulb over the table—and nodded.
+
+# node: dvor | The Courtyard | f06_car_night2_rain
+@music buden
+They drove back fast and in silence. The snow fell; the wipers clicked.
+
+@bg n04d_yard_car_closed
+The car pulled up to the curb, the engine idling. Three out of fifty windows were lit.
+
+@bg n03d_car_hands
+He didn’t cut the engine or get out right away. He sat with his hands resting on the wheel, watching the snow fall in the headlights.
+
+“What will I tell Mom?” she asked. “The truth. That I love you and that I’m thirty-one.” “She’ll ask what you live on.” “Tell her: my business and you.”
+
+He took her hand—simply, the way you take what’s yours—and held it while he spoke: “She’ll ask about my age. Tell her as it is.” “She’ll say you’re old enough to be my father.” “Thirteen years. Not your father.”
+
+@bg n04d_yard_car_closed
+In the headlights, right by the entrance, stood a man. Not walking, not smoking, not shifting from foot to foot—standing there looking at the car.
+
+She wanted to say: there’s someone over there. She said something else: “Looks like someone’s waiting for us.”
+
+“Don’t look over there,” he said evenly. “And when we get out, don’t turn around.” “Is it for you?” “For me.” “Who is he?” “Nobody now.”
+
+He said it calmly, the way people talk about a line at the register. And for the first time all evening she thought not about Mom, but about what would come after Mom.
+
+@bg n03d_car_hands
+He took her hand—the same one he’d been holding a minute ago—and squeezed harder. “Don’t be afraid. This isn’t about you.”
+
+Then he turned and kissed her—unhurriedly, as if a whole life lay ahead of them rather than a conversation with her Mom. He smelled of frost and faintly of gasoline.
+
+@bg n04e_yard_exit_door
+When he opened the door, the man by the entrance was already gone. The courtyard was empty: snow, headlights sweeping the wall, three lit windows out of fifty.
+
+He got out first and walked around the car to hold her door. The metal band of his watch glinted.
+
+@bg n04b_pov_vystrel
+@sfx vystrely_dvor
+Three shots rang out matter-of-factly, without an echo: two into him, one into her.
+
+Every smell hit at once: sour gunpowder—dry like a matchbox, only thicker and meaner; then blood, warm and salty, hotter than everything around it, and that was more terrifying than the shots.
+
+It also smelled of wet wool coat, snow on asphalt, someone else’s cologne mixed with exhaust fumes. And the leather seat, warmed by the drive—that smell lingered longest of all.
+
+Anyone who remembers the smell of gunpowder and blood won’t mistake it for anything else. The rest only she remembers, and she has no reason to remember it anymore.
+
+@bg n04_yard_shots
+@sfx osechka
+The fourth shot never came. A click—and silence. He didn’t lower the pistol right away: he stood there, watching how they lay.
+
+The shooter was no boy: coat, winter hat, steady hands. Men like that had learned their trade back in the Soviet Union, and now worked for envelopes.
+
+@fx migalki
+@sfx sirena
+Right then a siren blared from around the corner. He cursed under his breath, shoved the pistol under his coat, and ran—not rushing now, just fast.
+
+@sfx sirena
+They had been waiting for him. A car with a flashing light shot out from the far end of the courtyard, cutting off the exit, and the snow beneath it turned blue, then red.
+
+@bg n05_above
+After that, she was watching from above. It happens like that in dreams: you see yourself and don’t recognize who it is.
+
+The car, the open door, herself on the asphalt, him beside her. Snow was settling on her too.
+
+Arkady was no longer breathing. His eyes were open and held nothing—like glass without a reflection.
+
+And she didn’t want to leave. Her body didn’t want to: it lay there holding on to that courtyard, the asphalt, someone else’s coat in the snow.
+
+@bg n06_police
+The policeman crouched down, shone his flashlight, and said quietly, to no one, “Arkady Aleksandrovich…”—and nothing more, because the name was all he had to say.
+
+The policeman had recognized him right away. The same man who had spent all evening pacing outside the building next door.
+
+Then he looked up: “And who’s this?”
+
+And into his radio: “Got a body here, and a girl still breathing. Get a doctor, fast.”
+
+# node: koridor | The Light at the End | n07_koridor
+@music pusto
+@fx svet
+It went quiet. Not hospital-quiet, just gone—like being wrapped in cotton.
+
+@sfx sirena_skoraya 0.50
+The corridor was long and white, without a single door, and at the end of it stood a light.
+
+@sfx sirena_skoraya 0.50
+Voices came from the side, muffled, as if through a wall: “Pressure’s dropping.”—“Again.”—“One, two, three.”
+
+The light didn’t beckon and promised nothing. It was simply there, and it didn’t hurt.
+
+Going toward it was easy. Going back wasn’t.
+
+She stood in the corridor, deciding.
+
+# fork: koridor | Stay | ostatsya | Leave | uiti
+
+# node: ostatsya | Stay | n07_koridor
+@music pusto
+I didn’t walk into the light.
+
+Everything after that I know only from what they told me later, and from what stayed in scraps—and I still can’t tell whose is whose.
+
+@bg n13_coma_voda
+Four weeks. That’s what they told me later: four weeks between that courtyard and this ceiling.
+
+@bg n13_coma_voda
+@fx puls
+The first week was an underwater kingdom. Nothing. Darkness with no up or down, and the feel of water or cotton, dense and warm, offering no resistance.
+
+Time didn’t move. There was none of it there at all—neither long nor short.
+
+@sfx monitor_pisk
+Only sounds broke through from the world: I heard the monitor’s beep like a distant bell, steady as a metronome, and someone’s voice as if through deep water, where words lose their consonants.
+
+@bg n13_coma_vspyshka
+@fx vspyshka
+Then a single white flash, the smell of bleach, and a stranger’s palm on my wrist. And a blackout again.
+
+@bg n13_coma_voda
+@fx puls
+The second week was fragments. Laughter, a track of sunlight on water, his jacket on the back of a chair, a hand. He himself wasn’t there yet—only the clues the brain uses to piece a person together.
+
+And the fragments didn’t fit right: his voice came out of a radio, his face flashed in the mirror of a shop window. That’s how it is in dreams.
+
+@bg n14_coma_swadba
+The third week was a life that never was. The dreams grew vivid and coherent, and for the first time all of him was there.
+
+A wedding. A white dress, rings, the scent of freesia. His fingers trembled as he slipped the ring on, and he said, “I promised, didn’t I?”
+
+I didn’t remember him promising. In the dream, I did.
+
+@bg n14_coma_kipr
+Right after that—Cyprus. Blue sea, a white terrace, wine, his tan and his hair tousled by the wind.
+
+@bg n14_coma_polaroid
+There was one crack in paradise: I tried to take his picture and couldn’t. The Polaroid showed only the sea; he wasn’t in the frame. I pushed the thought away, and the dream gave me back my happy picture.
+
+@bg n14_coma_kipr
+And one more thing: the wine had an odd aftertaste, like rubbing alcohol. I didn’t stop to wonder where it came from.
+
+@bg n14_coma_karnaval
+The fourth week. First Brazil, carnival: samba, feathers, confetti, hot sweaty air, his palm pulling me through the crowd. I was certain I was living this life.
+
+I didn’t hear someone coughing behind the music.
+
+@bg n14_coma_sakura
+And at the very bottom of the carnival noise—Japan. Silence, pink-and-white petals, a park along a canal; we sat on a bench, and everything around us was completely quiet—as if the dream had worn itself out after the carnival.
+
+His hand rested on my belly. “He hears everything,” he said.
+
+I didn’t understand who he meant.
+
+And then from behind the trees, from beneath the rustle of cherry blossoms, came a thin child’s voice. It was calling me by name.
+
+A voice I had never heard before, yet knew at once, the way you know your own.
+
+“Mom. It’s time. It’s cold out there, and I’m waiting for you.”
+
+And the cherry blossoms began to fall. In an instant the whole park was a snow of petals, and through that snow, white bled through.
+
+@bg n15a_potolok_pov
+@fx off
+Ceiling. Lights. Faces.
+
+@bg n15_coma_potolok
+I opened my eyes and drew my first breath through the tube—and screamed, or tried to: there was no voice. Panic, strangers’ hands, someone holding me by the shoulders and saying, “shh, shh, that’s it, it’s all right.”
+
+And one last thread woven in: “She’s breathing!”—for a second I mistook that voice for the child’s.
+
+After that, I came to in fits and starts.
+
+The first time—panic. I reached out my hands, didn’t understand where I was, tried to shout “Arkady,” and got only a rasp: there was a tube in my throat.
+
+@bg n13_coma_voda
+Then darkness.
+
+@bg n15b_mama_u_krovati
+The second time was quieter. I heard Mom’s voice: “Sveta, can you hear me?”
+
+Mom was beside me, hunched inward, as if trying to make herself smaller so she wouldn’t frighten me. And for an instant I heard the child’s whisper again: “Mom.”
+
+I looked at Mom and forced out through the pain: “Arkady…”
+
+At first there was only light and beeping, with no names or dates. Then—fragments: the building, the car, the shots.
+
+Only on the second or third time, when Mom took my hand, did memory hit like an electric shock: Arkady, the shots, his body, the sirens—all at once.
+
+I didn’t scream or jerk away. I froze.
+
+Mom saw me go rigid and said quietly, “You remember. Forgive me for not telling you right away. I thought if I didn’t say it out loud…”
+
+I gave a slight shake of my head—not at her words, just that words had been needed at all. Everything was already right before my eyes.
+
+And then the whisper again. And this time it sounded not like an echo of a dream, but like an anchor: as long as someone inside me was calling “Mom,” I had no right to stay in that memory forever.
+
+@bg n16a_rehab_lying
+Then came neurology. Off the machine now, my voice hoarse, barely any feeling in my hands.
+
+@bg n16c_rehab_doctor
+The neurologist said matter-of-factly, “Let’s try getting you upright. By hand, no machine.”
+
+@bg n16d_rehab_team
+They sat me on the edge of the bed—that was already a victory. Then two nurses and Mom lifted me under the arms and around the waist.
+
+@bg n16_rehab_vertical
+I was standing. The world swam; my ears buzzed.
+
+At the sixth second my legs buckled, and they eased me back down.
+
+@bg n16d_rehab_team
+“We’ll try again tomorrow,” the doctor said.
+
+@bg n16e_rehab_mama
+Mom sat beside me and held my hand tightly: “You stood. Even if only for ten seconds.”
+
+“I can’t feel anything,” I whispered. “As if I’m not even here.”
+
+@bg n16f_rehab_hand
+Mom laid her palm on my knee: “Feel this. You’re here.”
+
+And again—a quiet whisper: “Mom.” I flinched and said nothing.
+
+@bg n16b_rehab_sit
+@music zhizn
+In my third month in the hospital, I started getting sick in the mornings. The nurse gave me a long look and wheeled me down for an ultrasound.
+
+@bg n16g_uzi
+“A boy,” the doctor said. “Twelve weeks along.”
+
+@bg n16h_rehab_count
+I lay there counting: November, December, January. All this time, a separate life of its own had been going on inside me, and nobody had noticed.
+
+@bg n07_hospital_parents
+The next day two people walked into the ward: a tall man in a dark suit and an older woman in a blue dress with pearls, neither of them quite thawed from the frost outside, neither knowing what to do with their hands.
+
+“We’re Arkady’s parents,” the man said. “He managed to tell us about you.”
+
+The woman perched on the edge of a chair without taking off her gloves. “We’ll take care of everything,” the man said. “Doctors, money. Whatever’s needed.”
+
+I looked at them and stayed silent. I wasn’t refusing—I just didn’t know what you say to something like that.
+
+“What will you name him?” the woman asked. “Arkady,” I said. It was the only thing I said the entire conversation.
+
+I found out about their first visit later, from Mom, and not right away.
+
+They had come while I was lying under the machine, understanding nothing: they looked through the glass, spoke with the doctor, left an envelope for the doctors and an envelope for Mom—and left.
+
+This time they didn’t leave any money. It was a different conversation.
+
+@bg n08_hospital_mandarins
+Kostya and Olya came together, bringing mandarins. There weren’t many, eight or so: they each ate one and left the rest for me. Olya peeled hers and dropped the rinds into the bin by the bed; Kostya said nothing and looked out the window.
+
+They always left arm in arm. I watched them go and felt nothing bad—only that everything would be different now.
+
+@bg n18_sanatorium
+After neurology I wasn’t discharged home, but to a sanatorium—to recover from a severe wound and a coma.
+
+The treatments were simple: massage, therapeutic exercise, physical therapy, mud baths. And Mom worked with me on buttons and spoons: fasteners, spoons, buttons—one a day.
+
+I arrived at the sanatorium with a walker and left with a cane.
+
+@bg n18_sveta_room
+At home it was like the hospital, only the walls were my own. Mom fed me, took me to the clinic, and made me walk “to the corner and back”—a little farther every day.
+
+By then I was already about four months pregnant. My belly was only just beginning to show.
+
+@bg n19_roddom
+In mid-July my son was born. Arkady.
+
+@bg n27_baby_room
+I dropped out of university and never re-enrolled. History waited and took no offense.
+
+Back then, at seventeen, I hadn’t entered the history faculty out of any love for history. Mom had insisted: not just anyone studies there, they have serious boys and girls from good families, you’ll find yourself a husband there too. I gave in. Now I know it was foolish: it wasn’t my choice and it wasn’t who I was.
+
+@bg n26_tea_parents
+Arkady’s parents owned a small chain of gas stations—three of them on the way out of Moscow, a warehouse, two cash offices.
+
+They mentioned to me once over tea that they needed a chief accountant, and couldn’t find a good one—whoever they hired, it never worked out. I nodded and thought: here’s my chance—not just to sit at home with my son, but to have real work: to be useful and stay busy, like everyone else.
+
+@bg n17_computer
+Three months of correspondence courses. And a modem: I discovered the internet right around then and stayed up on it at night while my son slept—everything was already spelled out on the accounting forums, you just had to ask and do it.
+
+Mom called it a passing fancy and waited for me to tire of it.
+
+@bg n18_books
+Six months after giving birth, I started there as chief accountant. And I pulled it off—not right away and not brilliantly, but I pulled it off.
+
+@bg n09_year_later
+I ended up with just the one life, and all of it was about my son. Men came and went; I held on to no one and regretted no one.
+
+@bg n11_daughter
+Olya and Kostya lived nearby. A year later they had a girl, and another year after that, a boy. We helped each other out: they picked my son up from preschool, and I watched theirs when Kostya was away on trips.
+
+@bg n20_kostya_aviaotryad
+After college Kostya joined a civil aviation unit and traveled all over the country—for a week at a time, sometimes two. He’d come back smelling of kerosene and scrub his hands the same way he used to in the garage—and still couldn’t get it off.
+
+@bg n23a_shestyorka_wash
+At first he drove his father’s old Lada. Then he bought one of his own—old, too, but well kept: he washed it in the courtyard and talked to it as if it were alive.
+
+@bg n23b_dacha_tlc
+About three years later another car appeared, a big Japanese one. On the rear window there was a yellow diamond with two little figures—“Baby on Board.” Kostya drove my son and me out to the dacha, and his driving was so steady that I fell asleep in the back seat: for the first time in years, I didn’t have to watch the road.
+
+@bg n24_sveta_peugeot
+I got my license too. Not out of any love for cars, just so I could get everywhere on my own without waiting on anyone. I bought a gray Peugeot—small, boring, the kind women buy when they don’t want to think about their car. I parked poorly, drove slowly, and was glad of it.
+
+@bg n21_syn_vzroslyy
+People often tell me I’m strong. I’m not strong. I just had somewhere to come back to.
+
+And something to come back for.
+
+Where, I had always known: Mom, my room, the table by the window, the cup on the table. Why, I found out in mid-July, when he cried out before I even had time to be afraid.
+
+Afterward I often wondered whether I had made the right choice back then. Not in the corridor—there I didn’t choose, I simply couldn’t make myself leave. Earlier: when I went to the club, when I got into his car, when I said “yes.”
+
+If I had stayed in the light back then, it all would have been shorter. And none of this would have existed: not my son, not these years, not the gray hair I now dye over.
+
+I won’t say it was all for the best. Not all of it. But none of what happened was for nothing: the club, the envelopes, the fear, the four weeks in the dark.
+
+I made the right choice. Not because what came after was easy, but because there was an after.
+
+# node: uiti | Leaving | n10_funeral
+@music pusto
+She rose. That’s what they told me later: she rose—and that was it.
+
+I don’t know what she saw there at the end of the corridor. I only know that she chose to leave, and that Moscow had two more dead that day.
+
+The funerals were in late November, with snow already on the ground. Both on the same day.
+
+The graves ended up side by side. His parents and her Mom decided it that way, and there was no one to argue with them.
+
+Not many people came. Olya and I stood a little to one side, hand in hand, and no one tried to part us.
+
+Her Mom stood alone in a black headscarf, holding her back straight—the way people hold themselves when there’s nothing left to hold on to.
+
+His parents came just that once and left before everyone else. They knew more about her than we did: he had had time to tell them.
+
+@bg n11_svetina_room
+Then came the search. Not at our place—at hers: Sveta’s room was turned upside down, drawers pulled out, bedding stripped, books, notebooks, and scattered hairpins on the floor.
+
+They took the tea tin—with the money, with the envelopes—and carried it off. Her Mom found out about those envelopes not from her daughter, but from the investigator.
+
+@bg n22_korobki
+She stood in the doorway of her apartment and watched strangers carry her daughter out in boxes.
+
+@bg n25_garage_night
+I was nineteen, and I had nothing to my name but my two hands. He had a car, an apartment, and money—and that had been enough. I made myself a promise: next time, I would be the one with the means.
+
+I had known planes and cars since I was a boy, and that’s where I started: first other people’s engines, then my own. Nobody gave me a leg up—I just worked, and the work paid off.
+
+Olya didn’t ask for details. All she knew was that I came home late and there was money in the house. She asked no questions—and I was grateful to her for it.
+
+@bg n11_daughter
+A year later Olya and I had a daughter. We named her Sveta. Olya wanted it, and I didn’t argue.
+
+Sometimes Olya would say “the second Sveta”—without even noticing what she’d said.
+
+The years went by all at once, somehow. I filled out, thickened through the neck, started saying “in our day”—and argued less and less.
+
+I had a big new car. I parked it outside the entrance, neither worrying over it nor taking any pride in it: just a thing to get around in.
+
+When our daughter was about five, she asked why we’d given her that name. We told her the truth as it was and took her to the cemetery.
+
+@bg n12b_daughter_shovels
+It was spring; the snow had melted, leaving old leaves and grit on the graves. We brought two small trowels and scraped the granite until it was clean.
+
+Our daughter stood beside us with a trowel in her hand. Her face wasn’t childlike at all—it had the look children get when they’ve been told the unvarnished truth.
+
+Two stones stand side by side. On one, lettered in gold: “Arkady, 06.08.1965—12.11.1996.” On the other, a large gold “S” followed by small letters, “veta,” and in spring you can see the whole thing: you can only make out the name if you already know what it says. That was how her Mom wanted it: “Let it just be Sveta.”
+
+Our daughter believes the first Sveta is her guardian angel. I don’t talk her out of it. Sometimes I believe it myself.
+
+@bg n12_grave
+Sveta stayed young. She is eighteen forever, and her autumn is forever that same one: ninety-six, wet leaves on the pavement, rain, the courtyard—an autumn without end and without winter.
+
+Sometimes I envy her—and am immediately ashamed of myself.
+
+She died at eighteen, before she’d made a single mistake you have to pay for. It fell to me to keep living—and for half those years, I’ve already paid my dues.
+
+You can’t compare the two, and there is nothing here to envy. Still, sometimes I think: she never had to find out what comes after. And I did.
+
+Sometimes I think the whole point of her life was to bring Olya and me together. Olya says that’s foolish.
+
+I don’t know. I think so all the same.
