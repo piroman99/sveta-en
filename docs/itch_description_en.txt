@@ -1,0 +1,74 @@
+# itch.io — English edition: page text (ready to paste)
+
+**Title**
+```
+Sveta · Stories
+```
+
+**Project URL**
+```
+sveta-stories
+```
+
+**Tagline**
+```
+Moscow, 1996. Three short visual novels about an eighteen-year-old student.
+```
+short variant:
+```
+Moscow, 1996. Three short visual novels, fully voiced.
+```
+
+**Description** — paste as is (Markdown on itch works)
+```
+**Sveta · Stories** — three short visual novels in English, fully voiced. Moscow, 1996.
+
+Sveta is eighteen and in her first year at university. Three stories, one heroine, one city.
+
+**An Ordinary Day of Sveta** — the most ordinary day of her life: an alarm clock, a tram, a lecture, a bus stop, the evening shift at a club.
+
+**How Sveta Spent Her Day Off (and What Came of It)** — a Sunday in October: golden leaves, cinema, McDonald's, a bench in the yard, and a conversation that changes everything.
+
+**How Sveta Stayed** — 7 November 1996: a student theatre, snow, a club, and three shots in the yard. There is a fork here: the good ending is the default, the bad one only if you choose it yourself.
+
+Click and the story moves on; every line is read aloud.
+
+**How to play**
+- Space, click or tap — next line; ← — back
+- Speed button: 1× / 1.5× / 2×
+- Progress is saved in your browser; "Contents" jumps to any scene
+- ♪ music, 🎙 voice, Aa font size
+
+**Content — one note before you start:** the stories are marked 18+ for smoking, alcohol, violence and the death of a character. There is no nudity and no explicit scene — the one night between the two leads stays behind a closed door. If you came looking for erotica, it is not here.
+
+Frames, music and voices were made with AI tools from the author's briefs; the text, frame selection, editing and sound are handmade. The English text was translated from Russian with AI models and edited by hand.
+
+Contact — on X: @piromanster (direct messages open), or by e-mail: piroman99@yandex.ru.
+```
+
+**Tags** (one by one, Enter after each; max 10)
+```
+visual-novel, anime, narrative, 1990s, russian, slice-of-life, story-rich, female-protagonist, historical, singleplayer
+```
+
+**Statement of AI usage**
+```
+Frames (illustrations) were generated with gpt-image-2 from the author's prompts and
+references. Music — lyria-3-5 and suno v6 from the author's briefs. Voices —
+gemini-3.8-flash-tts and elevenlabs-v4. The English translation and its line edit
+were done with AI models (Claude Opus 4.8, Gemini 4 Carbon) and corrected by hand.
+The Russian text, plot, frame selection, editing, sound balance and the build are
+handmade; no AI generated the game as a whole.
+```
+
+**Classification:** Games → HTML; Contains sensitive material ✓ (smoking, alcohol,
+violence, death of a character); Adult NSFW — no (no sexual content, no `mature` tag).
+
+---
+
+The same note for the three Russian itch pages (their English **Content:** line) —
+paste as a separate paragraph right after it:
+
+```
+One note before you start: the stories are marked 18+ for smoking, alcohol, violence and the death of a character. There is no nudity and no explicit scene — the one night between the two leads stays behind a closed door. If you came looking for erotica, it is not here.
+```
