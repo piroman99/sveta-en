@@ -844,8 +844,10 @@
   function setMusic(key, msOut, msIn) {
     if (key === musicKey) return;
     musicKey = key;
-    // тема титров закольцована: после ролла она остаётся на экране конца серии
-    music.loop = !!(D.crMusic && key === D.crMusic);
+    // Фон закольцован всегда, а тема титров на время ролла идёт ОДИН раз:
+    // повтор ей включает crMusicEnd() уже на экране конца серии.
+    // (до 2026-12-17 здесь стояло !! и фон вставал через 161–165 с)
+    music.loop = !(D.crMusic && key === D.crMusic);
     const src = assetUrl(D.music[key]);
     if (!src) return;
     const swap = () => {
