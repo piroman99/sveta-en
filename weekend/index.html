@@ -14,11 +14,19 @@
      родительского контроля (RTA — веб-аналог нашего 18+). -->
 <meta name="rating" content="RTA-5042-1996-1400-1577-RTA">
 <meta name="age-rating" content="18+">
-<link rel="icon" href="img/logo.png?v=2116236789">
-<link rel="stylesheet" href="style.css?v=2116236789">
+<link rel="icon" href="img/logo.png?v=2410643888">
+<link rel="stylesheet" href="style.css?v=2410643888">
 <!-- стили шлюза 18+ (age.js); отдельным файлом, чтобы движок и сборник
      держали свои концы style.css -->
-<link rel="stylesheet" href="age.css?v=2116236789">
+<link rel="stylesheet" href="age.css?v=2410643888">
+<style>
+/* "ghost" link styled like a ghost button (button{} does not cover <a>) */
+a.ghost.back-link{display:inline-block; text-decoration:none; white-space:nowrap;
+  margin-top:.9em; padding:.7em 2.4em; border-radius:999px;
+  font-family:inherit; font-size:clamp(15px,2.2vmin,22px); letter-spacing:.04em}
+#end a.ghost.back-link{margin-top:0}
+@media (max-aspect-ratio:1/1){a.ghost.back-link{padding:.45em 1.7em}}
+</style>
 </head>
 <body>
   <div id="stage">
@@ -79,6 +87,7 @@
         <p class="ep" id="tep">and What Came of It</p>
         <button id="start">Start</button>
         <button id="toc-open" class="ghost">Contents</button>
+        <a class="ghost back-link" id="back-stories" href="../index.html">&#8249; All stories</a>
         <div id="pl" class="pl"><div id="plbar"></div></div>
         <p id="pltext" class="pltext"></p>
         <button id="teaser" class="ghost" hidden>▶ Teaser</button>
@@ -176,6 +185,7 @@
         <div class="endbtns">
           <button id="e-menu">Menu</button>
           <button id="e-credits" class="ghost">Credits</button>
+          <a class="ghost back-link" id="e-back" href="../index.html">&#8249; All stories</a>
           <button id="e-teaser" class="ghost" hidden>▶ Teaser</button>
         </div>
         <p class="by" id="e-byline"></p>
@@ -204,9 +214,9 @@
   <audio id="voice" preload="auto"></audio>
   <!-- звуки сцены (@sfx): второй канал, музыка под ними приглушается -->
   <audio id="sfx" preload="auto"></audio>
-  <script src="content.js?v=2116236789"></script>
+  <script src="content.js?v=2410643888"></script>
   <!-- шлюз 18+ (маркировка ФЗ-436): до движка, чтобы заставка не успела мелькнуть -->
-  <script src="age.js?v=2116236789"></script>
-  <script src="app.js?v=2116236789"></script>
+  <script src="age.js?v=2410643888"></script>
+  <script src="app.js?v=2410643888"></script>
 </body>
 </html>

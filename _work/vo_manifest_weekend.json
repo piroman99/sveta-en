@@ -1,0 +1,952 @@
+{
+ "utro_00_0": {
+  "sig": "f1d6eeaadc231bb9",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "utro_00_0_0.wav",
+  "text": "She hadn't set her alarm the night before: no need for it on a day off. And she woke on her own, from the sun. A strip of light lay across the wallpaper, and dust turned slowly inside it.",
+  "dur": 16.0,
+  "price": 1.06
+ },
+ "utro_01_0": {
+  "sig": "16e6222b0b928e74",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "utro_01_0_0.wav",
+  "text": "Half past eleven. The vent window had stood open all night, and the room was cold. The apartment was quiet, the radio muttered in the kitchen, and out in the yard someone was beating a carpet, dully, with pauses.",
+  "dur": 17.09,
+  "price": 1.2
+ },
+ "utro_02_0": {
+  "sig": "464925a51afca74b",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "utro_02_0_0.wav",
+  "text": "On the desk lay her lecture notes, a cup left from yesterday's tea, and two cassettes. Across the cases, in someone else's hand, in large blue ballpoint letters: Nautilus and Chizh. The tapes had been dubbed off someone else's deck, and she knew the handwriting.",
+  "dur": 21.65,
+  "price": 1.49
+ },
+ "utro_03_0": {
+  "sig": "91c5942ac2abc89d",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "utro_03_0_0.wav",
+  "text": "Kostya lived in the next entrance over and was a year older, the only advantage he had. He had been after her since spring: meeting her at the trolleybus after class and walking her to her entrance, bringing her tapes. Since sixteen he had picked up work in a friend's garage, his hands were always black, no matter how hard he scrubbed them, and everything he earned went into his father's old Lada: first it needed a muffler, then tires. He was only allowed the car itself on Sundays.",
+  "dur": 34.3,
+  "price": 2.75
+ },
+ "utro_04_0": {
+  "sig": "e304354fae95cf75",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "utro_04_0_0.wav",
+  "text": "In the kitchen Mom was drinking tea and listening to Mayak.",
+  "dur": 4.39,
+  "price": 0.34
+ },
+ "utro_04_1": {
+  "sig": "ef3dd1b805aa4a6a",
+  "role": "mama",
+  "voice": "Gacrux",
+  "model": "gemini-3.8-flash-tts",
+  "file": "utro_04_1_0.wav",
+  "text": "You could at least get up like a human being",
+  "dur": 2.94,
+  "price": 0.25
+ },
+ "utro_04_2": {
+  "sig": "45b1e996bae79ed1",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "utro_04_2_0.wav",
+  "text": "she said without malice.",
+  "dur": 1.67,
+  "price": 0.14
+ },
+ "utro_04_3": {
+  "sig": "459f9eb1146a989d",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "utro_04_3_0.wav",
+  "text": "It's my day off.",
+  "dur": 1.12,
+  "price": 0.1
+ },
+ "utro_04_4": {
+  "sig": "a0da44b5383636e9",
+  "role": "mama",
+  "voice": "Gacrux",
+  "model": "gemini-3.8-flash-tts",
+  "file": "utro_04_4_0.wav",
+  "text": "Exactly.",
+  "dur": 1.12,
+  "price": 0.05
+ },
+ "utro_04_5": {
+  "sig": "ea9f6eeb8accc81f",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "utro_04_5_0.wav",
+  "text": "For Kostya, Mom had a single phrase, always the same: the locksmith's son from the third floor.",
+  "dur": 7.53,
+  "price": 0.54
+ },
+ "utro_04_6": {
+  "sig": "3f89c3ce635f37c1",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "utro_04_6_0.wav",
+  "text": "There was no need to go on, everything had already been said, just never spoken aloud.",
+  "dur": 6.88,
+  "price": 0.49
+ },
+ "utro_05_0": {
+  "sig": "0633912b815a9797",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "utro_05_0_0.wav",
+  "text": "She stood by the window with her cup, in no hurry to go anywhere. The yard was flooded with sun, fallen leaves lay along the curb, and the smell of wet leaves and smoke drifted in through the vent window. Nothing was expected of her until evening.",
+  "dur": 19.3,
+  "price": 1.4
+ },
+ "vyhodnoy_00_0": {
+  "sig": "ff61d0ff9d56bdf5",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vyhodnoy_00_0_0.wav",
+  "text": "On Sunday he was given his father's old Lada, and he drove carefully, both hands on the wheel, as though he'd been trusted with something priceless. The whole way there he said three words, and all three were about the car.",
+  "dur": 16.82,
+  "price": 1.27
+ },
+ "vyhodnoy_01_0": {
+  "sig": "6cc0f6ec8faf6349",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vyhodnoy_01_0_0.wav",
+  "text": "There was enough money for the movies and for McDonald's. At the movies she rested her head on his shoulder, only because the seat was uncomfortable, and he barely dared breathe until the credits rolled.",
+  "dur": 14.58,
+  "price": 1.15
+ },
+ "vyhodnoy_02_0": {
+  "sig": "ddc44543449404ef",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vyhodnoy_02_0_0.wav",
+  "text": "At the counter he counted out small change while she looked away, at a poster of the clown, pretending to study the menu. She said",
+  "dur": 9.84,
+  "price": 0.74
+ },
+ "vyhodnoy_02_1": {
+  "sig": "f3525d375bf43fc4",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vyhodnoy_02_1_0.wav",
+  "text": "Let me.",
+  "dur": 0.6,
+  "price": 0.04
+ },
+ "vyhodnoy_02_2": {
+  "sig": "2ed6d6797eb6295e",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vyhodnoy_02_2_0.wav",
+  "text": "He said",
+  "dur": 0.49,
+  "price": 0.04
+ },
+ "vyhodnoy_02_3": {
+  "sig": "55b5988bfc9f9b81",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vyhodnoy_02_3_0.wav",
+  "text": "I've got it.",
+  "dur": 0.59,
+  "price": 0.07
+ },
+ "vyhodnoy_02_4": {
+  "sig": "08de8007d8685e78",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vyhodnoy_02_4_0.wav",
+  "text": "The change fell short of two large fries.",
+  "dur": 3.06,
+  "price": 0.24
+ },
+ "vyhodnoy_03_0": {
+  "sig": "4f9d29dee325e1de",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vyhodnoy_03_0_0.wav",
+  "text": "She had more in her bag than he had in his pocket. She kept quiet, not out of stinginess, but because she didn't know how to say it without hurting his pride.",
+  "dur": 11.38,
+  "price": 0.9
+ },
+ "vyhodnoy_04_0": {
+  "sig": "767b5da369f1f0ce",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vyhodnoy_04_0_0.wav",
+  "text": "Afterward they sat by the window. She ate her fries, licked her fingers, and laughed at a guy struggling to open his box. He watched her laugh and committed it to memory.",
+  "dur": 12.59,
+  "price": 0.97
+ },
+ "vyhodnoy_05_0": {
+  "sig": "4cb0a2f799754ea6",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vyhodnoy_05_0_0.wav",
+  "text": "From that day on he started hoping for something. It was a foolish, quiet hope: to call, to make up an excuse, to bring carnations. She picked up the phone. She didn't turn him down. She didn't promise anything either, you only know how to do that at eighteen, when your whole life is still ahead of you and not a single door has slammed shut.",
+  "dur": 28.05,
+  "price": 1.95
+ },
+ "vtornik_00_0": {
+  "sig": "9830bf457b2121dc",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_00_0_0.wav",
+  "text": "On Tuesday she had a shift at the club. Her fourth Tuesday in a row, she'd stopped keeping count.",
+  "dur": 7.16,
+  "price": 0.55
+ },
+ "vtornik_01_0": {
+  "sig": "059c0039fd10be35",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_01_0_0.wav",
+  "text": "The back room, her apron on a nail, and by nine you can't feel your legs.",
+  "dur": 5.87,
+  "price": 0.42
+ },
+ "vtornik_02_0": {
+  "sig": "c12de378f19557b3",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_02_0_0.wav",
+  "text": "Arkady sat at the corner table. He always left the envelope on the table, never handed it to her.",
+  "dur": 6.54,
+  "price": 0.55
+ },
+ "vtornik_03_0": {
+  "sig": "d3574dda045ce69b",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_03_0_0.wav",
+  "text": "Just past six she got into the black Mercedes, and the car didn't head toward home.",
+  "dur": 6.37,
+  "price": 0.47
+ },
+ "vtornik_04_0": {
+  "sig": "1600c181d99a91bc",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_04_0_0.wav",
+  "text": "A rented apartment, someone else's: heavy curtains, smooth parquet, not a single photograph on the walls.",
+  "dur": 8.94,
+  "price": 0.6
+ },
+ "vtornik_05_0": {
+  "sig": "1620159f97f7190b",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_05_0_0.wav",
+  "text": "The door clicked shut. The light stayed on in the hall, and a tie lay across the chair.",
+  "dur": 6.82,
+  "price": 0.5
+ },
+ "vtornik_06_0": {
+  "sig": "53b48247e3bf6083",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_06_0_0.wav",
+  "text": "A rumpled bed, one shoe on the floor, a watch on the nightstand.",
+  "dur": 5.41,
+  "price": 0.37
+ },
+ "vtornik_07_0": {
+  "sig": "e880c04b428a5c44",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_07_0_0.wav",
+  "text": "The same Mercedes took her back.",
+  "dur": 1.94,
+  "price": 0.19
+ },
+ "vtornik_08_0": {
+  "sig": "f47b49c48d12c75b",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_08_0_0.wav",
+  "text": "The car pulled up to the curb, engine idling. Kostya had already been standing outside the entrance for half an hour: he'd come for no reason, a cassette labeled in his own handwriting in his pocket. He stepped back into the shadow by the dumpsters.",
+  "dur": 17.43,
+  "price": 1.41
+ },
+ "vtornik_09_0": {
+  "sig": "b187b26409a3ceb5",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_09_0_0.wav",
+  "text": "She got out first, unhurried, adjusting her jacket. The man in the overcoat walked around the car and held her door, not because it was heavy, but because that was how things were done in his world. A watch with a metal band caught the light.",
+  "dur": 17.33,
+  "price": 1.37
+ },
+ "vtornik_10_0": {
+  "sig": "07a263237f62f541",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_10_0_0.wav",
+  "text": "He tried to call out, but his throat closed up. The car pulled away. The cassette stayed in his pocket, its edge pressing through the lining all evening.",
+  "dur": 12.06,
+  "price": 0.87
+ },
+ "skameyka_00_0": {
+  "sig": "2c319f84938ab58b",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_00_0_0.wav",
+  "text": "He stood there a little longer, stepped out from behind the dumpsters, and was the first to sit down on the bench.",
+  "dur": 8.45,
+  "price": 0.65
+ },
+ "skameyka_01_0": {
+  "sig": "f85f2495c3a5e7a7",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_01_0_0.wav",
+  "text": "What's up with you?",
+  "dur": 0.78,
+  "price": 0.11
+ },
+ "skameyka_01_1": {
+  "sig": "af6c96c66633d0ba",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_01_1_0.wav",
+  "text": "Nothing. Just sitting.",
+  "dur": 2.37,
+  "price": 0.13
+ },
+ "skameyka_01_2": {
+  "sig": "cd71f8413d625328",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_01_2_0.wav",
+  "text": "She sat down beside him as if doing him a favor.",
+  "dur": 3.18,
+  "price": 0.28
+ },
+ "skameyka_02_0": {
+  "sig": "15cfcc24dbb999a6",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_02_0_0.wav",
+  "text": "He didn't ask about the car, he asked about the make.",
+  "dur": 3.38,
+  "price": 0.3
+ },
+ "skameyka_02_1": {
+  "sig": "1279ce2511850c04",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_02_1_0.wav",
+  "text": "Was that a Mercedes?",
+  "dur": 1.48,
+  "price": 0.12
+ },
+ "skameyka_02_2": {
+  "sig": "3200529a6f1a4bdc",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_02_2_0.wav",
+  "text": "I don't know. A black one.",
+  "dur": 1.94,
+  "price": 0.15
+ },
+ "skameyka_02_3": {
+  "sig": "a6525306e295155d",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_02_3_0.wav",
+  "text": "He nodded, as if that explained something.",
+  "dur": 3.16,
+  "price": 0.24
+ },
+ "skameyka_03_0": {
+  "sig": "1ad8c036f1e4d815",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_03_0_0.wav",
+  "text": "Then, finally:",
+  "dur": 1.49,
+  "price": 0.08
+ },
+ "skameyka_03_1": {
+  "sig": "e338e2f2f39c8566",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_03_1_0.wav",
+  "text": "Who is he?",
+  "dur": 0.71,
+  "price": 0.06
+ },
+ "skameyka_03_2": {
+  "sig": "03011378fbf2939d",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_03_2_0.wav",
+  "text": "Arkady.",
+  "dur": 0.88,
+  "price": 0.04
+ },
+ "skameyka_03_3": {
+  "sig": "30a707fbd2afed2d",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_03_3_0.wav",
+  "text": "And?",
+  "dur": 0.42,
+  "price": 0.03
+ },
+ "skameyka_03_4": {
+  "sig": "d57f8d1b56f55e03",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_03_4_0.wav",
+  "text": "And nothing.",
+  "dur": 1.82,
+  "price": 0.07
+ },
+ "skameyka_03_5": {
+  "sig": "f40a5d349e78221b",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_03_5_0.wav",
+  "text": "She looked straight ahead, without guilt, which was worse than if she had lied.",
+  "dur": 4.97,
+  "price": 0.45
+ },
+ "skameyka_04_0": {
+  "sig": "64e22c05e9bf11e6",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_04_0_0.wav",
+  "text": "Were you at his place?",
+  "dur": 0.98,
+  "price": 0.13
+ },
+ "skameyka_04_1": {
+  "sig": "46b7e1a2fbd2f046",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_04_1_0.wav",
+  "text": "She picked a wet leaf off the asphalt and began tearing it apart piece by piece.",
+  "dur": 6.08,
+  "price": 0.46
+ },
+ "skameyka_04_2": {
+  "sig": "ccb753624340488f",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_04_2_0.wav",
+  "text": "I was.",
+  "dur": 1.27,
+  "price": 0.04
+ },
+ "skameyka_04_3": {
+  "sig": "e90cdb76e8e44d0e",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_04_3_0.wav",
+  "text": "Nothing more. In the dark it didn't sound like a confession, it sounded like the weather.",
+  "dur": 6.81,
+  "price": 0.51
+ },
+ "skameyka_05_0": {
+  "sig": "c64fc830e75279f7",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_05_0_0.wav",
+  "text": "He waited for her to start explaining, to say it had happened by accident, that it didn't mean anything. She stayed quiet, and everything was right there in that silence: she wasn't holding on to him.",
+  "dur": 14.74,
+  "price": 1.14
+ },
+ "skameyka_06_0": {
+  "sig": "3f7501854073a9b7",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_06_0_0.wav",
+  "text": "Do you like him?",
+  "dur": 0.68,
+  "price": 0.1
+ },
+ "skameyka_06_1": {
+  "sig": "ed3b776bc6011210",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_06_1_0.wav",
+  "text": "He doesn't make me any promises.",
+  "dur": 2.1,
+  "price": 0.19
+ },
+ "skameyka_06_2": {
+  "sig": "7897f7aae2114983",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_06_2_0.wav",
+  "text": "What about me?",
+  "dur": 0.9,
+  "price": 0.08
+ },
+ "skameyka_06_3": {
+  "sig": "36c26d8c68d50c06",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_06_3_0.wav",
+  "text": "You're a good guy, Kostya.",
+  "dur": 2.18,
+  "price": 0.15
+ },
+ "skameyka_06_4": {
+  "sig": "15ff18792dadb651",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_06_4_0.wav",
+  "text": "He gave a short, ugly laugh.",
+  "dur": 2.58,
+  "price": 0.16
+ },
+ "skameyka_06_5": {
+  "sig": "14e9cbfc36311e97",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_06_5_0.wav",
+  "text": "You said that like a verdict.",
+  "dur": 2.03,
+  "price": 0.17
+ },
+ "skameyka_06_6": {
+  "sig": "d0b46af876060b44",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_06_6_0.wav",
+  "text": "I said it the way it is.",
+  "dur": 1.59,
+  "price": 0.14
+ },
+ "skameyka_07_0": {
+  "sig": "aa508dcb2de9016f",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_07_0_0.wav",
+  "text": "It's easy with you. Like with a brother.",
+  "dur": 3.11,
+  "price": 0.23
+ },
+ "skameyka_07_1": {
+  "sig": "d5f0c6ba28d1ecdd",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_07_1_0.wav",
+  "text": "She winced as soon as she said it, she knew it was cruel, but there was no softer way to put it.",
+  "dur": 7.02,
+  "price": 0.55
+ },
+ "skameyka_08_0": {
+  "sig": "611b133fcca65ebf",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_08_0_0.wav",
+  "text": "And with him?",
+  "dur": 0.68,
+  "price": 0.08
+ },
+ "skameyka_08_1": {
+  "sig": "079b7bc6fe7062df",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_08_1_0.wav",
+  "text": "Nothing's easy with him.",
+  "dur": 1.76,
+  "price": 0.14
+ },
+ "skameyka_08_2": {
+  "sig": "c5fd9e12e650a04a",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_08_2_0.wav",
+  "text": "She finally tossed the stem of the leaf aside.",
+  "dur": 2.8,
+  "price": 0.27
+ },
+ "skameyka_08_3": {
+  "sig": "fb7ed0245199bbc8",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_08_3_0.wav",
+  "text": "I don't want to spend my whole life counting small change at a counter. And it's not about you. I'm talking about myself.",
+  "dur": 8.25,
+  "price": 0.69
+ },
+ "skameyka_09_0": {
+  "sig": "e75720fd7b879739",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_09_0_0.wav",
+  "text": "All we've got is the movies and McDonald's. Once a week. And not even every week.",
+  "dur": 5.89,
+  "price": 0.46
+ },
+ "skameyka_09_1": {
+  "sig": "7897f7aae2114983",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_09_1_0.wav",
+  "text": "What about me?",
+  "dur": 0.9,
+  "price": 0.08
+ },
+ "skameyka_09_2": {
+  "sig": "da886ffe13b62d5b",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_09_2_0.wav",
+  "text": "She didn't answer.",
+  "dur": 0.95,
+  "price": 0.11
+ },
+ "skameyka_10_0": {
+  "sig": "0f4f7d4067bf1873",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_10_0_0.wav",
+  "text": "What if I get sick?",
+  "dur": 1.72,
+  "price": 0.11
+ },
+ "skameyka_10_1": {
+  "sig": "0fd43cdb9cca87c3",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_10_1_0.wav",
+  "text": "she said more quietly.",
+  "dur": 1.73,
+  "price": 0.13
+ },
+ "skameyka_10_2": {
+  "sig": "7aa688cfc91f9da1",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_10_2_0.wav",
+  "text": "Who's going to count that small change then?",
+  "dur": 1.93,
+  "price": 0.25
+ },
+ "skameyka_11_0": {
+  "sig": "b05c85c608b877ff",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_11_0_0.wav",
+  "text": "I don't even have a corner of my own. And there isn't one in sight. I can't even get a kitten, Mom wouldn't allow it.",
+  "dur": 7.39,
+  "price": 0.67
+ },
+ "skameyka_11_1": {
+  "sig": "c039129162b5843b",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_11_1_0.wav",
+  "text": "So what?",
+  "dur": 0.64,
+  "price": 0.05
+ },
+ "skameyka_11_2": {
+  "sig": "9ef509583e336ef4",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_11_2_0.wav",
+  "text": "That's just it, Kostya. There's nothing good about it.",
+  "dur": 3.6,
+  "price": 0.31
+ },
+ "skameyka_12_0": {
+  "sig": "868311d2076b2408",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_12_0_0.wav",
+  "text": "I'm in the history faculty. You don't make much money in history these days. Alas.",
+  "dur": 5.13,
+  "price": 0.47
+ },
+ "skameyka_12_1": {
+  "sig": "33f39feb84720ec8",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_12_1_0.wav",
+  "text": "She said it almost brightly, which made the whole thing unbearable.",
+  "dur": 4.77,
+  "price": 0.38
+ },
+ "skameyka_13_0": {
+  "sig": "612d9bb0a54c2db6",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_13_0_0.wav",
+  "text": "He stared at his hands, silent for so long that from somewhere up on the fifth floor came the click of a kettle switching on.",
+  "dur": 9.45,
+  "price": 0.71
+ },
+ "skameyka_14_0": {
+  "sig": "1631d7fc70a8ca12",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_14_0_0.wav",
+  "text": "He opened his mouth to say something grown-up and final, and didn't.",
+  "dur": 5.85,
+  "price": 0.39
+ },
+ "skameyka_15_0": {
+  "sig": "b70991a558786ee3",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "skameyka_15_0_0.wav",
+  "text": "She didn't make it any easier for him. He stood up, shoved his hands into his pockets, and walked toward his entrance, without saying goodbye, though not like someone leaving for good, either.",
+  "dur": 13.74,
+  "price": 1.09
+ },
+ "sreda_00_0": {
+  "sig": "64acb8501e1190ee",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "sreda_00_0_0.wav",
+  "text": "On Wednesday morning she rode to class thinking she hadn't decided anything. Outside the windows they were burning leaves; inside the trolleybus it smelled of wet coats. She had plenty of money: her stipend, what Mom gave her, and the envelopes she didn't spend, tucking them away instead in an old tea tin.",
+  "dur": 22.64,
+  "price": 1.74
+ },
+ "vecher_00_0": {
+  "sig": "df636fed942b4b7a",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_00_0_0.wav",
+  "text": "She got home just after eight, and the hallway already smelled of fried potatoes. Mom was sitting in the kitchen with the paper; it was dark outside, the lamp reflected in the windowpane.",
+  "dur": 12.63,
+  "price": 1.06
+ },
+ "vecher_01_0": {
+  "sig": "46dd901bae247781",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_01_0_0.wav",
+  "text": "The phone rang while she was standing there in her socks, still unsure what to do with herself. Mom didn't get up: in their apartment, whoever was closer answered the phone.",
+  "dur": 11.22,
+  "price": 0.98
+ },
+ "vecher_02_0": {
+  "sig": "182a92447eb8da18",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_02_0_0.wav",
+  "text": "Hello.",
+  "dur": 0.6,
+  "price": 0.04
+ },
+ "vecher_02_1": {
+  "sig": "2bed11c8b966da73",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_02_1_0.wav",
+  "text": "It's me.",
+  "dur": 0.57,
+  "price": 0.05
+ },
+ "vecher_02_2": {
+  "sig": "35ad5fd5deaa8836",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_02_2_0.wav",
+  "text": "He said it as if they'd seen each other an hour ago rather than the night before. She leaned one shoulder against the wall, pressed the receiver to her ear, and watched her reflection in the mirror.",
+  "dur": 13.31,
+  "price": 1.13
+ },
+ "vecher_03_0": {
+  "sig": "9f8d7a3180cd4796",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_03_0_0.wav",
+  "text": "They talked about nothing in particular: a new movie opening that weekend, a knocking sound that had started up again in the garage, frost forecast before morning.",
+  "dur": 11.77,
+  "price": 0.93
+ },
+ "vecher_04_0": {
+  "sig": "8146e50b40c63b05",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_04_0_0.wav",
+  "text": "From the kitchen, without turning around:",
+  "dur": 3.04,
+  "price": 0.24
+ },
+ "vecher_04_1": {
+  "sig": "cbab14790706fb6f",
+  "role": "mama",
+  "voice": "Gacrux",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_04_1_0.wav",
+  "text": "Who was that?",
+  "dur": 1.64,
+  "price": 0.08
+ },
+ "vecher_04_2": {
+  "sig": "5b8d79be9e2f9073",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_04_2_0.wav",
+  "text": "Kostya.",
+  "dur": 1.01,
+  "price": 0.04
+ },
+ "vecher_04_3": {
+  "sig": "eb32845fe654b4fa",
+  "role": "mama",
+  "voice": "Gacrux",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_04_3_0.wav",
+  "text": "Oh.",
+  "dur": 0.77,
+  "price": 0.02
+ },
+ "vecher_04_4": {
+  "sig": "8af926ba8bac4a3a",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_04_4_0.wav",
+  "text": "And she turned the page.",
+  "dur": 1.55,
+  "price": 0.14
+ },
+ "vecher_05_0": {
+  "sig": "9277dcc22b35ca07",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_05_0_0.wav",
+  "text": "He didn't ask about Tuesday. She didn't bring it up.",
+  "dur": 4.1,
+  "price": 0.3
+ },
+ "vecher_05_1": {
+  "sig": "cd21868bd1618b64",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_05_1_0.wav",
+  "text": "Well, bye.",
+  "dur": 0.75,
+  "price": 0.06
+ },
+ "vecher_05_2": {
+  "sig": "00df14ea0f49960c",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_05_2_0.wav",
+  "text": "Bye.",
+  "dur": 0.59,
+  "price": 0.03
+ },
+ "vecher_05_3": {
+  "sig": "5a8d63abdcc5d255",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vecher_05_3_0.wav",
+  "text": "Both of them talked about nothing, and both knew perfectly well what they were keeping quiet about.",
+  "dur": 7.27,
+  "price": 0.57
+ }
+}

@@ -1,0 +1,2708 @@
+{
+ "story": "stayed",
+ "voices": {
+  "narr": {
+   "voice": "Iapetus",
+   "style": "Male audiobook narrator: calm, unhurried, quiet, with a faint dry smile; no baritone drama, no newsreader pomposity. Clear diction, live pauses, as if telling it to someone close.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "olya": {
+   "voice": "Leda",
+   "style": "Young woman, nineteen, lively and quick: warm, bright, a touch teasing; not shrill.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "sveta": {
+   "voice": "Despina",
+   "style": "Young woman, eighteen, first-year student: speaks quietly, briefly, sometimes as if not finishing the thought. No coyness, no childishness.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "kostya": {
+   "voice": "Charon",
+   "style": "Young man, twenty, from a working family: quiet, short sentences, pauses, as if choosing his words; restrained dignity, much left unsaid.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "milic": {
+   "voice": "Schedar",
+   "style": "Policeman on duty: quiet, clipped, official, no emotion.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "ark": {
+   "voice": "Iapetus",
+   "style": "Man of about forty, a 1990s businessman: low, confident, unhurried; knows his own worth without boasting.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "vrach": {
+   "voice": "Daniel",
+   "model": "elevenlabs-v4-tts",
+   "opts": {
+    "engine": "v4",
+    "language_code": "en",
+    "stability": 0.3,
+    "similarity_boost": 0.8
+   },
+   "style": "Male doctor, urgent but controlled."
+  },
+  "vrach3": {
+   "voice": "George",
+   "model": "elevenlabs-v4-tts",
+   "opts": {
+    "engine": "v4",
+    "language_code": "en",
+    "stability": 0.3,
+    "similarity_boost": 0.8
+   },
+   "style": "Male doctor, third voice, urgent but controlled."
+  },
+  "vrach2": {
+   "voice": "Liam",
+   "model": "elevenlabs-v4-tts",
+   "opts": {
+    "engine": "v4",
+    "language_code": "en",
+    "stability": 0.3,
+    "similarity_boost": 0.8
+   },
+   "style": "Male doctor, second voice, urgent but controlled."
+  },
+  "sveta_narr": {
+   "voice": "Sulafat",
+   "style": "Woman in her forties remembering herself at eighteen: softer, slower than the young voice, warm but restrained, no self-pity.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "rebenok": {
+   "voice": "Leda",
+   "style": "A very quiet child’s voice, almost a whisper, slow, with long pauses.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "meds": {
+   "voice": "Alice",
+   "model": "elevenlabs-v4-tts",
+   "opts": {
+    "engine": "v4",
+    "language_code": "en",
+    "stability": 0.35,
+    "similarity_boost": 0.8
+   },
+   "style": "Female nurse, urgent but controlled."
+  },
+  "mama": {
+   "voice": "Gacrux",
+   "style": "Woman of about forty-five: even, quiet, dry and tired; no tenderness, no anger — the calm certainty of someone used to being obeyed.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "vrach_uzi": {
+   "voice": "Matilda",
+   "model": "elevenlabs-v4-tts",
+   "opts": {
+    "engine": "v4",
+    "language_code": "en",
+    "stability": 0.12,
+    "similarity_boost": 0.8
+   },
+   "style": "Female doctor performing an ultrasound: calm, professional, kind."
+  },
+  "otec": {
+   "voice": "Sadaltager",
+   "style": "Man of about fifty-five, in a suit, with money: even, proud, sparing with words.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "mater": {
+   "voice": "Gacrux",
+   "style": "Woman of about sixty, grey-haired, formal: careful, slightly cold, held back by awkwardness rather than contempt.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "kostya_narr": {
+   "voice": "Rasalgethi",
+   "style": "Man in his forties telling his own life aloud: level, dry, unhurried.",
+   "model": "gemini-3.8-flash-tts"
+  }
+ },
+ "pages": [
+  {
+   "node": "chetverg",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "On November seventh there were no classes at the university. At ten Olya called:"
+    },
+    {
+     "role": "olya",
+     "text": "Three tickets to our Moscow State University student theatre just fell out of the sky, for ‘The Ingenious Lover.’ Me, you—who’s our third?"
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Olya had gotten the tickets. Olya was a go-getter: she knew how to talk to the department and to the woman at the front desk in the exact same tone, and at the box office things opened up for her that stayed shut to everyone else."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Getting three tickets was easier for her than getting one was for anyone else."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta went quiet for a moment. She wanted to invite Arkady—and didn’t: he was thirteen years older than everyone else in her life put together, and there was no inviting him to the theatre with two eighteen-year-olds, even if he would have come."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "So she said,"
+    },
+    {
+     "role": "sveta",
+     "text": "There’s a guy. Kostya."
+    },
+    {
+     "role": "narr",
+     "text": "She called him:"
+    },
+    {
+     "role": "sveta",
+     "text": "Come on, let’s get out for a bit, enjoy the holiday."
+    },
+    {
+     "role": "narr",
+     "text": "Kostya stayed quiet so long she had time to regret asking."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Then he said,"
+    },
+    {
+     "role": "kostya",
+     "text": "I’ll pick you up at two-thirty."
+    },
+    {
+     "role": "narr",
+     "text": "And he pulled up in his father’s old Lada—they’d given him the car for the whole day—driving with both hands on the wheel, the way people drive something that isn’t theirs."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 6,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Olya was waiting by the entrance. Sveta didn’t introduce them: Olya was in the same year as her at university, while she had known Kostya since school—the two of them laid eyes on each other for the first time."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 7,
+   "segs": [
+    {
+     "role": "olya",
+     "text": "Olya."
+    },
+    {
+     "role": "kostya",
+     "text": "Kostya."
+    },
+    {
+     "role": "narr",
+     "text": "Olya offered her hand, Kostya shook it like a grown man, and both of them immediately turned toward the playbill."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 8,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Outside the theatre it smelled of wet asphalt and fried pies from the snack bar. The woman in the cloakroom took three coats and handed back three tags, mixing up whose was whose."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 9,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The hall was small, two hundred seats or so, and people kept their coats on: the heating barely worked."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 10,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "They were putting on The Ingenious Lover."
+    },
+    {
+     "role": "narr",
+     "text": "On stage a girl wanted one thing and said another: she laughed when she wanted to cry, turned down the man she had chosen, and led everyone around by the nose so neatly that the object of her affection trailed after her as if tethered, without the faintest idea what was going on."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 11,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta watched the stage and recognized it. She had staged a play of her own today: she hadn’t invited Kostya because she wanted to go to the theatre."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 12,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She needed to see how he would carry himself next to another girl. To see whether he would choose her if the choice cost him anything at all."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 13,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Between the second and third acts the love game grew more brazen still: the heroine handed the hero over to her rival so he would come back on his own. The audience laughed; Sveta didn’t."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 14,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She kept waiting for Kostya to turn to her, ask something, lean in."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 15,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Kostya kept his eyes on the stage."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 16,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "At intermission there was the snack bar: buttercream pastries, soda, coffee out of a big urn."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 17,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta took a pastry and a coffee. The coffee was watery and hot, in a thick cup, and she held it with both hands to warm up."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 18,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "When she came back, Olya and Kostya were standing by the window. Olya had taken his arm—easily, the way you take an acquaintance’s arm—and was saying something right into his ear, and Kostya was laughing the way he had never once laughed around Sveta."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 19,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta ate her pastry alone by a column. The buttercream stuck to the roof of her mouth, the coffee went cold, and neither was to blame."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 20,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She watched them and understood that the play had ended here, not on stage, and that she had lost it."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 21,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Only it wasn’t Kostya she had lost."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 22,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Herself. She was the one who had set up the test—to see whether he would stay. He hadn’t stayed. And it was the most honest thing that happened all evening."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 23,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "They drove back in the old Lada: Olya in front, Sveta in back behind the driver. The whole way she stared at the backs of two heads."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 24,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Outside her entrance Kostya pulled over, got out, and opened her door—the back right—and stood waiting until she went into the entrance."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 25,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Then the car turned around and drove off home, to Olya’s. Sveta watched it from the stairwell window between the third and fourth floors."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 26,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "That evening Olya called on her own and came straight out with it, no run-up:"
+    },
+    {
+     "role": "olya",
+     "text": "I like him. I don’t know how it happened."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 27,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "So?"
+    },
+    {
+     "role": "olya",
+     "text": "You’re not mad?"
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 28,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "I’m not mad,"
+    },
+    {
+     "role": "narr",
+     "text": "Sveta said. And it was true: she remembered the bench, the wet leaf between her fingers, and how she had told him about her brother."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 29,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "He’s a good guy,"
+    },
+    {
+     "role": "narr",
+     "text": "she said."
+    },
+    {
+     "role": "sveta",
+     "text": "Only he’s always counting small change at the register."
+    },
+    {
+     "role": "olya",
+     "text": "I know."
+    },
+    {
+     "role": "sveta",
+     "text": "And you’re going to count it with him?"
+    },
+    {
+     "role": "narr",
+     "text": "Olya went quiet for a beat."
+    },
+    {
+     "role": "olya",
+     "text": "I am."
+    }
+   ]
+  },
+  {
+   "node": "chetverg",
+   "p": 30,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta hung up and stood by the window a little longer. Outside the glass it was raining, and nothing was reflected in it."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "On Tuesday it snowed—the first snow, wet. It lay on the lawns, melted at once on the asphalt, and the city grew quieter."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She got to the club by four. It was an ordinary shift: apron, tray, six tables, and by nine you couldn’t feel your feet."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Arkady was sitting at the corner table. He didn’t motion her over or look her way—he was simply there, and that was enough. The envelope he left on the table, not in her hand."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Shortly after six she stepped outside—not to smoke, just to breathe—and saw Arkady by his car."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "A policeman from the patrol walked up to him, the one who had been hanging around outside the building next door all evening. Walked up and drew himself straight—not by the book, just the way men straighten up before someone they’ve known a long time."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 5,
+   "segs": [
+    {
+     "role": "milic",
+     "text": "Arkady Alexandrovich. And here I thought you were away."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 6,
+   "segs": [
+    {
+     "role": "ark",
+     "text": "I’m back,"
+    },
+    {
+     "role": "narr",
+     "text": "Arkady said."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 7,
+   "segs": [
+    {
+     "role": "milic",
+     "text": "Understood."
+    },
+    {
+     "role": "narr",
+     "text": "The policeman paused a moment."
+    },
+    {
+     "role": "milic",
+     "text": "Only around here without you…"
+    },
+    {
+     "role": "narr",
+     "text": "He left it unfinished."
+    },
+    {
+     "role": "milic",
+     "text": "Well, welcome back."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 8,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Arkady gave him a nod, the way you nod to one of your own, and nothing more. The policeman looked at Sveta a second longer than necessary and stepped away."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 9,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She said,"
+    },
+    {
+     "role": "sveta",
+     "text": "I need to talk to you."
+    },
+    {
+     "role": "narr",
+     "text": "And she got into the car first."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 10,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The car moved along the embankment while snow fell outside: the wipers swept it off the windshield, the streetlights blurred, white flakes rushed toward them. She said,"
+    },
+    {
+     "role": "sveta",
+     "text": "I’m leaving the club."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 11,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He didn’t ask why. He asked,"
+    },
+    {
+     "role": "ark",
+     "text": "Where to?"
+    },
+    {
+     "role": "sveta",
+     "text": "Nowhere. I’m studying at the history faculty."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 12,
+   "segs": [
+    {
+     "role": "ark",
+     "text": "Then I’ll pick you up from the university,"
+    },
+    {
+     "role": "narr",
+     "text": "he said."
+    },
+    {
+     "role": "sveta",
+     "text": "Do you know where it is?"
+    },
+    {
+     "role": "ark",
+     "text": "I know. There’s more than one history faculty in Moscow, and I found yours."
+    },
+    {
+     "role": "sveta",
+     "text": "As if you had the right?"
+    },
+    {
+     "role": "ark",
+     "text": "As if I did."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 13,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She laughed—for the first time that evening and, probably, the first time in front of him."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The same apartment: heavy curtains, even parquet, not a single photograph on the walls."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Afterward she sat on the edge of the bed doing up her buttons while he lay staring at the ceiling. The clock on the nightstand ticked loudly."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 2,
+   "segs": [
+    {
+     "role": "ark",
+     "text": "I finished a piece of business,"
+    },
+    {
+     "role": "narr",
+     "text": "he said."
+    },
+    {
+     "role": "ark",
+     "text": "One long one."
+    },
+    {
+     "role": "narr",
+     "text": "She didn’t ask what kind. He waited, and didn’t explain."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 3,
+   "segs": [
+    {
+     "role": "ark",
+     "text": "Now I’m free."
+    },
+    {
+     "role": "narr",
+     "text": "She thought he meant his wife; he meant the business."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He turned to her, and his voice was different—not the one he used in the car and at the club."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 5,
+   "segs": [
+    {
+     "role": "ark",
+     "text": "Aren’t you scared?"
+    },
+    {
+     "role": "narr",
+     "text": "he asked."
+    },
+    {
+     "role": "sveta",
+     "text": "Right now?"
+    },
+    {
+     "role": "ark",
+     "text": "With me. I’m not a simple man, and the business I run isn’t simple either. And our difference in age, if you count it up, is thirteen years. When you were born, I was in seventh grade."
+    },
+    {
+     "role": "sveta",
+     "text": "So what?"
+    },
+    {
+     "role": "ark",
+     "text": "I’ll have time to get tired of you before you even begin."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 6,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "Then don’t count,"
+    },
+    {
+     "role": "narr",
+     "text": "she said."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 7,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He went quiet for a moment."
+    },
+    {
+     "role": "ark",
+     "text": "All right. I won’t."
+    },
+    {
+     "role": "narr",
+     "text": "And it was the first thing he’d said all evening that didn’t sound like a man who had already decided everything."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 8,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "It’s just that I don’t know how to do anything. I’m in my first year."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 9,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He sat up."
+    },
+    {
+     "role": "ark",
+     "text": "You’ll learn."
+    },
+    {
+     "role": "sveta",
+     "text": "And if I don’t?"
+    },
+    {
+     "role": "ark",
+     "text": "Then I’ll teach you."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 10,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She wanted to say something grown-up and cautious—and didn’t. Instead she said,"
+    },
+    {
+     "role": "sveta",
+     "text": "Yes."
+    },
+    {
+     "role": "narr",
+     "text": "Simply, out loud, once."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 11,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He looked at her as if she’d tricked him, and laughed. She laughed too—and it came easier than anything she had said all year."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 12,
+   "segs": [
+    {
+     "role": "ark",
+     "text": "Then let’s drive over to your Mom’s,"
+    },
+    {
+     "role": "narr",
+     "text": "he said."
+    },
+    {
+     "role": "ark",
+     "text": "Have a talk. I think our paths crossed somewhere."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 13,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "Now? At night?"
+    },
+    {
+     "role": "ark",
+     "text": "Why wait?"
+    },
+    {
+     "role": "sveta",
+     "text": "She’s asleep."
+    },
+    {
+     "role": "ark",
+     "text": "We’ll wake her."
+    }
+   ]
+  },
+  {
+   "node": "noch",
+   "p": 14,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta pictured Mom in her housecoat, the kitchen, the bulb over the table—and nodded."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "They drove back fast and in silence. The snow fell; the wipers clicked."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The car pulled up to the curb, the engine idling. Three out of fifty windows were lit."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He didn’t cut the engine or get out right away. He sat with his hands resting on the wheel, watching the snow fall in the headlights."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 3,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "What will I tell Mom?"
+    },
+    {
+     "role": "narr",
+     "text": "she asked."
+    },
+    {
+     "role": "ark",
+     "text": "The truth. That I love you and that I’m thirty-one."
+    },
+    {
+     "role": "sveta",
+     "text": "She’ll ask what you live on."
+    },
+    {
+     "role": "ark",
+     "text": "Tell her: my business and you."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He took her hand—simply, the way you take what’s yours—and held it while he spoke:"
+    },
+    {
+     "role": "ark",
+     "text": "She’ll ask about my age. Tell her as it is."
+    },
+    {
+     "role": "sveta",
+     "text": "She’ll say you’re old enough to be my father."
+    },
+    {
+     "role": "ark",
+     "text": "Thirteen years. Not your father."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "In the headlights, right by the entrance, stood a man. Not walking, not smoking, not shifting from foot to foot—standing there looking at the car."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 6,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She wanted to say: there’s someone over there. She said something else:"
+    },
+    {
+     "role": "sveta",
+     "text": "Looks like someone’s waiting for us."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 7,
+   "segs": [
+    {
+     "role": "ark",
+     "text": "Don’t look over there,"
+    },
+    {
+     "role": "narr",
+     "text": "he said evenly."
+    },
+    {
+     "role": "ark",
+     "text": "And when we get out, don’t turn around."
+    },
+    {
+     "role": "sveta",
+     "text": "Is it for you?"
+    },
+    {
+     "role": "ark",
+     "text": "For me."
+    },
+    {
+     "role": "sveta",
+     "text": "Who is he?"
+    },
+    {
+     "role": "ark",
+     "text": "Nobody now."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 8,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He said it calmly, the way people talk about a line at the register. And for the first time all evening she thought not about Mom, but about what would come after Mom."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 9,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He took her hand—the same one he’d been holding a minute ago—and squeezed harder."
+    },
+    {
+     "role": "ark",
+     "text": "Don’t be afraid. This isn’t about you."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 10,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Then he turned and kissed her—unhurriedly, as if a whole life lay ahead of them rather than a conversation with her Mom. He smelled of frost and faintly of gasoline."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 11,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "When he opened the door, the man by the entrance was already gone. The courtyard was empty: snow, headlights sweeping the wall, three lit windows out of fifty."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 12,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He got out first and walked around the car to hold her door. The metal band of his watch glinted."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 13,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Three shots rang out matter-of-factly, without an echo: two into him, one into her."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 14,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Every smell hit at once: sour gunpowder—dry like a matchbox, only thicker and meaner; then blood, warm and salty, hotter than everything around it, and that was more terrifying than the shots."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 15,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "It also smelled of a wet wool coat, snow on asphalt, someone else’s cologne mixed with exhaust fumes. And the leather seat, warmed by the drive—that smell lingered longest of all."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 16,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Anyone who remembers the smell of gunpowder and blood won’t mistake it for anything else. The rest only she remembers, and she has no reason to remember it anymore."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 17,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The fourth shot never came. A click—and silence. He didn’t lower the pistol right away: he stood there, watching the way they lay."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 18,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The shooter was no boy: coat, winter hat, steady hands. Men like that had learned their trade back in the Soviet Union, and now worked for envelopes."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 19,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Right then a siren blared from around the corner. He cursed under his breath, shoved the pistol under his coat, and ran—not rushing now, just fast."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 20,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "They had been waiting for him. A car with a flashing light shot out from the far end of the courtyard, cutting off the exit, and the snow beneath it turned blue, then red."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 21,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "After that, she was watching from above. It happens like that in dreams: you see yourself and don’t recognize who it is."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 22,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The car, the open door, herself on the asphalt, him beside her. Snow was settling on her too."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 23,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Arkady was no longer breathing. His eyes were open and held nothing—like glass without a reflection."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 24,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "And she didn’t want to leave. Her body didn’t want to: it lay there holding on to that courtyard, the asphalt, someone else’s coat in the snow."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 25,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The policeman crouched down, shone his flashlight, and said quietly, to no one,"
+    },
+    {
+     "role": "milic",
+     "text": "Arkady Aleksandrovich…"
+    },
+    {
+     "role": "narr",
+     "text": "—and nothing more, because the name was all he had to say."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 26,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The policeman had recognized him right away. The same man who had spent all evening pacing outside the building next door."
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 27,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Then he looked up:"
+    },
+    {
+     "role": "milic",
+     "text": "And who’s this?"
+    }
+   ]
+  },
+  {
+   "node": "dvor",
+   "p": 28,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "And into his radio:"
+    },
+    {
+     "role": "milic",
+     "text": "Got a body here, and a girl still breathing. Get a doctor, fast."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "It went quiet. Not hospital-quiet, just gone—like being wrapped in cotton."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The corridor was long and white, without a single door, and at the end of it stood a light."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Voices came from the side, muffled, as if through a wall:"
+    },
+    {
+     "role": "vrach",
+     "text": "Pressure’s dropping."
+    },
+    {
+     "role": "vrach3",
+     "text": "Again."
+    },
+    {
+     "role": "vrach2",
+     "text": "One, two, three."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The light didn’t beckon and promised nothing. It was simply there, and it didn’t hurt."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Going toward it was easy. Going back wasn’t."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She stood in the corridor, deciding."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 0,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I didn’t walk into the light."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 1,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Everything after that I know only from what they told me later, and from what stayed in scraps—and I still can’t tell whose is whose."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 2,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Four weeks. That’s what they told me later: four weeks between that courtyard and this ceiling."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 3,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "The first week was an underwater kingdom. Nothing. Darkness with no up or down, and the feel of water or cotton, dense and warm, offering no resistance."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 4,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Time didn’t move. There was none of it there at all—neither long nor short."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 5,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Only sounds broke through from the world: I heard the monitor’s beep like a distant bell, steady as a metronome, and someone’s voice as if through deep water, where words lose their consonants."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 6,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Then a single white flash, the smell of bleach, and a stranger’s palm on my wrist. And a blackout again."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 7,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "The second week was fragments. Laughter, a track of sunlight on water, his jacket on the back of a chair, a hand. He himself wasn’t there yet—only the clues the brain uses to piece a person together."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 8,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "And the fragments didn’t fit right: his voice came out of a radio, his face flashed in the mirror of a shop window. That’s how it is in dreams."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 9,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "The third week was a life that never was. The dreams grew vivid and coherent, and for the first time all of him was there."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 10,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "A wedding. A white dress, rings, the scent of freesia. His fingers trembled as he slipped the ring on, and he said,"
+    },
+    {
+     "role": "ark",
+     "text": "I promised, didn’t I?"
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 11,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I didn’t remember him promising. In the dream, I did."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 12,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Right after that—Cyprus. Blue sea, a white terrace, wine, his tan and his hair tousled by the wind."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 13,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "There was one crack in paradise: I tried to take his picture and couldn’t. The Polaroid showed only the sea; he wasn’t in the frame. I pushed the thought away, and the dream gave me back my happy picture."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 14,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "And one more thing: the wine had an odd aftertaste, like rubbing alcohol. I didn’t stop to wonder where it came from."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 15,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "The fourth week. First Brazil, carnival: samba, feathers, confetti, hot sweaty air, his palm pulling me through the crowd. I was certain I was living this life."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 16,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I didn’t hear anyone coughing behind the music."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 17,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "And at the very bottom of the carnival noise—Japan. Silence, pink-and-white petals, a park along a canal; we sat on a bench, and everything around us was completely quiet—as if the dream had worn itself out after the carnival."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 18,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "His hand rested on my belly."
+    },
+    {
+     "role": "ark",
+     "text": "He hears everything,"
+    },
+    {
+     "role": "sveta_narr",
+     "text": "he said."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 19,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I didn’t understand who he meant."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 20,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "And then from behind the trees, from beneath the rustle of cherry blossoms, came a thin child’s voice. It was calling me by name."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 21,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "A voice I had never heard before, yet knew at once, the way you know your own."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 22,
+   "segs": [
+    {
+     "role": "rebenok",
+     "text": "Mom. It’s time. It’s cold out there, and I’m waiting for you."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 23,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "And the cherry blossoms began to fall. In an instant the whole park was a snow of petals, and through that snow, white bled through."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 24,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Ceiling. Lights. Faces."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 25,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I opened my eyes and drew my first breath through the tube—and screamed, or tried to: there was no voice. Panic, strangers’ hands, someone holding me by the shoulders and saying,"
+    },
+    {
+     "role": "vrach",
+     "text": "shh, shh, that’s it, it’s all right."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 26,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "And one last thread woven in:"
+    },
+    {
+     "role": "meds",
+     "text": "She’s breathing!"
+    },
+    {
+     "role": "sveta_narr",
+     "text": "—for a second I mistook that voice for the child’s."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 27,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "After that, I came to in fits and starts."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 28,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "The first time—panic. I reached out my hands, didn’t understand where I was, tried to shout"
+    },
+    {
+     "role": "sveta",
+     "text": "Arkady,"
+    },
+    {
+     "role": "sveta_narr",
+     "text": "and got only a rasp: there was a tube in my throat."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 29,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Then darkness."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 30,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "The second time was quieter. I heard Mom’s voice:"
+    },
+    {
+     "role": "mama",
+     "text": "Sveta, can you hear me?"
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 31,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Mom was beside me, hunched inward, as if trying to make herself smaller so she wouldn’t frighten me. And for an instant I heard the child’s whisper again:"
+    },
+    {
+     "role": "rebenok",
+     "text": "Mom."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 32,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I looked at Mom and forced out through the pain:"
+    },
+    {
+     "role": "sveta",
+     "text": "Arkady…"
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 33,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "At first there was only light and beeping, with no names or dates. Then—fragments: the building, the car, the shots."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 34,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Only on the second or third time, when Mom took my hand, did memory hit like an electric shock: Arkady, the shots, his body, the sirens—all at once."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 35,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I didn’t scream or jerk away. I froze."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 36,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Mom saw me go rigid and said quietly,"
+    },
+    {
+     "role": "mama",
+     "text": "You remember. Forgive me for not telling you right away. I thought if I didn’t say it out loud…"
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 37,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I gave a slight shake of my head—not at her words, only at the fact that words had been needed at all. Everything was already right before my eyes."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 38,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "And then the whisper again. And this time it sounded not like an echo of a dream, but like an anchor: as long as someone inside me was calling"
+    },
+    {
+     "role": "rebenok",
+     "text": "Mom,"
+    },
+    {
+     "role": "sveta_narr",
+     "text": "I had no right to stay in that memory forever."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 39,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Then came neurology. Off the machine now, my voice hoarse, barely any feeling in my hands."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 40,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "The neurologist said matter-of-factly,"
+    },
+    {
+     "role": "vrach",
+     "text": "Let’s try getting you upright. By hand, no machine."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 41,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "They sat me on the edge of the bed—that was already a victory. Then two nurses and Mom lifted me under the arms and around the waist."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 42,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I was standing. The world swam; my ears buzzed."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 43,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "On the sixth second my legs buckled, and they eased me back down."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 44,
+   "segs": [
+    {
+     "role": "vrach",
+     "text": "We’ll try again tomorrow,"
+    },
+    {
+     "role": "sveta_narr",
+     "text": "the doctor said."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 45,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Mom sat beside me and held my hand tightly:"
+    },
+    {
+     "role": "mama",
+     "text": "You stood. Even if only for ten seconds."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 46,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "I can’t feel anything,"
+    },
+    {
+     "role": "narr",
+     "text": "I whispered."
+    },
+    {
+     "role": "sveta",
+     "text": "As if I’m not even here."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 47,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Mom laid her palm on my knee:"
+    },
+    {
+     "role": "mama",
+     "text": "Feel this. You’re here."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 48,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "And again—a quiet whisper:"
+    },
+    {
+     "role": "rebenok",
+     "text": "Mom."
+    },
+    {
+     "role": "sveta_narr",
+     "text": "I flinched and said nothing."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 49,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "In my third month in the hospital, I started getting sick in the mornings. The nurse gave me a long look and wheeled me down for an ultrasound."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 50,
+   "segs": [
+    {
+     "role": "vrach_uzi",
+     "text": "A boy,"
+    },
+    {
+     "role": "sveta_narr",
+     "text": "the doctor said."
+    },
+    {
+     "role": "vrach_uzi",
+     "text": "Twelve weeks along."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 51,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I lay there counting: November, December, January. All this time, a separate life had been going on inside me, and nobody had noticed."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 52,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "The next day two people walked into the ward: a tall man in a dark suit and an older woman in a blue dress with pearls, neither of them quite thawed from the frost outside, neither knowing what to do with their hands."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 53,
+   "segs": [
+    {
+     "role": "otec",
+     "text": "We’re Arkady’s parents,"
+    },
+    {
+     "role": "sveta_narr",
+     "text": "the man said."
+    },
+    {
+     "role": "otec",
+     "text": "He managed to tell us about you."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 54,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "The woman perched on the edge of a chair without taking off her gloves."
+    },
+    {
+     "role": "otec",
+     "text": "We’ll take care of everything,"
+    },
+    {
+     "role": "sveta_narr",
+     "text": "the man said."
+    },
+    {
+     "role": "otec",
+     "text": "Doctors, money. Whatever’s needed."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 55,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I looked at them and stayed silent. I wasn’t refusing—I just didn’t know what you say to something like that."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 56,
+   "segs": [
+    {
+     "role": "mater",
+     "text": "What will you name him?"
+    },
+    {
+     "role": "sveta_narr",
+     "text": "the woman asked."
+    },
+    {
+     "role": "sveta",
+     "text": "Arkady,"
+    },
+    {
+     "role": "sveta_narr",
+     "text": "I said. It was the only thing I said during the entire conversation."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 57,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I found out about their first visit later, from Mom, and not right away."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 58,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "They had come while I was lying under the machine, understanding nothing: they looked through the glass, spoke with the doctor, left an envelope for the doctors and an envelope for Mom—and left."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 59,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "This time they didn’t leave any money. It was a different conversation."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 60,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Kostya and Olya came together, bringing mandarins. There weren’t many, eight or so: they each ate one and left the rest for me. Olya peeled hers and dropped the rinds into the bin by the bed; Kostya said nothing and looked out the window."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 61,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "They always left arm in arm. I watched them go and felt nothing bad—only that everything would be different now."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 62,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "After the neurology ward I wasn’t discharged home, but to a sanatorium—to recover from a severe wound and a coma."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 63,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "The treatments were simple: massage, therapeutic exercise, physical therapy, mud baths. And Mom worked with me on buttons and spoons: fasteners, spoons, buttons—one a day."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 64,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I arrived at the sanatorium with a walker and left with a cane."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 65,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "At home it was like the hospital, only the walls were my own. Mom fed me, took me to the clinic, and made me walk"
+    },
+    {
+     "role": "mama",
+     "text": "to the corner and back"
+    },
+    {
+     "role": "sveta_narr",
+     "text": "—a little farther every day."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 66,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "By then I was already about four months pregnant. My belly was only just beginning to show."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 67,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "In mid-July my son was born. Arkady."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 68,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I dropped out of university and never re-enrolled. History waited and took no offense."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 69,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Back then, at seventeen, I hadn’t entered the history faculty out of any love for history. Mom had insisted: not just anyone studies there, they have serious boys and girls from good families, you’ll find yourself a husband there too. I gave in. Now I know it was foolish: it wasn’t my choice and it wasn’t who I was."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 70,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Arkady’s parents owned a small chain of gas stations—three of them on the way out of Moscow, a warehouse, two cash offices."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 71,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "They mentioned to me once over tea that they needed a chief accountant, and couldn’t find a good one—whoever they hired, it never worked out. I nodded and thought: here’s my chance—not just to sit at home with my son, but to have real work: to be useful and stay busy, like everyone else."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 72,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Three months of correspondence courses. And a modem: I discovered the internet right around then and stayed up late with it while my son slept—everything was already spelled out on the accounting forums, you just had to ask and do it."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 73,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Mom called it a passing fancy and waited for me to tire of it."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 74,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Six months after giving birth, I started there as chief accountant. And I pulled it off—not right away and not brilliantly, but I pulled it off."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 75,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I ended up with just the one life, and all of it was about my son. Men came and went; I held on to no one and regretted no one."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 76,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Olya and Kostya lived nearby. A year later they had a girl, and another year after that, a boy. We helped each other out: they picked my son up from preschool, and I watched theirs when Kostya was away on trips."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 77,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "After college Kostya joined a civil aviation unit and traveled all over the country—for a week at a time, sometimes two. He’d come back smelling of kerosene and scrub his hands the same way he used to in the garage—and still couldn’t get it off."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 78,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "At first he drove his father’s old Lada. Then he bought one of his own—old, too, but well kept: he washed it in the courtyard and talked to it as if it were alive."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 79,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "About three years later another car appeared, a big Japanese one. On the rear window was a yellow diamond with two little figures— Baby on Board."
+    },
+    {
+     "role": "sveta_narr",
+     "text": "Kostya drove my son and me out to the dacha, and his driving was so steady that I fell asleep in the back seat: for the first time in years, I didn’t have to watch the road."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 80,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I got my license too. Not out of any love for cars, just so I could get around on my own without waiting on anyone. I bought a gray Peugeot—small, boring, the kind women buy when they don’t want to think about their car. I parked poorly, drove slowly, and was glad of it."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 81,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "People often tell me I’m strong. I’m not strong. I just had somewhere to come back to."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 82,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "And something to come back for."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 83,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I had always known where: Mom, my room, the table by the window, the cup on the table. I found out why in mid-July, when he cried out before I even had time to be afraid."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 84,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "Afterward I often wondered whether I had made the right choice back then. Not in the corridor—there I didn’t choose, I simply couldn’t make myself leave. Earlier: when I went to the club, when I got into his car, when I said"
+    },
+    {
+     "role": "sveta",
+     "text": "yes."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 85,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "If I had stayed in the light back then, it all would have been shorter. And none of this would have existed: not my son, not these years, not the gray hair I now dye over."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 86,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I won’t say it was all for the best. Not all of it. But none of what happened was for nothing: the club, the envelopes, the fear, the four weeks in the dark."
+    }
+   ]
+  },
+  {
+   "node": "ostatsya",
+   "p": 87,
+   "segs": [
+    {
+     "role": "sveta_narr",
+     "text": "I made the right choice. Not because what came after was easy, but because there was an after."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 0,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "She rose. That’s what they told me later: she rose—and that was it."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 1,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "I don’t know what she saw there at the end of the corridor. I only know that she chose to leave, and that Moscow had two more dead that day."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 2,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "The funerals were in late November, with snow already on the ground. Both on the same day."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 3,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "The graves ended up side by side. His parents and her Mom decided that, and there was no one to argue with them."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 4,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "Not many people came. Olya and I stood a little to one side, hand in hand, and no one tried to part us."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 5,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "Her Mom stood alone in a black headscarf, holding her back straight—the way people hold themselves when there’s nothing left to hold on to."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 6,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "His parents came just that once and left before everyone else. They knew more about her than we did: he had had time to tell them."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 7,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "Then came the search. Not at our place—at hers: Sveta’s room was turned upside down, drawers pulled out, bedding stripped, books, notebooks, and hairpins scattered on the floor."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 8,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "They took the tea tin—with the money, with the envelopes—and carried it off. Her Mom found out about those envelopes not from her daughter, but from the investigator."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 9,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "She stood in the doorway of her apartment and watched strangers carry her daughter out in boxes."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 10,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "I was nineteen, and I had nothing to my name but my two hands. He had a car, an apartment, and money—and that had been enough. I made myself a promise: next time, I would be the one with the means."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 11,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "I had known planes and cars since I was a boy, and that’s where I started: first other people’s engines, then my own. Nobody gave me a leg up—I just worked, and the work paid off."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 12,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "Olya didn’t ask for details. All she knew was that I came home late and there was money in the house. She asked no questions—and I was grateful to her for it."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 13,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "A year later Olya and I had a daughter. We named her Sveta. Olya wanted it, and I didn’t argue."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 14,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "Sometimes Olya would say"
+    },
+    {
+     "role": "olya",
+     "text": "the second Sveta"
+    },
+    {
+     "role": "kostya_narr",
+     "text": "—without even noticing what she’d said."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 15,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "The years went by all at once, somehow. I filled out, thickened through the neck, started saying"
+    },
+    {
+     "role": "kostya",
+     "text": "in our day"
+    },
+    {
+     "role": "kostya_narr",
+     "text": "—and argued less and less."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 16,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "I had a big new car. I parked it outside the entrance, neither worrying about it nor taking any pride in it: just a thing to get around in."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 17,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "When our daughter was about five, she asked why we’d given her that name. We told her the truth as it was and took her to the cemetery."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 18,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "It was spring; the snow had melted, leaving old leaves and grit on the graves. We brought two small trowels and scraped the granite until it was clean."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 19,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "Our daughter stood beside us with a trowel in her hand. Her face wasn’t childlike at all—it had the look children get when they’ve been told the unvarnished truth."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 20,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "Two stones stand side by side. On one, lettered in gold: Arkady, 06.08.1965—12.11.1996. On the other, a large gold S followed by small letters, veta, and in spring you can see the whole of it: you can only make out the name if you already know what it says. That was how her Mom wanted it:"
+    },
+    {
+     "role": "mama",
+     "text": "Let it just be Sveta."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 21,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "Our daughter believes the first Sveta is her guardian angel. I don’t talk her out of it. Sometimes I believe it myself."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 22,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "Sveta stayed young. She is eighteen forever, and her autumn is forever that same one: ninety-six, wet leaves on the pavement, rain, the courtyard—an autumn without end and without winter."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 23,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "Sometimes I envy her—and am immediately ashamed of myself."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 24,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "She died at eighteen, before she’d made a single mistake you have to pay for. It fell to me to keep living—and I have already paid my dues for half of those years."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 25,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "You can’t compare the two, and there is nothing here to envy. Still, sometimes I think: she never had to find out what comes after. And I did."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 26,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "Sometimes I think the whole point of her life was to bring Olya and me together. Olya says that’s foolish."
+    }
+   ]
+  },
+  {
+   "node": "uiti",
+   "p": 27,
+   "segs": [
+    {
+     "role": "kostya_narr",
+     "text": "I don’t know. I think so all the same."
+    }
+   ]
+  }
+ ]
+}

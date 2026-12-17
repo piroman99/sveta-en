@@ -85,7 +85,7 @@ window.VN = {
   }
  ],
  "crMusic": "cr",
- "voVer": 0,
+ "voVer": 1407814847,
  "avm": "",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
@@ -151,125 +151,261 @@ window.VN = {
    "bg": "img/n01_november.webp",
    "pages": [
     {
-     "tx": "On November seventh there were no classes at the university. At ten Olya called: “Three tickets to our Moscow State University student theatre just fell out of the sky, for ‘The Ingenious Lover.’ Me, you—who’s our third?”"
+     "tx": "On November seventh there were no classes at the university. At ten Olya called: “Three tickets to our Moscow State University student theatre just fell out of the sky, for ‘The Ingenious Lover.’ Me, you—who’s our third?”",
+     "vo": [
+      "audio/vo/chetverg_00_0.mp3",
+      "audio/vo/chetverg_00_1.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "olya"
+     ]
     },
     {
-     "tx": "Olya had gotten the tickets. Olya was a go-getter: she knew how to talk to the department and to the woman at the front desk in the exact same tone, and at the box office things opened up for her that stayed shut to everyone else."
+     "tx": "Olya had gotten the tickets. Olya was a go-getter: she knew how to talk to the department and to the woman at the front desk in the exact same tone, and at the box office things opened up for her that stayed shut to everyone else.",
+     "vo": "audio/vo/chetverg_01_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "Getting three tickets was easier for her than getting one was for anyone else."
+     "tx": "Getting three tickets was easier for her than getting one was for anyone else.",
+     "vo": "audio/vo/chetverg_02_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Sveta went quiet for a moment. She wanted to invite Arkady—and didn’t: he was thirteen years older than everyone else in her life put together, and there was no inviting him to the theatre with two eighteen-year-olds, even if he would have come.",
-     "bg": "img/k01_utro_phone3.webp"
+     "bg": "img/k01_utro_phone3.webp",
+     "vo": "audio/vo/chetverg_03_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "So she said, “There’s a guy. Kostya.” She called him: “Come on, let’s get out for a bit, enjoy the holiday.” Kostya stayed quiet so long she had time to regret asking.",
-     "bg": "img/k01_utro_phone3.webp"
+     "bg": "img/k01_utro_phone3.webp",
+     "vo": [
+      "audio/vo/chetverg_04_0.mp3",
+      "audio/vo/chetverg_04_1.mp3",
+      "audio/vo/chetverg_04_2.mp3",
+      "audio/vo/chetverg_04_3.mp3",
+      "audio/vo/chetverg_04_4.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "sveta",
+      "narr",
+      "sveta",
+      "narr"
+     ]
     },
     {
      "tx": "Then he said, “I’ll pick you up at two-thirty.” And he pulled up in his father’s old Lada—they’d given him the car for the whole day—driving with both hands on the wheel, the way people drive something that isn’t theirs.",
-     "bg": "img/k01_utro_phone3.webp"
+     "bg": "img/k01_utro_phone3.webp",
+     "vo": [
+      "audio/vo/chetverg_05_0.mp3",
+      "audio/vo/chetverg_05_1.mp3",
+      "audio/vo/chetverg_05_2.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "kostya",
+      "narr"
+     ]
     },
     {
      "tx": "Olya was waiting by the entrance. Sveta didn’t introduce them: Olya was in the same year as her at university, while she had known Kostya since school—the two of them laid eyes on each other for the first time.",
-     "bg": "img/n02a_theatre_entrance.webp"
+     "bg": "img/n02a_theatre_entrance.webp",
+     "vo": "audio/vo/chetverg_06_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "“Olya.” “Kostya.” Olya offered her hand, Kostya shook it like a grown man, and both of them immediately turned toward the playbill.",
-     "bg": "img/n02a_theatre_entrance.webp"
+     "bg": "img/n02a_theatre_entrance.webp",
+     "vo": [
+      "audio/vo/chetverg_07_0.mp3",
+      "audio/vo/chetverg_07_1.mp3",
+      "audio/vo/chetverg_07_2.mp3"
+     ],
+     "vwho": [
+      "olya",
+      "kostya",
+      "narr"
+     ]
     },
     {
      "tx": "Outside the theatre it smelled of wet asphalt and fried pies from the snack bar. The woman in the cloakroom took three coats and handed back three tags, mixing up whose was whose.",
-     "bg": "img/n02a_theatre_entrance.webp"
+     "bg": "img/n02a_theatre_entrance.webp",
+     "vo": "audio/vo/chetverg_08_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "The hall was small, two hundred seats or so, and people kept their coats on: the heating barely worked.",
-     "bg": "img/n02b_theatre_hall.webp"
+     "bg": "img/n02b_theatre_hall.webp",
+     "vo": "audio/vo/chetverg_09_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "They were putting on “The Ingenious Lover.” On stage a girl wanted one thing and said another: she laughed when she wanted to cry, turned down the man she had chosen, and led everyone around by the nose so neatly that the object of her affection trailed after her as if tethered, without the faintest idea what was going on.",
-     "bg": "img/n02b_theatre_hall.webp"
+     "bg": "img/n02b_theatre_hall.webp",
+     "vo": [
+      "audio/vo/chetverg_10_0.mp3",
+      "audio/vo/chetverg_10_1.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "narr"
+     ]
     },
     {
      "tx": "Sveta watched the stage and recognized it. She had staged a play of her own today: she hadn’t invited Kostya because she wanted to go to the theatre.",
-     "bg": "img/n02b_theatre_hall.webp"
+     "bg": "img/n02b_theatre_hall.webp",
+     "vo": "audio/vo/chetverg_11_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "She needed to see how he would carry himself next to another girl. To see whether he would choose her if the choice cost him anything at all.",
-     "bg": "img/n02b_theatre_hall.webp"
+     "bg": "img/n02b_theatre_hall.webp",
+     "vo": "audio/vo/chetverg_12_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Between the second and third acts the love game grew more brazen still: the heroine handed the hero over to her rival so he would come back on his own. The audience laughed; Sveta didn’t.",
-     "bg": "img/n02b_theatre_hall.webp"
+     "bg": "img/n02b_theatre_hall.webp",
+     "vo": "audio/vo/chetverg_13_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "She kept waiting for Kostya to turn to her, ask something, lean in.",
-     "bg": "img/n02b_theatre_hall.webp"
+     "bg": "img/n02b_theatre_hall.webp",
+     "vo": "audio/vo/chetverg_14_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Kostya kept his eyes on the stage.",
-     "bg": "img/n02b_theatre_hall.webp"
+     "bg": "img/n02b_theatre_hall.webp",
+     "vo": "audio/vo/chetverg_15_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "At intermission there was the snack bar: buttercream pastries, soda, coffee out of a big urn.",
-     "bg": "img/n02c_theatre_buffet.webp"
+     "bg": "img/n02c_theatre_buffet.webp",
+     "vo": "audio/vo/chetverg_16_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Sveta took a pastry and a coffee. The coffee was watery and hot, in a thick cup, and she held it with both hands to warm up.",
-     "bg": "img/n02c_theatre_buffet.webp"
+     "bg": "img/n02c_theatre_buffet.webp",
+     "vo": "audio/vo/chetverg_17_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "When she came back, Olya and Kostya were standing by the window. Olya had taken his arm—easily, the way you take an acquaintance’s arm—and was saying something right into his ear, and Kostya was laughing the way he had never once laughed around Sveta.",
-     "bg": "img/n02c_theatre_buffet.webp"
+     "bg": "img/n02c_theatre_buffet.webp",
+     "vo": "audio/vo/chetverg_18_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Sveta ate her pastry alone by a column. The buttercream stuck to the roof of her mouth, the coffee went cold, and neither was to blame.",
-     "bg": "img/n02c_theatre_buffet.webp"
+     "bg": "img/n02c_theatre_buffet.webp",
+     "vo": "audio/vo/chetverg_19_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "She watched them and understood that the play had ended here, not on stage, and that she had lost it.",
-     "bg": "img/n02c_theatre_buffet.webp"
+     "bg": "img/n02c_theatre_buffet.webp",
+     "vo": "audio/vo/chetverg_20_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Only it wasn’t Kostya she had lost.",
-     "bg": "img/n02c_theatre_buffet.webp"
+     "bg": "img/n02c_theatre_buffet.webp",
+     "vo": "audio/vo/chetverg_21_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Herself. She was the one who had set up the test—to see whether he would stay. He hadn’t stayed. And it was the most honest thing that happened all evening.",
-     "bg": "img/n02c_theatre_buffet.webp"
+     "bg": "img/n02c_theatre_buffet.webp",
+     "vo": "audio/vo/chetverg_22_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "They drove back in the old Lada: Olya in front, Sveta in back behind the driver. The whole way she stared at the backs of two heads.",
-     "bg": "img/k02d_shestyorka_night.webp"
+     "bg": "img/k02d_shestyorka_night.webp",
+     "vo": "audio/vo/chetverg_23_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Outside her entrance Kostya pulled over, got out, and opened her door—the back right—and stood waiting until she went into the entrance.",
-     "bg": "img/k02d_shestyorka_night.webp"
+     "bg": "img/k02d_shestyorka_night.webp",
+     "vo": "audio/vo/chetverg_24_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Then the car turned around and drove off home, to Olya’s. Sveta watched it from the stairwell window between the third and fourth floors.",
-     "bg": "img/k02d_shestyorka_night.webp"
+     "bg": "img/k02d_shestyorka_night.webp",
+     "vo": "audio/vo/chetverg_25_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "That evening Olya called on her own and came straight out with it, no run-up: “I like him. I don’t know how it happened.”",
-     "bg": "img/k01_vecher_phone.webp"
+     "bg": "img/k01_vecher_phone.webp",
+     "vo": [
+      "audio/vo/chetverg_26_0.mp3",
+      "audio/vo/chetverg_26_1.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "olya"
+     ]
     },
     {
      "tx": "“So?” “You’re not mad?”",
-     "bg": "img/k01_vecher_phone.webp"
+     "bg": "img/k01_vecher_phone.webp",
+     "vo": [
+      "audio/vo/chetverg_27_0.mp3",
+      "audio/vo/chetverg_27_1.mp3"
+     ],
+     "vwho": [
+      "sveta",
+      "olya"
+     ]
     },
     {
      "tx": "“I’m not mad,” Sveta said. And it was true: she remembered the bench, the wet leaf between her fingers, and how she had told him about her brother.",
-     "bg": "img/k01_vecher_phone.webp"
+     "bg": "img/k01_vecher_phone.webp",
+     "vo": [
+      "audio/vo/chetverg_28_0.mp3",
+      "audio/vo/chetverg_28_1.mp3"
+     ],
+     "vwho": [
+      "sveta",
+      "narr"
+     ]
     },
     {
      "tx": "“He’s a good guy,” she said. “Only he’s always counting small change at the register.” “I know.” “And you’re going to count it with him?” Olya went quiet for a beat. “I am.”",
-     "bg": "img/k01_vecher_phone.webp"
+     "bg": "img/k01_vecher_phone.webp",
+     "vo": [
+      "audio/vo/chetverg_29_0.mp3",
+      "audio/vo/chetverg_29_1.mp3",
+      "audio/vo/chetverg_29_2.mp3",
+      "audio/vo/chetverg_29_3.mp3",
+      "audio/vo/chetverg_29_4.mp3",
+      "audio/vo/chetverg_29_5.mp3",
+      "audio/vo/chetverg_29_6.mp3"
+     ],
+     "vwho": [
+      "sveta",
+      "narr",
+      "sveta",
+      "olya",
+      "sveta",
+      "narr",
+      "olya"
+     ]
     },
     {
      "tx": "Sveta hung up and stood by the window a little longer. Outside the glass it was raining, and nothing was reflected in it.",
-     "bg": "img/k01_vecher_phone.webp"
+     "bg": "img/k01_vecher_phone.webp",
+     "vo": "audio/vo/chetverg_30_0.mp3",
+     "vwho": "narr"
     }
    ]
   },
@@ -281,59 +417,141 @@ window.VN = {
    "bg": "img/n03_snow_tuesday.webp",
    "pages": [
     {
-     "tx": "On Tuesday it snowed—the first snow, wet. It lay on the lawns, melted at once on the asphalt, and the city grew quieter."
+     "tx": "On Tuesday it snowed—the first snow, wet. It lay on the lawns, melted at once on the asphalt, and the city grew quieter.",
+     "vo": "audio/vo/vtornik_00_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "She got to the club by four. It was an ordinary shift: apron, tray, six tables, and by nine you couldn’t feel your feet.",
-     "bg": "img/k03d_club_door_crowd_two.webp"
+     "bg": "img/k03d_club_door_crowd_two.webp",
+     "vo": "audio/vo/vtornik_01_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Arkady was sitting at the corner table. He didn’t motion her over or look her way—he was simply there, and that was enough. The envelope he left on the table, not in her hand.",
-     "bg": "img/f06_club_table.webp"
+     "bg": "img/f06_club_table.webp",
+     "vo": "audio/vo/vtornik_02_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Shortly after six she stepped outside—not to smoke, just to breathe—and saw Arkady by his car.",
-     "bg": "img/n03b_club_door_police.webp"
+     "bg": "img/n03b_club_door_police.webp",
+     "vo": "audio/vo/vtornik_03_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "A policeman from the patrol walked up to him, the one who had been hanging around outside the building next door all evening. Walked up and drew himself straight—not by the book, just the way men straighten up before someone they’ve known a long time.",
-     "bg": "img/n03b_club_door_police.webp"
+     "bg": "img/n03b_club_door_police.webp",
+     "vo": "audio/vo/vtornik_04_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "“Arkady Alexandrovich. And here I thought you were away.”",
-     "bg": "img/n03b_club_door_police.webp"
+     "bg": "img/n03b_club_door_police.webp",
+     "vo": "audio/vo/vtornik_05_0.mp3",
+     "vwho": "milic"
     },
     {
      "tx": "“I’m back,” Arkady said.",
-     "bg": "img/n03b_club_door_police.webp"
+     "bg": "img/n03b_club_door_police.webp",
+     "vo": [
+      "audio/vo/vtornik_06_0.mp3",
+      "audio/vo/vtornik_06_1.mp3"
+     ],
+     "vwho": [
+      "ark",
+      "narr"
+     ]
     },
     {
      "tx": "“Understood.” The policeman paused a moment. “Only around here without you…” He left it unfinished. “Well, welcome back.”",
-     "bg": "img/n03b_club_door_police.webp"
+     "bg": "img/n03b_club_door_police.webp",
+     "vo": [
+      "audio/vo/vtornik_07_0.mp3",
+      "audio/vo/vtornik_07_1.mp3",
+      "audio/vo/vtornik_07_2.mp3",
+      "audio/vo/vtornik_07_3.mp3",
+      "audio/vo/vtornik_07_4.mp3"
+     ],
+     "vwho": [
+      "milic",
+      "narr",
+      "milic",
+      "narr",
+      "milic"
+     ]
     },
     {
      "tx": "Arkady gave him a nod, the way you nod to one of your own, and nothing more. The policeman looked at Sveta a second longer than necessary and stepped away.",
-     "bg": "img/n03b_club_door_police.webp"
+     "bg": "img/n03b_club_door_police.webp",
+     "vo": "audio/vo/vtornik_08_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "She said, “I need to talk to you.” And she got into the car first.",
-     "bg": "img/n03c_club_merc_snow.webp"
+     "bg": "img/n03c_club_merc_snow.webp",
+     "vo": [
+      "audio/vo/vtornik_09_0.mp3",
+      "audio/vo/vtornik_09_1.mp3",
+      "audio/vo/vtornik_09_2.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "sveta",
+      "narr"
+     ]
     },
     {
      "tx": "The car moved along the embankment while snow fell outside: the wipers swept it off the windshield, the streetlights blurred, white flakes rushed toward them. She said, “I’m leaving the club.”",
-     "bg": "img/f06_car_night2_rain.webp"
+     "bg": "img/f06_car_night2_rain.webp",
+     "vo": [
+      "audio/vo/vtornik_10_0.mp3",
+      "audio/vo/vtornik_10_1.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "sveta"
+     ]
     },
     {
      "tx": "He didn’t ask why. He asked, “Where to?” “Nowhere. I’m studying at the history faculty.”",
-     "bg": "img/f06_car_night2_rain.webp"
+     "bg": "img/f06_car_night2_rain.webp",
+     "vo": [
+      "audio/vo/vtornik_11_0.mp3",
+      "audio/vo/vtornik_11_1.mp3",
+      "audio/vo/vtornik_11_2.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "ark",
+      "sveta"
+     ]
     },
     {
      "tx": "“Then I’ll pick you up from the university,” he said. “Do you know where it is?” “I know. There’s more than one history faculty in Moscow, and I found yours.” “As if you had the right?” “As if I did.”",
-     "bg": "img/f06_car_night2_rain.webp"
+     "bg": "img/f06_car_night2_rain.webp",
+     "vo": [
+      "audio/vo/vtornik_12_0.mp3",
+      "audio/vo/vtornik_12_1.mp3",
+      "audio/vo/vtornik_12_2.mp3",
+      "audio/vo/vtornik_12_3.mp3",
+      "audio/vo/vtornik_12_4.mp3",
+      "audio/vo/vtornik_12_5.mp3"
+     ],
+     "vwho": [
+      "ark",
+      "narr",
+      "sveta",
+      "ark",
+      "sveta",
+      "ark"
+     ]
     },
     {
      "tx": "She laughed—for the first time that evening and, probably, the first time in front of him.",
-     "bg": "img/f06_car_night2_rain.webp"
+     "bg": "img/f06_car_night2_rain.webp",
+     "vo": "audio/vo/vtornik_13_0.mp3",
+     "vwho": "narr"
     }
    ]
   },
@@ -345,63 +563,173 @@ window.VN = {
    "bg": "img/f06_flat_dark.webp",
    "pages": [
     {
-     "tx": "The same apartment: heavy curtains, even parquet, not a single photograph on the walls."
+     "tx": "The same apartment: heavy curtains, even parquet, not a single photograph on the walls.",
+     "vo": "audio/vo/noch_00_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Afterward she sat on the edge of the bed doing up her buttons while he lay staring at the ceiling. The clock on the nightstand ticked loudly.",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": "audio/vo/noch_01_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "“I finished a piece of business,” he said. “One long one.” She didn’t ask what kind. He waited, and didn’t explain.",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": [
+      "audio/vo/noch_02_0.mp3",
+      "audio/vo/noch_02_1.mp3",
+      "audio/vo/noch_02_2.mp3",
+      "audio/vo/noch_02_3.mp3"
+     ],
+     "vwho": [
+      "ark",
+      "narr",
+      "ark",
+      "narr"
+     ]
     },
     {
      "tx": "“Now I’m free.” She thought he meant his wife; he meant the business.",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": [
+      "audio/vo/noch_03_0.mp3",
+      "audio/vo/noch_03_1.mp3"
+     ],
+     "vwho": [
+      "ark",
+      "narr"
+     ]
     },
     {
      "tx": "He turned to her, and his voice was different—not the one he used in the car and at the club.",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": "audio/vo/noch_04_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "“Aren’t you scared?” he asked. “Right now?” “With me. I’m not a simple man, and the business I run isn’t simple either. And our difference in age, if you count it up, is thirteen years. When you were born, I was in seventh grade.” “So what?” “I’ll have time to get tired of you before you even begin.”",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": [
+      "audio/vo/noch_05_0.mp3",
+      "audio/vo/noch_05_1.mp3",
+      "audio/vo/noch_05_2.mp3",
+      "audio/vo/noch_05_3.mp3",
+      "audio/vo/noch_05_4.mp3",
+      "audio/vo/noch_05_5.mp3"
+     ],
+     "vwho": [
+      "ark",
+      "narr",
+      "sveta",
+      "ark",
+      "sveta",
+      "ark"
+     ]
     },
     {
      "tx": "“Then don’t count,” she said.",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": [
+      "audio/vo/noch_06_0.mp3",
+      "audio/vo/noch_06_1.mp3"
+     ],
+     "vwho": [
+      "sveta",
+      "narr"
+     ]
     },
     {
      "tx": "He went quiet for a moment. “All right. I won’t.” And it was the first thing he’d said all evening that didn’t sound like a man who had already decided everything.",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": [
+      "audio/vo/noch_07_0.mp3",
+      "audio/vo/noch_07_1.mp3",
+      "audio/vo/noch_07_2.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "ark",
+      "narr"
+     ]
     },
     {
      "tx": "“It’s just that I don’t know how to do anything. I’m in my first year.”",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": "audio/vo/noch_08_0.mp3",
+     "vwho": "sveta"
     },
     {
      "tx": "He sat up. “You’ll learn.” “And if I don’t?” “Then I’ll teach you.”",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": [
+      "audio/vo/noch_09_0.mp3",
+      "audio/vo/noch_09_1.mp3",
+      "audio/vo/noch_09_2.mp3",
+      "audio/vo/noch_09_3.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "ark",
+      "sveta",
+      "ark"
+     ]
     },
     {
      "tx": "She wanted to say something grown-up and cautious—and didn’t. Instead she said, “Yes.” Simply, out loud, once.",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": [
+      "audio/vo/noch_10_0.mp3",
+      "audio/vo/noch_10_1.mp3",
+      "audio/vo/noch_10_2.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "sveta",
+      "narr"
+     ]
     },
     {
      "tx": "He looked at her as if she’d tricked him, and laughed. She laughed too—and it came easier than anything she had said all year.",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": "audio/vo/noch_11_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "“Then let’s drive over to your Mom’s,” he said. “Have a talk. I think our paths crossed somewhere.”",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": [
+      "audio/vo/noch_12_0.mp3",
+      "audio/vo/noch_12_1.mp3",
+      "audio/vo/noch_12_2.mp3"
+     ],
+     "vwho": [
+      "ark",
+      "narr",
+      "ark"
+     ]
     },
     {
      "tx": "“Now? At night?” “Why wait?” “She’s asleep.” “We’ll wake her.”",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": [
+      "audio/vo/noch_13_0.mp3",
+      "audio/vo/noch_13_1.mp3",
+      "audio/vo/noch_13_2.mp3",
+      "audio/vo/noch_13_3.mp3"
+     ],
+     "vwho": [
+      "sveta",
+      "ark",
+      "sveta",
+      "ark"
+     ]
     },
     {
      "tx": "Sveta pictured Mom in her housecoat, the kitchen, the bulb over the table—and nodded.",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": "audio/vo/noch_14_0.mp3",
+     "vwho": "narr"
     }
    ]
   },
@@ -413,133 +741,261 @@ window.VN = {
    "bg": "img/f06_car_night2_rain.webp",
    "pages": [
     {
-     "tx": "They drove back fast and in silence. The snow fell; the wipers clicked."
+     "tx": "They drove back fast and in silence. The snow fell; the wipers clicked.",
+     "vo": "audio/vo/dvor_00_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "The car pulled up to the curb, the engine idling. Three out of fifty windows were lit.",
-     "bg": "img/n04d_yard_car_closed.webp"
+     "bg": "img/n04d_yard_car_closed.webp",
+     "vo": "audio/vo/dvor_01_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "He didn’t cut the engine or get out right away. He sat with his hands resting on the wheel, watching the snow fall in the headlights.",
-     "bg": "img/n03d_car_hands.webp"
+     "bg": "img/n03d_car_hands.webp",
+     "vo": "audio/vo/dvor_02_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "“What will I tell Mom?” she asked. “The truth. That I love you and that I’m thirty-one.” “She’ll ask what you live on.” “Tell her: my business and you.”",
-     "bg": "img/n03d_car_hands.webp"
+     "bg": "img/n03d_car_hands.webp",
+     "vo": [
+      "audio/vo/dvor_03_0.mp3",
+      "audio/vo/dvor_03_1.mp3",
+      "audio/vo/dvor_03_2.mp3",
+      "audio/vo/dvor_03_3.mp3",
+      "audio/vo/dvor_03_4.mp3"
+     ],
+     "vwho": [
+      "sveta",
+      "narr",
+      "ark",
+      "sveta",
+      "ark"
+     ]
     },
     {
      "tx": "He took her hand—simply, the way you take what’s yours—and held it while he spoke: “She’ll ask about my age. Tell her as it is.” “She’ll say you’re old enough to be my father.” “Thirteen years. Not your father.”",
-     "bg": "img/n03d_car_hands.webp"
+     "bg": "img/n03d_car_hands.webp",
+     "vo": [
+      "audio/vo/dvor_04_0.mp3",
+      "audio/vo/dvor_04_1.mp3",
+      "audio/vo/dvor_04_2.mp3",
+      "audio/vo/dvor_04_3.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "ark",
+      "sveta",
+      "ark"
+     ]
     },
     {
      "tx": "In the headlights, right by the entrance, stood a man. Not walking, not smoking, not shifting from foot to foot—standing there looking at the car.",
-     "bg": "img/n04d_yard_car_closed.webp"
+     "bg": "img/n04d_yard_car_closed.webp",
+     "vo": "audio/vo/dvor_05_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "She wanted to say: there’s someone over there. She said something else: “Looks like someone’s waiting for us.”",
-     "bg": "img/n04d_yard_car_closed.webp"
+     "bg": "img/n04d_yard_car_closed.webp",
+     "vo": [
+      "audio/vo/dvor_06_0.mp3",
+      "audio/vo/dvor_06_1.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "sveta"
+     ]
     },
     {
      "tx": "“Don’t look over there,” he said evenly. “And when we get out, don’t turn around.” “Is it for you?” “For me.” “Who is he?” “Nobody now.”",
-     "bg": "img/n04d_yard_car_closed.webp"
+     "bg": "img/n04d_yard_car_closed.webp",
+     "vo": [
+      "audio/vo/dvor_07_0.mp3",
+      "audio/vo/dvor_07_1.mp3",
+      "audio/vo/dvor_07_2.mp3",
+      "audio/vo/dvor_07_3.mp3",
+      "audio/vo/dvor_07_4.mp3",
+      "audio/vo/dvor_07_5.mp3",
+      "audio/vo/dvor_07_6.mp3"
+     ],
+     "vwho": [
+      "ark",
+      "narr",
+      "ark",
+      "sveta",
+      "ark",
+      "sveta",
+      "ark"
+     ]
     },
     {
      "tx": "He said it calmly, the way people talk about a line at the register. And for the first time all evening she thought not about Mom, but about what would come after Mom.",
-     "bg": "img/n04d_yard_car_closed.webp"
+     "bg": "img/n04d_yard_car_closed.webp",
+     "vo": "audio/vo/dvor_08_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "He took her hand—the same one he’d been holding a minute ago—and squeezed harder. “Don’t be afraid. This isn’t about you.”",
-     "bg": "img/n03d_car_hands.webp"
+     "bg": "img/n03d_car_hands.webp",
+     "vo": [
+      "audio/vo/dvor_09_0.mp3",
+      "audio/vo/dvor_09_1.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "ark"
+     ]
     },
     {
      "tx": "Then he turned and kissed her—unhurriedly, as if a whole life lay ahead of them rather than a conversation with her Mom. He smelled of frost and faintly of gasoline.",
-     "bg": "img/n03d_car_hands.webp"
+     "bg": "img/n03d_car_hands.webp",
+     "vo": "audio/vo/dvor_10_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "When he opened the door, the man by the entrance was already gone. The courtyard was empty: snow, headlights sweeping the wall, three lit windows out of fifty.",
-     "bg": "img/n04e_yard_exit_door.webp"
+     "bg": "img/n04e_yard_exit_door.webp",
+     "vo": "audio/vo/dvor_11_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "He got out first and walked around the car to hold her door. The metal band of his watch glinted.",
-     "bg": "img/n04e_yard_exit_door.webp"
+     "bg": "img/n04e_yard_exit_door.webp",
+     "vo": "audio/vo/dvor_12_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Three shots rang out matter-of-factly, without an echo: two into him, one into her.",
      "sfx": "audio/sfx/vystrely_dvor.mp3",
-     "bg": "img/n04b_pov_vystrel.webp"
+     "bg": "img/n04b_pov_vystrel.webp",
+     "vo": "audio/vo/dvor_13_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Every smell hit at once: sour gunpowder—dry like a matchbox, only thicker and meaner; then blood, warm and salty, hotter than everything around it, and that was more terrifying than the shots.",
-     "bg": "img/n04b_pov_vystrel.webp"
+     "bg": "img/n04b_pov_vystrel.webp",
+     "vo": "audio/vo/dvor_14_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "It also smelled of a wet wool coat, snow on asphalt, someone else’s cologne mixed with exhaust fumes. And the leather seat, warmed by the drive—that smell lingered longest of all.",
-     "bg": "img/n04b_pov_vystrel.webp"
+     "bg": "img/n04b_pov_vystrel.webp",
+     "vo": "audio/vo/dvor_15_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Anyone who remembers the smell of gunpowder and blood won’t mistake it for anything else. The rest only she remembers, and she has no reason to remember it anymore.",
-     "bg": "img/n04b_pov_vystrel.webp"
+     "bg": "img/n04b_pov_vystrel.webp",
+     "vo": "audio/vo/dvor_16_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "The fourth shot never came. A click—and silence. He didn’t lower the pistol right away: he stood there, watching the way they lay.",
      "sfx": "audio/sfx/osechka.mp3",
-     "bg": "img/n04_yard_shots.webp"
+     "bg": "img/n04_yard_shots.webp",
+     "vo": "audio/vo/dvor_17_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "The shooter was no boy: coat, winter hat, steady hands. Men like that had learned their trade back in the Soviet Union, and now worked for envelopes.",
-     "bg": "img/n04_yard_shots.webp"
+     "bg": "img/n04_yard_shots.webp",
+     "vo": "audio/vo/dvor_18_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Right then a siren blared from around the corner. He cursed under his breath, shoved the pistol under his coat, and ran—not rushing now, just fast.",
      "fx": "migalki",
      "sfx": "audio/sfx/sirena.mp3",
-     "bg": "img/n04_yard_shots.webp"
+     "bg": "img/n04_yard_shots.webp",
+     "vo": "audio/vo/dvor_19_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "They had been waiting for him. A car with a flashing light shot out from the far end of the courtyard, cutting off the exit, and the snow beneath it turned blue, then red.",
      "fx": "migalki",
      "sfx": "audio/sfx/sirena.mp3",
-     "bg": "img/n04_yard_shots.webp"
+     "bg": "img/n04_yard_shots.webp",
+     "vo": "audio/vo/dvor_20_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "After that, she was watching from above. It happens like that in dreams: you see yourself and don’t recognize who it is.",
      "fx": "migalki",
-     "bg": "img/n05_above.webp"
+     "bg": "img/n05_above.webp",
+     "vo": "audio/vo/dvor_21_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "The car, the open door, herself on the asphalt, him beside her. Snow was settling on her too.",
      "fx": "migalki",
-     "bg": "img/n05_above.webp"
+     "bg": "img/n05_above.webp",
+     "vo": "audio/vo/dvor_22_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Arkady was no longer breathing. His eyes were open and held nothing—like glass without a reflection.",
      "fx": "migalki",
-     "bg": "img/n05_above.webp"
+     "bg": "img/n05_above.webp",
+     "vo": "audio/vo/dvor_23_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "And she didn’t want to leave. Her body didn’t want to: it lay there holding on to that courtyard, the asphalt, someone else’s coat in the snow.",
      "fx": "migalki",
-     "bg": "img/n05_above.webp"
+     "bg": "img/n05_above.webp",
+     "vo": "audio/vo/dvor_24_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "The policeman crouched down, shone his flashlight, and said quietly, to no one, “Arkady Aleksandrovich…”—and nothing more, because the name was all he had to say.",
      "fx": "migalki",
-     "bg": "img/n06_police.webp"
+     "bg": "img/n06_police.webp",
+     "vo": [
+      "audio/vo/dvor_25_0.mp3",
+      "audio/vo/dvor_25_1.mp3",
+      "audio/vo/dvor_25_2.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "milic",
+      "narr"
+     ]
     },
     {
      "tx": "The policeman had recognized him right away. The same man who had spent all evening pacing outside the building next door.",
      "fx": "migalki",
-     "bg": "img/n06_police.webp"
+     "bg": "img/n06_police.webp",
+     "vo": "audio/vo/dvor_26_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Then he looked up: “And who’s this?”",
      "fx": "migalki",
-     "bg": "img/n06_police.webp"
+     "bg": "img/n06_police.webp",
+     "vo": [
+      "audio/vo/dvor_27_0.mp3",
+      "audio/vo/dvor_27_1.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "milic"
+     ]
     },
     {
      "tx": "And into his radio: “Got a body here, and a girl still breathing. Get a doctor, fast.”",
      "fx": "migalki",
-     "bg": "img/n06_police.webp"
+     "bg": "img/n06_police.webp",
+     "vo": [
+      "audio/vo/dvor_28_0.mp3",
+      "audio/vo/dvor_28_1.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "milic"
+     ]
     }
    ]
   },
@@ -552,31 +1008,53 @@ window.VN = {
    "pages": [
     {
      "tx": "It went quiet. Not hospital-quiet, just gone—like being wrapped in cotton.",
-     "fx": "svet"
+     "fx": "svet",
+     "vo": "audio/vo/koridor_00_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "The corridor was long and white, without a single door, and at the end of it stood a light.",
      "fx": "svet",
      "sfx": "audio/sfx/sirena_skoraya.mp3",
-     "sfxDuck": 0.5
+     "sfxDuck": 0.5,
+     "vo": "audio/vo/koridor_01_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Voices came from the side, muffled, as if through a wall: “Pressure’s dropping.”—“Again.”—“One, two, three.”",
      "fx": "svet",
      "sfx": "audio/sfx/sirena_skoraya.mp3",
-     "sfxDuck": 0.5
+     "sfxDuck": 0.5,
+     "vo": [
+      "audio/vo/koridor_02_0.mp3",
+      "audio/vo/koridor_02_1.mp3",
+      "audio/vo/koridor_02_2.mp3",
+      "audio/vo/koridor_02_3.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "vrach",
+      "vrach3",
+      "vrach2"
+     ]
     },
     {
      "tx": "The light didn’t beckon and promised nothing. It was simply there, and it didn’t hurt.",
-     "fx": "svet"
+     "fx": "svet",
+     "vo": "audio/vo/koridor_03_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Going toward it was easy. Going back wasn’t.",
-     "fx": "svet"
+     "fx": "svet",
+     "vo": "audio/vo/koridor_04_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "She stood in the corridor, deciding.",
-     "fx": "svet"
+     "fx": "svet",
+     "vo": "audio/vo/koridor_05_0.mp3",
+     "vwho": "narr"
     }
    ],
    "fork": [
@@ -598,441 +1076,781 @@ window.VN = {
    "bg": "img/n07_koridor.webp",
    "pages": [
     {
-     "tx": "I didn’t walk into the light."
+     "tx": "I didn’t walk into the light.",
+     "vo": "audio/vo/ostatsya_00_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
-     "tx": "Everything after that I know only from what they told me later, and from what stayed in scraps—and I still can’t tell whose is whose."
+     "tx": "Everything after that I know only from what they told me later, and from what stayed in scraps—and I still can’t tell whose is whose.",
+     "vo": "audio/vo/ostatsya_01_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Four weeks. That’s what they told me later: four weeks between that courtyard and this ceiling.",
-     "bg": "img/n13_coma_voda.webp"
+     "bg": "img/n13_coma_voda.webp",
+     "vo": "audio/vo/ostatsya_02_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "The first week was an underwater kingdom. Nothing. Darkness with no up or down, and the feel of water or cotton, dense and warm, offering no resistance.",
      "fx": "puls",
-     "bg": "img/n13_coma_voda.webp"
+     "bg": "img/n13_coma_voda.webp",
+     "vo": "audio/vo/ostatsya_03_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Time didn’t move. There was none of it there at all—neither long nor short.",
      "fx": "puls",
-     "bg": "img/n13_coma_voda.webp"
+     "bg": "img/n13_coma_voda.webp",
+     "vo": "audio/vo/ostatsya_04_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Only sounds broke through from the world: I heard the monitor’s beep like a distant bell, steady as a metronome, and someone’s voice as if through deep water, where words lose their consonants.",
      "fx": "puls",
      "sfx": "audio/sfx/monitor_pisk.mp3",
-     "bg": "img/n13_coma_voda.webp"
+     "bg": "img/n13_coma_voda.webp",
+     "vo": "audio/vo/ostatsya_05_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Then a single white flash, the smell of bleach, and a stranger’s palm on my wrist. And a blackout again.",
      "fx": "vspyshka",
-     "bg": "img/n13_coma_vspyshka.webp"
+     "bg": "img/n13_coma_vspyshka.webp",
+     "vo": "audio/vo/ostatsya_06_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "The second week was fragments. Laughter, a track of sunlight on water, his jacket on the back of a chair, a hand. He himself wasn’t there yet—only the clues the brain uses to piece a person together.",
      "fx": "puls",
-     "bg": "img/n13_coma_voda.webp"
+     "bg": "img/n13_coma_voda.webp",
+     "vo": "audio/vo/ostatsya_07_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "And the fragments didn’t fit right: his voice came out of a radio, his face flashed in the mirror of a shop window. That’s how it is in dreams.",
      "fx": "puls",
-     "bg": "img/n13_coma_voda.webp"
+     "bg": "img/n13_coma_voda.webp",
+     "vo": "audio/vo/ostatsya_08_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "The third week was a life that never was. The dreams grew vivid and coherent, and for the first time all of him was there.",
      "fx": "puls",
-     "bg": "img/n14_coma_swadba.webp"
+     "bg": "img/n14_coma_swadba.webp",
+     "vo": "audio/vo/ostatsya_09_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "A wedding. A white dress, rings, the scent of freesia. His fingers trembled as he slipped the ring on, and he said, “I promised, didn’t I?”",
      "fx": "puls",
-     "bg": "img/n14_coma_swadba.webp"
+     "bg": "img/n14_coma_swadba.webp",
+     "vo": [
+      "audio/vo/ostatsya_10_0.mp3",
+      "audio/vo/ostatsya_10_1.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "ark"
+     ]
     },
     {
      "tx": "I didn’t remember him promising. In the dream, I did.",
      "fx": "puls",
-     "bg": "img/n14_coma_swadba.webp"
+     "bg": "img/n14_coma_swadba.webp",
+     "vo": "audio/vo/ostatsya_11_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Right after that—Cyprus. Blue sea, a white terrace, wine, his tan and his hair tousled by the wind.",
      "fx": "puls",
-     "bg": "img/n14_coma_kipr.webp"
+     "bg": "img/n14_coma_kipr.webp",
+     "vo": "audio/vo/ostatsya_12_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "There was one crack in paradise: I tried to take his picture and couldn’t. The Polaroid showed only the sea; he wasn’t in the frame. I pushed the thought away, and the dream gave me back my happy picture.",
      "fx": "puls",
-     "bg": "img/n14_coma_polaroid.webp"
+     "bg": "img/n14_coma_polaroid.webp",
+     "vo": "audio/vo/ostatsya_13_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "And one more thing: the wine had an odd aftertaste, like rubbing alcohol. I didn’t stop to wonder where it came from.",
      "fx": "puls",
-     "bg": "img/n14_coma_kipr.webp"
+     "bg": "img/n14_coma_kipr.webp",
+     "vo": "audio/vo/ostatsya_14_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "The fourth week. First Brazil, carnival: samba, feathers, confetti, hot sweaty air, his palm pulling me through the crowd. I was certain I was living this life.",
      "fx": "puls",
-     "bg": "img/n14_coma_karnaval.webp"
+     "bg": "img/n14_coma_karnaval.webp",
+     "vo": "audio/vo/ostatsya_15_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "I didn’t hear anyone coughing behind the music.",
      "fx": "puls",
-     "bg": "img/n14_coma_karnaval.webp"
+     "bg": "img/n14_coma_karnaval.webp",
+     "vo": "audio/vo/ostatsya_16_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "And at the very bottom of the carnival noise—Japan. Silence, pink-and-white petals, a park along a canal; we sat on a bench, and everything around us was completely quiet—as if the dream had worn itself out after the carnival.",
      "fx": "puls",
-     "bg": "img/n14_coma_sakura.webp"
+     "bg": "img/n14_coma_sakura.webp",
+     "vo": "audio/vo/ostatsya_17_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "His hand rested on my belly. “He hears everything,” he said.",
      "fx": "puls",
-     "bg": "img/n14_coma_sakura.webp"
+     "bg": "img/n14_coma_sakura.webp",
+     "vo": [
+      "audio/vo/ostatsya_18_0.mp3",
+      "audio/vo/ostatsya_18_1.mp3",
+      "audio/vo/ostatsya_18_2.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "ark",
+      "sveta_narr"
+     ]
     },
     {
      "tx": "I didn’t understand who he meant.",
      "fx": "puls",
-     "bg": "img/n14_coma_sakura.webp"
+     "bg": "img/n14_coma_sakura.webp",
+     "vo": "audio/vo/ostatsya_19_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "And then from behind the trees, from beneath the rustle of cherry blossoms, came a thin child’s voice. It was calling me by name.",
      "fx": "puls",
-     "bg": "img/n14_coma_sakura.webp"
+     "bg": "img/n14_coma_sakura.webp",
+     "vo": "audio/vo/ostatsya_20_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "A voice I had never heard before, yet knew at once, the way you know your own.",
      "fx": "puls",
-     "bg": "img/n14_coma_sakura.webp"
+     "bg": "img/n14_coma_sakura.webp",
+     "vo": "audio/vo/ostatsya_21_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "“Mom. It’s time. It’s cold out there, and I’m waiting for you.”",
      "fx": "puls",
-     "bg": "img/n14_coma_sakura.webp"
+     "bg": "img/n14_coma_sakura.webp",
+     "vo": "audio/vo/ostatsya_22_0.mp3",
+     "vwho": "rebenok"
     },
     {
      "tx": "And the cherry blossoms began to fall. In an instant the whole park was a snow of petals, and through that snow, white bled through.",
      "fx": "puls",
-     "bg": "img/n14_coma_sakura.webp"
+     "bg": "img/n14_coma_sakura.webp",
+     "vo": "audio/vo/ostatsya_23_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Ceiling. Lights. Faces.",
      "fx": "off",
-     "bg": "img/n15a_potolok_pov.webp"
+     "bg": "img/n15a_potolok_pov.webp",
+     "vo": "audio/vo/ostatsya_24_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "I opened my eyes and drew my first breath through the tube—and screamed, or tried to: there was no voice. Panic, strangers’ hands, someone holding me by the shoulders and saying, “shh, shh, that’s it, it’s all right.”",
      "fx": "off",
-     "bg": "img/n15_coma_potolok.webp"
+     "bg": "img/n15_coma_potolok.webp",
+     "vo": [
+      "audio/vo/ostatsya_25_0.mp3",
+      "audio/vo/ostatsya_25_1.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "vrach"
+     ]
     },
     {
      "tx": "And one last thread woven in: “She’s breathing!”—for a second I mistook that voice for the child’s.",
      "fx": "off",
-     "bg": "img/n15_coma_potolok.webp"
+     "bg": "img/n15_coma_potolok.webp",
+     "vo": [
+      "audio/vo/ostatsya_26_0.mp3",
+      "audio/vo/ostatsya_26_1.mp3",
+      "audio/vo/ostatsya_26_2.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "meds",
+      "sveta_narr"
+     ]
     },
     {
      "tx": "After that, I came to in fits and starts.",
      "fx": "off",
-     "bg": "img/n15_coma_potolok.webp"
+     "bg": "img/n15_coma_potolok.webp",
+     "vo": "audio/vo/ostatsya_27_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "The first time—panic. I reached out my hands, didn’t understand where I was, tried to shout “Arkady,” and got only a rasp: there was a tube in my throat.",
      "fx": "off",
-     "bg": "img/n15_coma_potolok.webp"
+     "bg": "img/n15_coma_potolok.webp",
+     "vo": [
+      "audio/vo/ostatsya_28_0.mp3",
+      "audio/vo/ostatsya_28_1.mp3",
+      "audio/vo/ostatsya_28_2.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "sveta",
+      "sveta_narr"
+     ]
     },
     {
      "tx": "Then darkness.",
      "fx": "off",
-     "bg": "img/n13_coma_voda.webp"
+     "bg": "img/n13_coma_voda.webp",
+     "vo": "audio/vo/ostatsya_29_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "The second time was quieter. I heard Mom’s voice: “Sveta, can you hear me?”",
      "fx": "off",
-     "bg": "img/n15b_mama_u_krovati.webp"
+     "bg": "img/n15b_mama_u_krovati.webp",
+     "vo": [
+      "audio/vo/ostatsya_30_0.mp3",
+      "audio/vo/ostatsya_30_1.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "mama"
+     ]
     },
     {
      "tx": "Mom was beside me, hunched inward, as if trying to make herself smaller so she wouldn’t frighten me. And for an instant I heard the child’s whisper again: “Mom.”",
      "fx": "off",
-     "bg": "img/n15b_mama_u_krovati.webp"
+     "bg": "img/n15b_mama_u_krovati.webp",
+     "vo": [
+      "audio/vo/ostatsya_31_0.mp3",
+      "audio/vo/ostatsya_31_1.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "rebenok"
+     ]
     },
     {
      "tx": "I looked at Mom and forced out through the pain: “Arkady…”",
      "fx": "off",
-     "bg": "img/n15b_mama_u_krovati.webp"
+     "bg": "img/n15b_mama_u_krovati.webp",
+     "vo": [
+      "audio/vo/ostatsya_32_0.mp3",
+      "audio/vo/ostatsya_32_1.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "sveta"
+     ]
     },
     {
      "tx": "At first there was only light and beeping, with no names or dates. Then—fragments: the building, the car, the shots.",
      "fx": "off",
-     "bg": "img/n15b_mama_u_krovati.webp"
+     "bg": "img/n15b_mama_u_krovati.webp",
+     "vo": "audio/vo/ostatsya_33_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Only on the second or third time, when Mom took my hand, did memory hit like an electric shock: Arkady, the shots, his body, the sirens—all at once.",
      "fx": "off",
-     "bg": "img/n15b_mama_u_krovati.webp"
+     "bg": "img/n15b_mama_u_krovati.webp",
+     "vo": "audio/vo/ostatsya_34_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "I didn’t scream or jerk away. I froze.",
      "fx": "off",
-     "bg": "img/n15b_mama_u_krovati.webp"
+     "bg": "img/n15b_mama_u_krovati.webp",
+     "vo": "audio/vo/ostatsya_35_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Mom saw me go rigid and said quietly, “You remember. Forgive me for not telling you right away. I thought if I didn’t say it out loud…”",
      "fx": "off",
-     "bg": "img/n15b_mama_u_krovati.webp"
+     "bg": "img/n15b_mama_u_krovati.webp",
+     "vo": [
+      "audio/vo/ostatsya_36_0.mp3",
+      "audio/vo/ostatsya_36_1.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "mama"
+     ]
     },
     {
      "tx": "I gave a slight shake of my head—not at her words, only at the fact that words had been needed at all. Everything was already right before my eyes.",
      "fx": "off",
-     "bg": "img/n15b_mama_u_krovati.webp"
+     "bg": "img/n15b_mama_u_krovati.webp",
+     "vo": "audio/vo/ostatsya_37_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "And then the whisper again. And this time it sounded not like an echo of a dream, but like an anchor: as long as someone inside me was calling “Mom,” I had no right to stay in that memory forever.",
      "fx": "off",
-     "bg": "img/n15b_mama_u_krovati.webp"
+     "bg": "img/n15b_mama_u_krovati.webp",
+     "vo": [
+      "audio/vo/ostatsya_38_0.mp3",
+      "audio/vo/ostatsya_38_1.mp3",
+      "audio/vo/ostatsya_38_2.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "rebenok",
+      "sveta_narr"
+     ]
     },
     {
      "tx": "Then came neurology. Off the machine now, my voice hoarse, barely any feeling in my hands.",
      "fx": "off",
-     "bg": "img/n16a_rehab_lying.webp"
+     "bg": "img/n16a_rehab_lying.webp",
+     "vo": "audio/vo/ostatsya_39_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "The neurologist said matter-of-factly, “Let’s try getting you upright. By hand, no machine.”",
      "fx": "off",
-     "bg": "img/n16c_rehab_doctor.webp"
+     "bg": "img/n16c_rehab_doctor.webp",
+     "vo": [
+      "audio/vo/ostatsya_40_0.mp3",
+      "audio/vo/ostatsya_40_1.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "vrach"
+     ]
     },
     {
      "tx": "They sat me on the edge of the bed—that was already a victory. Then two nurses and Mom lifted me under the arms and around the waist.",
      "fx": "off",
-     "bg": "img/n16d_rehab_team.webp"
+     "bg": "img/n16d_rehab_team.webp",
+     "vo": "audio/vo/ostatsya_41_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "I was standing. The world swam; my ears buzzed.",
      "fx": "off",
-     "bg": "img/n16_rehab_vertical.webp"
+     "bg": "img/n16_rehab_vertical.webp",
+     "vo": "audio/vo/ostatsya_42_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "On the sixth second my legs buckled, and they eased me back down.",
      "fx": "off",
-     "bg": "img/n16_rehab_vertical.webp"
+     "bg": "img/n16_rehab_vertical.webp",
+     "vo": "audio/vo/ostatsya_43_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "“We’ll try again tomorrow,” the doctor said.",
      "fx": "off",
-     "bg": "img/n16d_rehab_team.webp"
+     "bg": "img/n16d_rehab_team.webp",
+     "vo": [
+      "audio/vo/ostatsya_44_0.mp3",
+      "audio/vo/ostatsya_44_1.mp3"
+     ],
+     "vwho": [
+      "vrach",
+      "sveta_narr"
+     ]
     },
     {
      "tx": "Mom sat beside me and held my hand tightly: “You stood. Even if only for ten seconds.”",
      "fx": "off",
-     "bg": "img/n16e_rehab_mama.webp"
+     "bg": "img/n16e_rehab_mama.webp",
+     "vo": [
+      "audio/vo/ostatsya_45_0.mp3",
+      "audio/vo/ostatsya_45_1.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "mama"
+     ]
     },
     {
      "tx": "“I can’t feel anything,” I whispered. “As if I’m not even here.”",
      "fx": "off",
-     "bg": "img/n16e_rehab_mama.webp"
+     "bg": "img/n16e_rehab_mama.webp",
+     "vo": [
+      "audio/vo/ostatsya_46_0.mp3",
+      "audio/vo/ostatsya_46_1.mp3",
+      "audio/vo/ostatsya_46_2.mp3"
+     ],
+     "vwho": [
+      "sveta",
+      "narr",
+      "sveta"
+     ]
     },
     {
      "tx": "Mom laid her palm on my knee: “Feel this. You’re here.”",
      "fx": "off",
-     "bg": "img/n16f_rehab_hand.webp"
+     "bg": "img/n16f_rehab_hand.webp",
+     "vo": [
+      "audio/vo/ostatsya_47_0.mp3",
+      "audio/vo/ostatsya_47_1.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "mama"
+     ]
     },
     {
      "tx": "And again—a quiet whisper: “Mom.” I flinched and said nothing.",
      "fx": "off",
-     "bg": "img/n16f_rehab_hand.webp"
+     "bg": "img/n16f_rehab_hand.webp",
+     "vo": [
+      "audio/vo/ostatsya_48_0.mp3",
+      "audio/vo/ostatsya_48_1.mp3",
+      "audio/vo/ostatsya_48_2.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "rebenok",
+      "sveta_narr"
+     ]
     },
     {
      "tx": "In my third month in the hospital, I started getting sick in the mornings. The nurse gave me a long look and wheeled me down for an ultrasound.",
      "fx": "off",
      "music": "zhizn",
-     "bg": "img/n16b_rehab_sit.webp"
+     "bg": "img/n16b_rehab_sit.webp",
+     "vo": "audio/vo/ostatsya_49_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "“A boy,” the doctor said. “Twelve weeks along.”",
      "fx": "off",
-     "bg": "img/n16g_uzi.webp"
+     "bg": "img/n16g_uzi.webp",
+     "vo": [
+      "audio/vo/ostatsya_50_0.mp3",
+      "audio/vo/ostatsya_50_1.mp3",
+      "audio/vo/ostatsya_50_2.mp3"
+     ],
+     "vwho": [
+      "vrach_uzi",
+      "sveta_narr",
+      "vrach_uzi"
+     ]
     },
     {
      "tx": "I lay there counting: November, December, January. All this time, a separate life had been going on inside me, and nobody had noticed.",
      "fx": "off",
-     "bg": "img/n16h_rehab_count.webp"
+     "bg": "img/n16h_rehab_count.webp",
+     "vo": "audio/vo/ostatsya_51_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "The next day two people walked into the ward: a tall man in a dark suit and an older woman in a blue dress with pearls, neither of them quite thawed from the frost outside, neither knowing what to do with their hands.",
      "fx": "off",
-     "bg": "img/n07_hospital_parents.webp"
+     "bg": "img/n07_hospital_parents.webp",
+     "vo": "audio/vo/ostatsya_52_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "“We’re Arkady’s parents,” the man said. “He managed to tell us about you.”",
      "fx": "off",
-     "bg": "img/n07_hospital_parents.webp"
+     "bg": "img/n07_hospital_parents.webp",
+     "vo": [
+      "audio/vo/ostatsya_53_0.mp3",
+      "audio/vo/ostatsya_53_1.mp3",
+      "audio/vo/ostatsya_53_2.mp3"
+     ],
+     "vwho": [
+      "otec",
+      "sveta_narr",
+      "otec"
+     ]
     },
     {
      "tx": "The woman perched on the edge of a chair without taking off her gloves. “We’ll take care of everything,” the man said. “Doctors, money. Whatever’s needed.”",
      "fx": "off",
-     "bg": "img/n07_hospital_parents.webp"
+     "bg": "img/n07_hospital_parents.webp",
+     "vo": [
+      "audio/vo/ostatsya_54_0.mp3",
+      "audio/vo/ostatsya_54_1.mp3",
+      "audio/vo/ostatsya_54_2.mp3",
+      "audio/vo/ostatsya_54_3.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "otec",
+      "sveta_narr",
+      "otec"
+     ]
     },
     {
      "tx": "I looked at them and stayed silent. I wasn’t refusing—I just didn’t know what you say to something like that.",
      "fx": "off",
-     "bg": "img/n07_hospital_parents.webp"
+     "bg": "img/n07_hospital_parents.webp",
+     "vo": "audio/vo/ostatsya_55_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "“What will you name him?” the woman asked. “Arkady,” I said. It was the only thing I said during the entire conversation.",
      "fx": "off",
-     "bg": "img/n07_hospital_parents.webp"
+     "bg": "img/n07_hospital_parents.webp",
+     "vo": [
+      "audio/vo/ostatsya_56_0.mp3",
+      "audio/vo/ostatsya_56_1.mp3",
+      "audio/vo/ostatsya_56_2.mp3",
+      "audio/vo/ostatsya_56_3.mp3"
+     ],
+     "vwho": [
+      "mater",
+      "sveta_narr",
+      "sveta",
+      "sveta_narr"
+     ]
     },
     {
      "tx": "I found out about their first visit later, from Mom, and not right away.",
      "fx": "off",
-     "bg": "img/n07_hospital_parents.webp"
+     "bg": "img/n07_hospital_parents.webp",
+     "vo": "audio/vo/ostatsya_57_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "They had come while I was lying under the machine, understanding nothing: they looked through the glass, spoke with the doctor, left an envelope for the doctors and an envelope for Mom—and left.",
      "fx": "off",
-     "bg": "img/n07_hospital_parents.webp"
+     "bg": "img/n07_hospital_parents.webp",
+     "vo": "audio/vo/ostatsya_58_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "This time they didn’t leave any money. It was a different conversation.",
      "fx": "off",
-     "bg": "img/n07_hospital_parents.webp"
+     "bg": "img/n07_hospital_parents.webp",
+     "vo": "audio/vo/ostatsya_59_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Kostya and Olya came together, bringing mandarins. There weren’t many, eight or so: they each ate one and left the rest for me. Olya peeled hers and dropped the rinds into the bin by the bed; Kostya said nothing and looked out the window.",
      "fx": "off",
-     "bg": "img/n08_hospital_mandarins.webp"
+     "bg": "img/n08_hospital_mandarins.webp",
+     "vo": "audio/vo/ostatsya_60_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "They always left arm in arm. I watched them go and felt nothing bad—only that everything would be different now.",
      "fx": "off",
-     "bg": "img/n08_hospital_mandarins.webp"
+     "bg": "img/n08_hospital_mandarins.webp",
+     "vo": "audio/vo/ostatsya_61_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "After the neurology ward I wasn’t discharged home, but to a sanatorium—to recover from a severe wound and a coma.",
      "fx": "off",
-     "bg": "img/n18_sanatorium.webp"
+     "bg": "img/n18_sanatorium.webp",
+     "vo": "audio/vo/ostatsya_62_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "The treatments were simple: massage, therapeutic exercise, physical therapy, mud baths. And Mom worked with me on buttons and spoons: fasteners, spoons, buttons—one a day.",
      "fx": "off",
-     "bg": "img/n18_sanatorium.webp"
+     "bg": "img/n18_sanatorium.webp",
+     "vo": "audio/vo/ostatsya_63_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "I arrived at the sanatorium with a walker and left with a cane.",
      "fx": "off",
-     "bg": "img/n18_sanatorium.webp"
+     "bg": "img/n18_sanatorium.webp",
+     "vo": "audio/vo/ostatsya_64_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "At home it was like the hospital, only the walls were my own. Mom fed me, took me to the clinic, and made me walk “to the corner and back”—a little farther every day.",
      "fx": "off",
-     "bg": "img/n18_sveta_room.webp"
+     "bg": "img/n18_sveta_room.webp",
+     "vo": [
+      "audio/vo/ostatsya_65_0.mp3",
+      "audio/vo/ostatsya_65_1.mp3",
+      "audio/vo/ostatsya_65_2.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "mama",
+      "sveta_narr"
+     ]
     },
     {
      "tx": "By then I was already about four months pregnant. My belly was only just beginning to show.",
      "fx": "off",
-     "bg": "img/n18_sveta_room.webp"
+     "bg": "img/n18_sveta_room.webp",
+     "vo": "audio/vo/ostatsya_66_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "In mid-July my son was born. Arkady.",
      "fx": "off",
-     "bg": "img/n19_roddom.webp"
+     "bg": "img/n19_roddom.webp",
+     "vo": "audio/vo/ostatsya_67_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "I dropped out of university and never re-enrolled. History waited and took no offense.",
      "fx": "off",
-     "bg": "img/n27_baby_room.webp"
+     "bg": "img/n27_baby_room.webp",
+     "vo": "audio/vo/ostatsya_68_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Back then, at seventeen, I hadn’t entered the history faculty out of any love for history. Mom had insisted: not just anyone studies there, they have serious boys and girls from good families, you’ll find yourself a husband there too. I gave in. Now I know it was foolish: it wasn’t my choice and it wasn’t who I was.",
      "fx": "off",
-     "bg": "img/n27_baby_room.webp"
+     "bg": "img/n27_baby_room.webp",
+     "vo": "audio/vo/ostatsya_69_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Arkady’s parents owned a small chain of gas stations—three of them on the way out of Moscow, a warehouse, two cash offices.",
      "fx": "off",
-     "bg": "img/n26_tea_parents.webp"
+     "bg": "img/n26_tea_parents.webp",
+     "vo": "audio/vo/ostatsya_70_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "They mentioned to me once over tea that they needed a chief accountant, and couldn’t find a good one—whoever they hired, it never worked out. I nodded and thought: here’s my chance—not just to sit at home with my son, but to have real work: to be useful and stay busy, like everyone else.",
      "fx": "off",
-     "bg": "img/n26_tea_parents.webp"
+     "bg": "img/n26_tea_parents.webp",
+     "vo": "audio/vo/ostatsya_71_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Three months of correspondence courses. And a modem: I discovered the internet right around then and stayed up late with it while my son slept—everything was already spelled out on the accounting forums, you just had to ask and do it.",
      "fx": "off",
-     "bg": "img/n17_computer.webp"
+     "bg": "img/n17_computer.webp",
+     "vo": "audio/vo/ostatsya_72_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Mom called it a passing fancy and waited for me to tire of it.",
      "fx": "off",
-     "bg": "img/n17_computer.webp"
+     "bg": "img/n17_computer.webp",
+     "vo": "audio/vo/ostatsya_73_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Six months after giving birth, I started there as chief accountant. And I pulled it off—not right away and not brilliantly, but I pulled it off.",
      "fx": "off",
-     "bg": "img/n18_books.webp"
+     "bg": "img/n18_books.webp",
+     "vo": "audio/vo/ostatsya_74_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "I ended up with just the one life, and all of it was about my son. Men came and went; I held on to no one and regretted no one.",
      "fx": "off",
-     "bg": "img/n09_year_later.webp"
+     "bg": "img/n09_year_later.webp",
+     "vo": "audio/vo/ostatsya_75_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Olya and Kostya lived nearby. A year later they had a girl, and another year after that, a boy. We helped each other out: they picked my son up from preschool, and I watched theirs when Kostya was away on trips.",
      "fx": "off",
-     "bg": "img/n11_daughter.webp"
+     "bg": "img/n11_daughter.webp",
+     "vo": "audio/vo/ostatsya_76_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "After college Kostya joined a civil aviation unit and traveled all over the country—for a week at a time, sometimes two. He’d come back smelling of kerosene and scrub his hands the same way he used to in the garage—and still couldn’t get it off.",
      "fx": "off",
-     "bg": "img/n20_kostya_aviaotryad.webp"
+     "bg": "img/n20_kostya_aviaotryad.webp",
+     "vo": "audio/vo/ostatsya_77_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "At first he drove his father’s old Lada. Then he bought one of his own—old, too, but well kept: he washed it in the courtyard and talked to it as if it were alive.",
      "fx": "off",
-     "bg": "img/n23a_shestyorka_wash.webp"
+     "bg": "img/n23a_shestyorka_wash.webp",
+     "vo": "audio/vo/ostatsya_78_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "About three years later another car appeared, a big Japanese one. On the rear window was a yellow diamond with two little figures—“Baby on Board.” Kostya drove my son and me out to the dacha, and his driving was so steady that I fell asleep in the back seat: for the first time in years, I didn’t have to watch the road.",
      "fx": "off",
-     "bg": "img/n23b_dacha_tlc.webp"
+     "bg": "img/n23b_dacha_tlc.webp",
+     "vo": [
+      "audio/vo/ostatsya_79_0.mp3",
+      "audio/vo/ostatsya_79_1.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "sveta_narr"
+     ]
     },
     {
      "tx": "I got my license too. Not out of any love for cars, just so I could get around on my own without waiting on anyone. I bought a gray Peugeot—small, boring, the kind women buy when they don’t want to think about their car. I parked poorly, drove slowly, and was glad of it.",
      "fx": "off",
-     "bg": "img/n24_sveta_peugeot.webp"
+     "bg": "img/n24_sveta_peugeot.webp",
+     "vo": "audio/vo/ostatsya_80_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "People often tell me I’m strong. I’m not strong. I just had somewhere to come back to.",
      "fx": "off",
-     "bg": "img/n21_syn_vzroslyy.webp"
+     "bg": "img/n21_syn_vzroslyy.webp",
+     "vo": "audio/vo/ostatsya_81_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "And something to come back for.",
      "fx": "off",
-     "bg": "img/n21_syn_vzroslyy.webp"
+     "bg": "img/n21_syn_vzroslyy.webp",
+     "vo": "audio/vo/ostatsya_82_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "I had always known where: Mom, my room, the table by the window, the cup on the table. I found out why in mid-July, when he cried out before I even had time to be afraid.",
      "fx": "off",
-     "bg": "img/n21_syn_vzroslyy.webp"
+     "bg": "img/n21_syn_vzroslyy.webp",
+     "vo": "audio/vo/ostatsya_83_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "Afterward I often wondered whether I had made the right choice back then. Not in the corridor—there I didn’t choose, I simply couldn’t make myself leave. Earlier: when I went to the club, when I got into his car, when I said “yes.”",
      "fx": "off",
-     "bg": "img/n21_syn_vzroslyy.webp"
+     "bg": "img/n21_syn_vzroslyy.webp",
+     "vo": [
+      "audio/vo/ostatsya_84_0.mp3",
+      "audio/vo/ostatsya_84_1.mp3"
+     ],
+     "vwho": [
+      "sveta_narr",
+      "sveta"
+     ]
     },
     {
      "tx": "If I had stayed in the light back then, it all would have been shorter. And none of this would have existed: not my son, not these years, not the gray hair I now dye over.",
      "fx": "off",
-     "bg": "img/n21_syn_vzroslyy.webp"
+     "bg": "img/n21_syn_vzroslyy.webp",
+     "vo": "audio/vo/ostatsya_85_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "I won’t say it was all for the best. Not all of it. But none of what happened was for nothing: the club, the envelopes, the fear, the four weeks in the dark.",
      "fx": "off",
-     "bg": "img/n21_syn_vzroslyy.webp"
+     "bg": "img/n21_syn_vzroslyy.webp",
+     "vo": "audio/vo/ostatsya_86_0.mp3",
+     "vwho": "sveta_narr"
     },
     {
      "tx": "I made the right choice. Not because what came after was easy, but because there was an after.",
      "fx": "off",
-     "bg": "img/n21_syn_vzroslyy.webp"
+     "bg": "img/n21_syn_vzroslyy.webp",
+     "vo": "audio/vo/ostatsya_87_0.mp3",
+     "vwho": "sveta_narr"
     }
    ]
   },
@@ -1044,109 +1862,187 @@ window.VN = {
    "bg": "img/n10_funeral.webp",
    "pages": [
     {
-     "tx": "She rose. That’s what they told me later: she rose—and that was it."
+     "tx": "She rose. That’s what they told me later: she rose—and that was it.",
+     "vo": "audio/vo/uiti_00_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
-     "tx": "I don’t know what she saw there at the end of the corridor. I only know that she chose to leave, and that Moscow had two more dead that day."
+     "tx": "I don’t know what she saw there at the end of the corridor. I only know that she chose to leave, and that Moscow had two more dead that day.",
+     "vo": "audio/vo/uiti_01_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
-     "tx": "The funerals were in late November, with snow already on the ground. Both on the same day."
+     "tx": "The funerals were in late November, with snow already on the ground. Both on the same day.",
+     "vo": "audio/vo/uiti_02_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
-     "tx": "The graves ended up side by side. His parents and her Mom decided that, and there was no one to argue with them."
+     "tx": "The graves ended up side by side. His parents and her Mom decided that, and there was no one to argue with them.",
+     "vo": "audio/vo/uiti_03_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
-     "tx": "Not many people came. Olya and I stood a little to one side, hand in hand, and no one tried to part us."
+     "tx": "Not many people came. Olya and I stood a little to one side, hand in hand, and no one tried to part us.",
+     "vo": "audio/vo/uiti_04_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
-     "tx": "Her Mom stood alone in a black headscarf, holding her back straight—the way people hold themselves when there’s nothing left to hold on to."
+     "tx": "Her Mom stood alone in a black headscarf, holding her back straight—the way people hold themselves when there’s nothing left to hold on to.",
+     "vo": "audio/vo/uiti_05_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
-     "tx": "His parents came just that once and left before everyone else. They knew more about her than we did: he had had time to tell them."
+     "tx": "His parents came just that once and left before everyone else. They knew more about her than we did: he had had time to tell them.",
+     "vo": "audio/vo/uiti_06_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "Then came the search. Not at our place—at hers: Sveta’s room was turned upside down, drawers pulled out, bedding stripped, books, notebooks, and hairpins scattered on the floor.",
-     "bg": "img/n11_svetina_room.webp"
+     "bg": "img/n11_svetina_room.webp",
+     "vo": "audio/vo/uiti_07_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "They took the tea tin—with the money, with the envelopes—and carried it off. Her Mom found out about those envelopes not from her daughter, but from the investigator.",
-     "bg": "img/n11_svetina_room.webp"
+     "bg": "img/n11_svetina_room.webp",
+     "vo": "audio/vo/uiti_08_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "She stood in the doorway of her apartment and watched strangers carry her daughter out in boxes.",
-     "bg": "img/n22_korobki.webp"
+     "bg": "img/n22_korobki.webp",
+     "vo": "audio/vo/uiti_09_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "I was nineteen, and I had nothing to my name but my two hands. He had a car, an apartment, and money—and that had been enough. I made myself a promise: next time, I would be the one with the means.",
-     "bg": "img/n25_garage_night.webp"
+     "bg": "img/n25_garage_night.webp",
+     "vo": "audio/vo/uiti_10_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "I had known planes and cars since I was a boy, and that’s where I started: first other people’s engines, then my own. Nobody gave me a leg up—I just worked, and the work paid off.",
-     "bg": "img/n25_garage_night.webp"
+     "bg": "img/n25_garage_night.webp",
+     "vo": "audio/vo/uiti_11_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "Olya didn’t ask for details. All she knew was that I came home late and there was money in the house. She asked no questions—and I was grateful to her for it.",
-     "bg": "img/n25_garage_night.webp"
+     "bg": "img/n25_garage_night.webp",
+     "vo": "audio/vo/uiti_12_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "A year later Olya and I had a daughter. We named her Sveta. Olya wanted it, and I didn’t argue.",
-     "bg": "img/n11_daughter.webp"
+     "bg": "img/n11_daughter.webp",
+     "vo": "audio/vo/uiti_13_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "Sometimes Olya would say “the second Sveta”—without even noticing what she’d said.",
-     "bg": "img/n11_daughter.webp"
+     "bg": "img/n11_daughter.webp",
+     "vo": [
+      "audio/vo/uiti_14_0.mp3",
+      "audio/vo/uiti_14_1.mp3",
+      "audio/vo/uiti_14_2.mp3"
+     ],
+     "vwho": [
+      "kostya_narr",
+      "olya",
+      "kostya_narr"
+     ]
     },
     {
      "tx": "The years went by all at once, somehow. I filled out, thickened through the neck, started saying “in our day”—and argued less and less.",
-     "bg": "img/n11_daughter.webp"
+     "bg": "img/n11_daughter.webp",
+     "vo": [
+      "audio/vo/uiti_15_0.mp3",
+      "audio/vo/uiti_15_1.mp3",
+      "audio/vo/uiti_15_2.mp3"
+     ],
+     "vwho": [
+      "kostya_narr",
+      "kostya",
+      "kostya_narr"
+     ]
     },
     {
      "tx": "I had a big new car. I parked it outside the entrance, neither worrying about it nor taking any pride in it: just a thing to get around in.",
-     "bg": "img/n11_daughter.webp"
+     "bg": "img/n11_daughter.webp",
+     "vo": "audio/vo/uiti_16_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "When our daughter was about five, she asked why we’d given her that name. We told her the truth as it was and took her to the cemetery.",
-     "bg": "img/n11_daughter.webp"
+     "bg": "img/n11_daughter.webp",
+     "vo": "audio/vo/uiti_17_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "It was spring; the snow had melted, leaving old leaves and grit on the graves. We brought two small trowels and scraped the granite until it was clean.",
-     "bg": "img/n12b_daughter_shovels.webp"
+     "bg": "img/n12b_daughter_shovels.webp",
+     "vo": "audio/vo/uiti_18_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "Our daughter stood beside us with a trowel in her hand. Her face wasn’t childlike at all—it had the look children get when they’ve been told the unvarnished truth.",
-     "bg": "img/n12b_daughter_shovels.webp"
+     "bg": "img/n12b_daughter_shovels.webp",
+     "vo": "audio/vo/uiti_19_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "Two stones stand side by side. On one, lettered in gold: “Arkady, 06.08.1965—12.11.1996.” On the other, a large gold “S” followed by small letters, “veta,” and in spring you can see the whole of it: you can only make out the name if you already know what it says. That was how her Mom wanted it: “Let it just be Sveta.”",
-     "bg": "img/n12b_daughter_shovels.webp"
+     "bg": "img/n12b_daughter_shovels.webp",
+     "vo": [
+      "audio/vo/uiti_20_0.mp3",
+      "audio/vo/uiti_20_1.mp3"
+     ],
+     "vwho": [
+      "kostya_narr",
+      "mama"
+     ]
     },
     {
      "tx": "Our daughter believes the first Sveta is her guardian angel. I don’t talk her out of it. Sometimes I believe it myself.",
-     "bg": "img/n12b_daughter_shovels.webp"
+     "bg": "img/n12b_daughter_shovels.webp",
+     "vo": "audio/vo/uiti_21_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "Sveta stayed young. She is eighteen forever, and her autumn is forever that same one: ninety-six, wet leaves on the pavement, rain, the courtyard—an autumn without end and without winter.",
-     "bg": "img/n12_grave.webp"
+     "bg": "img/n12_grave.webp",
+     "vo": "audio/vo/uiti_22_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "Sometimes I envy her—and am immediately ashamed of myself.",
-     "bg": "img/n12_grave.webp"
+     "bg": "img/n12_grave.webp",
+     "vo": "audio/vo/uiti_23_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "She died at eighteen, before she’d made a single mistake you have to pay for. It fell to me to keep living—and I have already paid my dues for half of those years.",
-     "bg": "img/n12_grave.webp"
+     "bg": "img/n12_grave.webp",
+     "vo": "audio/vo/uiti_24_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "You can’t compare the two, and there is nothing here to envy. Still, sometimes I think: she never had to find out what comes after. And I did.",
-     "bg": "img/n12_grave.webp"
+     "bg": "img/n12_grave.webp",
+     "vo": "audio/vo/uiti_25_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "Sometimes I think the whole point of her life was to bring Olya and me together. Olya says that’s foolish.",
-     "bg": "img/n12_grave.webp"
+     "bg": "img/n12_grave.webp",
+     "vo": "audio/vo/uiti_26_0.mp3",
+     "vwho": "kostya_narr"
     },
     {
      "tx": "I don’t know. I think so all the same.",
-     "bg": "img/n12_grave.webp"
+     "bg": "img/n12_grave.webp",
+     "vo": "audio/vo/uiti_27_0.mp3",
+     "vwho": "kostya_narr"
     }
    ]
   }
@@ -1154,5 +2050,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "",
  "qrNote": "",
- "ver": 1390413890
+ "ver": 1420460953
 };

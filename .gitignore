@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 .DS_Store
 *.tmp
+# voice-over masters (wav) and the mp3 staging copies stay local —
+# the site plays <story>/audio/vo/, the manifest records voice/duration/price
+_work/vo_raw_*/
+_work/vo_mp3_*/
+tools/_tmp_*.py

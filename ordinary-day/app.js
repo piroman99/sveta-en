@@ -933,6 +933,7 @@
   function playVoice(pg, nd) {
     const d = voDelay;                    // забрать ДО stopVoice: он обнуляет задержку
     stopVoice();
+    voCur = ""; voRetry = 0;              // новая page — свой счётчик повторов
     if (!voiceOn) return;
     voQ = voList(pg, nd);                 // page → узел (совместимость)
     if (!voQ.length) return;
@@ -948,9 +949,32 @@
     }
     playVoNext();
   }
+  // Сеть отдала pagesу с голосом не с первого раза (локальный сервер, Pages,
+  // сотовый интернет) — элемент молчал и листание шло дальше пустым. Один повтор
+  // с сети, минуя blob и «мисс»-кэш предзагрузки: второй раз молчим, но очередь
+  // сегментов не рвём (Иван 2026-12-17: «на 36 pagesе озвучка пропала»).
+  let voCur = "";      // сетевой url текущего сегмента (без blob)
+  let voRetry = 0;
+  voice.addEventListener("error", () => {
+    if (!voCur || !voiceOn) return;
+    plMiss.delete(voCur);
+    plAud.delete(voCur);
+    if (voRetry >= 1) {                     // второй сбой — переходим к следующему
+      voRetry = 0;
+      if (voQ.length) { playVoNext(); return; }
+      if (autoOn && !cinemaOpen) scheduleAuto();
+      return;
+    }
+    voRetry++;
+    voice.src = voCur + (voCur.indexOf("?") >= 0 ? "&" : "?") + "r=1";
+    voice.volume = 1.0;
+    voice.playbackRate = rate;
+    voice.play().catch(() => {});
+  });
   function playVoNext() {
     if (!voQ.length) return;
     const src = voQ.shift();
+    voCur = src;
     voice.src = plAud.get(src) || src;    // предзагруженный blob — без сетевой паузы
     voice.volume = 1.0;
     voice.playbackRate = rate;            // новая дорожка сбрасывает скорость — ставим заново

@@ -1,0 +1,683 @@
+{
+ "story": "weekend",
+ "voices": {
+  "narr": {
+   "voice": "Iapetus",
+   "style": "Male audiobook narrator: calm, unhurried, quiet, with a faint dry smile; no baritone drama, no newsreader pomposity. Clear diction, live pauses, as if telling it to someone close.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "mama": {
+   "voice": "Gacrux",
+   "style": "Woman of about forty-five: even, quiet, dry and tired; no tenderness, no anger — the calm certainty of someone used to being obeyed.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "sveta": {
+   "voice": "Despina",
+   "style": "Young woman, eighteen, first-year student: speaks quietly, briefly, sometimes as if not finishing the thought. No coyness, no childishness.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "kostya": {
+   "voice": "Charon",
+   "style": "Young man, twenty, from a working family: quiet, short sentences, pauses, as if choosing his words; restrained dignity, much left unsaid.",
+   "model": "gemini-3.8-flash-tts"
+  }
+ },
+ "pages": [
+  {
+   "node": "utro",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She hadn’t set her alarm the night before: no need for it on a day off. And she woke on her own—from the sun. A strip of light lay across the wallpaper, and dust turned slowly inside it."
+    }
+   ]
+  },
+  {
+   "node": "utro",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Half past eleven. The vent window had stood open all night, and the room was cold. The apartment was quiet, the radio muttered in the kitchen, and out in the yard someone was beating a carpet—dully, with pauses."
+    }
+   ]
+  },
+  {
+   "node": "utro",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "On the desk lay her lecture notes, a cup left from yesterday’s tea, and two cassettes. Across the cases, in someone else’s hand, in large blue ballpoint letters: Nautilus and Chizh. The tapes had been dubbed off someone else’s deck, and she knew the handwriting."
+    }
+   ]
+  },
+  {
+   "node": "utro",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Kostya lived in the next entrance over and was a year older—the only advantage he had. He had been after her since spring: meeting her at the trolleybus after class and walking her to her entrance, bringing her tapes. Since sixteen he had picked up work in a friend’s garage—his hands were always black, no matter how hard he scrubbed them—and everything he earned went into his father’s old Lada: first it needed a muffler, then tires. He was only allowed the car itself on Sundays."
+    }
+   ]
+  },
+  {
+   "node": "utro",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "In the kitchen Mom was drinking tea and listening to Mayak."
+    },
+    {
+     "role": "mama",
+     "text": "You could at least get up like a human being,"
+    },
+    {
+     "role": "narr",
+     "text": "she said without malice."
+    },
+    {
+     "role": "sveta",
+     "text": "It’s my day off."
+    },
+    {
+     "role": "mama",
+     "text": "Exactly."
+    },
+    {
+     "role": "narr",
+     "text": "For Kostya, Mom had a single phrase, always the same: the locksmith’s son from the third floor."
+    },
+    {
+     "role": "narr",
+     "text": "There was no need to go on—everything had already been said, just never spoken aloud."
+    }
+   ]
+  },
+  {
+   "node": "utro",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She stood by the window with her cup, in no hurry to go anywhere. The yard was flooded with sun, fallen leaves lay along the curb, and the smell of wet leaves and smoke drifted in through the vent window. Nothing was expected of her until evening."
+    }
+   ]
+  },
+  {
+   "node": "vyhodnoy",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "On Sunday he was given his father’s old Lada, and he drove carefully, both hands on the wheel, as though he’d been trusted with something priceless. The whole way there he said three words, and all three were about the car."
+    }
+   ]
+  },
+  {
+   "node": "vyhodnoy",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "There was enough money for the movies and for McDonald’s. At the movies she rested her head on his shoulder—only because the seat was uncomfortable—and he barely dared breathe until the credits rolled."
+    }
+   ]
+  },
+  {
+   "node": "vyhodnoy",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "At the counter he counted out small change while she looked away, at a poster of the clown, pretending to study the menu. She said,"
+    },
+    {
+     "role": "sveta",
+     "text": "Let me."
+    },
+    {
+     "role": "narr",
+     "text": "He said,"
+    },
+    {
+     "role": "kostya",
+     "text": "I’ve got it."
+    },
+    {
+     "role": "narr",
+     "text": "The change fell short of two large fries."
+    }
+   ]
+  },
+  {
+   "node": "vyhodnoy",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She had more in her bag than he had in his pocket. She kept quiet—not out of stinginess, but because she didn’t know how to say it without hurting his pride."
+    }
+   ]
+  },
+  {
+   "node": "vyhodnoy",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Afterward they sat by the window. She ate her fries, licked her fingers, and laughed at a guy struggling to open his box. He watched her laugh and committed it to memory."
+    }
+   ]
+  },
+  {
+   "node": "vyhodnoy",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "From that day on he started hoping for something. It was a foolish, quiet hope: to call, to make up an excuse, to bring carnations. She picked up the phone. She didn’t turn him down. She didn’t promise anything either—you only know how to do that at eighteen, when your whole life is still ahead of you and not a single door has slammed shut."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "On Tuesday she had a shift at the club. Her fourth Tuesday in a row—she’d stopped keeping count."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The back room, her apron on a nail, and by nine you can’t feel your legs."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Arkady sat at the corner table. He always left the envelope on the table, never handed it to her."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Just past six she got into the black Mercedes, and the car didn’t head toward home."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "A rented apartment, someone else’s: heavy curtains, smooth parquet, not a single photograph on the walls."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The door clicked shut. The light stayed on in the hall, and a tie lay across the chair."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 6,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "A rumpled bed, one shoe on the floor, a watch on the nightstand."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 7,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The same Mercedes took her back."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 8,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The car pulled up to the curb, engine idling. Kostya had already been standing outside the entrance for half an hour: he’d come for no reason, a cassette labeled in his own handwriting in his pocket. He stepped back into the shadow by the dumpsters."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 9,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She got out first, unhurried, adjusting her jacket. The man in the overcoat walked around the car and held her door—not because it was heavy, but because that was how things were done in his world. A watch with a metal band caught the light."
+    }
+   ]
+  },
+  {
+   "node": "vtornik",
+   "p": 10,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He tried to call out, but his throat closed up. The car pulled away. The cassette stayed in his pocket, its edge pressing through the lining all evening."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He stood there a little longer, stepped out from behind the dumpsters, and was the first to sit down on the bench."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 1,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "What’s up with you?"
+    },
+    {
+     "role": "kostya",
+     "text": "Nothing. Just sitting."
+    },
+    {
+     "role": "narr",
+     "text": "She sat down beside him as if doing him a favor."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He didn’t ask about the car—he asked about the make."
+    },
+    {
+     "role": "kostya",
+     "text": "Was that a Mercedes?"
+    },
+    {
+     "role": "sveta",
+     "text": "I don’t know. A black one."
+    },
+    {
+     "role": "narr",
+     "text": "He nodded, as if that explained something."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Then, finally:"
+    },
+    {
+     "role": "kostya",
+     "text": "Who is he?"
+    },
+    {
+     "role": "sveta",
+     "text": "Arkady."
+    },
+    {
+     "role": "kostya",
+     "text": "And?"
+    },
+    {
+     "role": "sveta",
+     "text": "And nothing."
+    },
+    {
+     "role": "narr",
+     "text": "She looked straight ahead, without guilt, which was worse than if she had lied."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 4,
+   "segs": [
+    {
+     "role": "kostya",
+     "text": "Were you at his place?"
+    },
+    {
+     "role": "narr",
+     "text": "She picked a wet leaf off the asphalt and began tearing it apart piece by piece."
+    },
+    {
+     "role": "sveta",
+     "text": "I was."
+    },
+    {
+     "role": "narr",
+     "text": "Nothing more. In the dark it didn’t sound like a confession—it sounded like the weather."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He waited for her to start explaining, to say it had happened by accident, that it didn’t mean anything. She stayed quiet, and everything was right there in that silence: she wasn’t holding on to him."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 6,
+   "segs": [
+    {
+     "role": "kostya",
+     "text": "Do you like him?"
+    },
+    {
+     "role": "sveta",
+     "text": "He doesn’t make me any promises."
+    },
+    {
+     "role": "kostya",
+     "text": "What about me?"
+    },
+    {
+     "role": "sveta",
+     "text": "You’re a good guy, Kostya."
+    },
+    {
+     "role": "narr",
+     "text": "He gave a short, ugly laugh."
+    },
+    {
+     "role": "kostya",
+     "text": "You said that like a verdict."
+    },
+    {
+     "role": "sveta",
+     "text": "I said it the way it is."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 7,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "It’s easy with you. Like with a brother."
+    },
+    {
+     "role": "narr",
+     "text": "She winced as soon as she said it—she knew it was cruel, but there was no softer way to put it."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 8,
+   "segs": [
+    {
+     "role": "kostya",
+     "text": "And with him?"
+    },
+    {
+     "role": "sveta",
+     "text": "Nothing’s easy with him."
+    },
+    {
+     "role": "narr",
+     "text": "She finally tossed the stem of the leaf aside."
+    },
+    {
+     "role": "sveta",
+     "text": "I don’t want to spend my whole life counting small change at a counter. And it’s not about you. I’m talking about myself."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 9,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "All we’ve got is the movies and McDonald’s. Once a week. And not even every week."
+    },
+    {
+     "role": "kostya",
+     "text": "What about me?"
+    },
+    {
+     "role": "narr",
+     "text": "She didn’t answer."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 10,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "What if I get sick?"
+    },
+    {
+     "role": "narr",
+     "text": "she said more quietly."
+    },
+    {
+     "role": "sveta",
+     "text": "Who’s going to count that small change then?"
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 11,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "I don’t even have a corner of my own. And there isn’t one in sight. I can’t even get a kitten—Mom wouldn’t allow it."
+    },
+    {
+     "role": "kostya",
+     "text": "So what?"
+    },
+    {
+     "role": "sveta",
+     "text": "That’s just it, Kostya. There’s nothing good about it."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 12,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "I’m in the history faculty. You don’t make much money in history these days. Alas."
+    },
+    {
+     "role": "narr",
+     "text": "She said it almost brightly, which made the whole thing unbearable."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 13,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He stared at his hands, silent for so long that from somewhere up on the fifth floor came the click of a kettle switching on."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 14,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He opened his mouth to say something grown-up and final, and didn’t."
+    }
+   ]
+  },
+  {
+   "node": "skameyka",
+   "p": 15,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She didn’t make it any easier for him. He stood up, shoved his hands into his pockets, and walked toward his entrance—without saying goodbye, though not like someone leaving for good, either."
+    }
+   ]
+  },
+  {
+   "node": "sreda",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "On Wednesday morning she rode to class thinking she hadn’t decided anything. Outside the windows they were burning leaves; inside the trolleybus it smelled of wet coats. She had plenty of money: her stipend, what Mom gave her, and the envelopes she didn’t spend, tucking them away instead in an old tea tin."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She got home just after eight, and the hallway already smelled of fried potatoes. Mom was sitting in the kitchen with the paper; it was dark outside, the lamp reflected in the windowpane."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The phone rang while she was standing there in her socks, still unsure what to do with herself. Mom didn’t get up: in their apartment, whoever was closer answered the phone."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 2,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "Hello."
+    },
+    {
+     "role": "kostya",
+     "text": "It’s me."
+    },
+    {
+     "role": "narr",
+     "text": "He said it as if they’d seen each other an hour ago rather than the night before. She leaned one shoulder against the wall, pressed the receiver to her ear, and watched her reflection in the mirror."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "They talked about nothing in particular: a new movie opening that weekend, a knocking sound that had started up again in the garage, frost forecast before morning."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "From the kitchen, without turning around:"
+    },
+    {
+     "role": "mama",
+     "text": "Who was that?"
+    },
+    {
+     "role": "sveta",
+     "text": "Kostya."
+    },
+    {
+     "role": "mama",
+     "text": "Oh."
+    },
+    {
+     "role": "narr",
+     "text": "And she turned the page."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He didn’t ask about Tuesday. She didn’t bring it up."
+    },
+    {
+     "role": "kostya",
+     "text": "Well, bye."
+    },
+    {
+     "role": "sveta",
+     "text": "Bye."
+    },
+    {
+     "role": "narr",
+     "text": "Both of them talked about nothing—and both knew perfectly well what they were keeping quiet about."
+    }
+   ]
+  }
+ ]
+}

@@ -11,6 +11,7 @@ assets/script_<story>.en.txt and stamps ?v=<ver> into index.html.
 There is no English voice-over yet: pages carry no `vo`, so the voice button
 is simply idle.
 """
+import hashlib
 import json
 import os
 import re
@@ -183,6 +184,23 @@ def copy_file(src, dst):
         shutil.copy2(src, dst)
 
 
+def _md5(path):
+    h = hashlib.md5()
+    with open(path, 'rb') as f:
+        for chunk in iter(lambda: f.read(1 << 20), b''):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def copy_voice(src, dst):
+    """Копировать по СОДЕРЖИМОМУ, не по mtime: подмена mp3 старым файлом
+    с более новым mtime уже давала чужую озвучку в русской сборке."""
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    if not (dst.exists() and dst.stat().st_size == src.stat().st_size
+            and _md5(dst) == _md5(src)):
+        shutil.copy2(src, dst)
+
+
 ENGINE_DIR = NOV / "sveta_stories" / "vn"   # один движок на все три истории
 
 
@@ -218,6 +236,28 @@ def install_engine(cfg, out_dir):
     html = translate_ui(idx.read_text(encoding="utf-8"))
     html = html.replace('<html lang="ru">', '<html lang="en">')
     html = re.sub(r"<title>.*?</title>", "<title>%s</title>" % cfg["tab"], html, count=1, flags=re.S)
+    # Выход из истории к выбору истории: на витрине сайта три рассказа, а из
+    # самой игры вернуться было некуда (Иван 2026-12-17: «единственное, что ты
+    # не сделал, — выхода из игры к выбору истории»). Корень сайта = ../index.html.
+    if 'id="back-stories"' not in html:
+        back = ('<a class="ghost back-link" id="%s" href="../index.html">'
+                '&#8249; All stories</a>')
+        html = re.sub(r'(<button id="toc-open"[^>]*>[^<]*</button>)',
+                      lambda m: m.group(1) + '\n        ' + back % 'back-stories',
+                      html, count=1)
+        html = re.sub(r'(<button id="e-credits"[^>]*>[^<]*</button>)',
+                      lambda m: m.group(1) + '\n          ' + back % 'e-back',
+                      html, count=1)
+    if 'a.ghost.back-link' not in html:
+        html = html.replace('</head>', '''<style>
+/* "ghost" link styled like a ghost button (button{} does not cover <a>) */
+a.ghost.back-link{display:inline-block; text-decoration:none; white-space:nowrap;
+  margin-top:.9em; padding:.7em 2.4em; border-radius:999px;
+  font-family:inherit; font-size:clamp(15px,2.2vmin,22px); letter-spacing:.04em}
+#end a.ghost.back-link{margin-top:0}
+@media (max-aspect-ratio:1/1){a.ghost.back-link{padding:.45em 1.7em}}
+</style>
+</head>''', 1)
     left = cyr_html(html)
     if left:
         print("  ВНИМАНИЕ index.html: остались русские строки: %s" % left[:6])
@@ -233,6 +273,18 @@ def build(story):
     script = ROOT / cfg["script"]
     nodes, music, meta = ru_build.parse_script(str(script))
     install_engine(cfg, out_dir)
+
+    # --- English voice-over (optional): _work/vo_manifest_<story>.json +
+    #     _work/vo_mp3_<story>/. Pages whose every segment is recorded get
+    #     "vo"/"vwho"; any missing segment leaves the page silent.
+    vo_man, vo_plan, vo_mp3 = {}, {}, ROOT / "_work" / ("vo_mp3_" + story)
+    vman_p = ROOT / "_work" / ("vo_manifest_" + story + ".json")
+    vplan_p = ROOT / "_work" / ("vo_plan_" + story + ".json")
+    if vman_p.exists() and vplan_p.exists():
+        vo_man = json.loads(vman_p.read_text(encoding="utf-8"))
+        pl = json.loads(vplan_p.read_text(encoding="utf-8"))
+        for rec in pl["pages"]:
+            vo_plan[(rec["node"], rec["p"])] = rec["segs"]
 
     # --- music: key -> audio/<file>, файлы берём из русской сборки
     music_map = {}
@@ -258,12 +310,13 @@ def build(story):
         return "img/%s.webp" % name
 
     out_nodes, chapters, total = [], [], 0
+    vo_sigs, vo_pages, vo_segments = [], 0, 0
     targets = set(o["node"] for nd in nodes for o in nd.get("fork", []))
     for nd in nodes:
         bg = frame(nd["bg"])
         pages = []
         prev_music = nd.get("music") or music_key
-        for page in nd["pages"]:
+        for pi, page in enumerate(nd["pages"]):
             o = {"tx": page["tx"]}
             if page.get("fx"):
                 o["fx"] = page["fx"]
@@ -282,6 +335,27 @@ def build(story):
                     o["sfxDuck"] = round(float(page["sfx_duck"]), 3)
             if page.get("bg"):
                 o["bg"] = frame(page["bg"])
+            segs = vo_plan.get((nd["id"], pi)) if vo_man else None
+            if segs:
+                files, who, sig = [], [], []
+                ok = True
+                for k, seg in enumerate(segs):
+                    key = "%s_%02d_%d" % (nd["id"], pi, k)
+                    src = vo_mp3 / (key + "_0.mp3")
+                    if not vo_man.get(key) or not src.exists():
+                        ok = False
+                        break
+                    dst = out_dir / "audio" / "vo" / (key + ".mp3")
+                    copy_voice(src, dst)
+                    files.append("audio/vo/%s.mp3" % key)
+                    who.append(seg["role"])
+                    sig.append("%s:%s" % (key, _md5(dst)[:8]))
+                if ok:
+                    o["vo"] = files[0] if len(files) == 1 else files
+                    o["vwho"] = who[0] if len(who) == 1 else who
+                    vo_sigs.append((nd["id"], pi, ",".join(sig)))
+                    vo_pages += 1
+                    vo_segments += len(files)
             pages.append(o)
         total += len(pages)
         rec = {"id": nd["id"], "t": "scene", "label": nd["label"],
@@ -292,6 +366,19 @@ def build(story):
         if nd["id"] not in targets:
             chapters.append({"t": nd["label"], "items": [[nd["id"], ""]]})
 
+    # voVer — кеш-бастинг URL озвучки: в хеш идёт md5 самого mp3, иначе после
+    # переозвучки имя файла то же и браузер играет старый файл.
+    vo_ver = 0
+    if vo_sigs:
+        h = hashlib.md5()
+        for key in sorted(vo_sigs):
+            h.update(("%s|%s|%s" % key).encode("utf-8"))
+        vo_ver = int(h.hexdigest()[:8], 16)
+        print("  озвучка: %d страниц / %d сегментов, voVer %d"
+              % (vo_pages, vo_segments, vo_ver))
+    elif vo_man:
+        print("  \u0412\u041d\u0418\u041c\u0410\u041d\u0418\u0415 озвучка: ни одной полной страницы")
+
     data = {
         "title": meta.get("title") or cfg["title"],
         "story": cfg["story"],
@@ -300,7 +387,7 @@ def build(story):
         "byline": cfg["byline"],
         "credits": cfg["credits"](),
         "crMusic": "cr" if cfg["cr_music"] and "cr" in music_map else "",
-        "voVer": 0,
+        "voVer": vo_ver,
         "avm": "",
         "music": music_map,
         "chars": {},

@@ -1,0 +1,1031 @@
+{
+ "story": "ordinary_day",
+ "voices": {
+  "narr": {
+   "voice": "Iapetus",
+   "style": "Male audiobook narrator: calm, unhurried, quiet, with a faint dry smile; no baritone drama, no newsreader pomposity. Clear diction, live pauses, as if telling it to someone close.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "mama": {
+   "voice": "Gacrux",
+   "style": "Woman of about forty-five: even, quiet, dry and tired; no tenderness, no anger — the calm certainty of someone used to being obeyed.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "prep": {
+   "voice": "Orus",
+   "style": "Man of about fifty, lecturing in a classroom: measured, dry, a little bored.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "sveta": {
+   "voice": "Despina",
+   "style": "Young woman, eighteen, first-year student: speaks quietly, briefly, sometimes as if not finishing the thought. No coyness, no childishness.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "olya": {
+   "voice": "Leda",
+   "style": "Young woman, nineteen, lively and quick: warm, bright, a touch teasing; not shrill.",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "ark": {
+   "voice": "Iapetus",
+   "style": "Man of about forty, a 1990s businessman: low, confident, unhurried; knows his own worth without boasting.",
+   "model": "gemini-3.8-flash-tts"
+  }
+ },
+ "pages": [
+  {
+   "node": "utro",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Eight in the morning. The alarm clock on the pillow was rattling as if it were getting paid for it."
+    }
+   ]
+  },
+  {
+   "node": "utro",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta groped for it without opening her eyes and pressed the button. The silence that followed was almost delicious."
+    }
+   ]
+  },
+  {
+   "node": "utro",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Outside the window—a gray October morning and nine-storey panel blocks, wet from the night’s rain. The poplar under the window still held its yellow leaves, and somewhere behind the building they were burning leaves: the smoke hung in the air in layers."
+    }
+   ]
+  },
+  {
+   "node": "utro",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "A carpet hung on the wall, a sideboard full of cut glass, a Rubin television set that only came on at the third click."
+    }
+   ]
+  },
+  {
+   "node": "utro",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "An apartment like any other: a nine-storey panel block, a courtyard like any courtyard, a poplar under the window. Yet the university wasn’t a local one. The history faculty—you don’t just get in there from a courtyard like that."
+    }
+   ]
+  },
+  {
+   "node": "utro",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Mom worked at the ministry—in the railways department—and a single phone call from her settled more than other parents’ money did. Sveta tried not to think about that."
+    }
+   ]
+  },
+  {
+   "node": "utro",
+   "p": 6,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Eighteen years old, first year, the second month of living on her own. Well, almost on her own."
+    }
+   ]
+  },
+  {
+   "node": "utro",
+   "p": 7,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta sat up on the unfolded sofa and stretched. Tuesday. That meant history this morning, and in the evening…"
+    }
+   ]
+  },
+  {
+   "node": "utro",
+   "p": 8,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She didn’t let herself finish the thought. She just got up and went to wash."
+    }
+   ]
+  },
+  {
+   "node": "kuhnya",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The kitchen smelled of semolina porridge and milk just barely scalded. Mom had already left: on the table lay a note, and pinned under it a fifty-ruble bill."
+    }
+   ]
+  },
+  {
+   "node": "kuhnya",
+   "p": 1,
+   "segs": [
+    {
+     "role": "mama",
+     "text": "Be home by nine. Love, Mom."
+    }
+   ]
+  },
+  {
+   "node": "kuhnya",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The note was written on the back of an official form: Mom never threw out good paper."
+    }
+   ]
+  },
+  {
+   "node": "kuhnya",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta sat down at the table, pulled the plate toward her, and opened her notebook."
+    }
+   ]
+  },
+  {
+   "node": "kuhnya",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "History notes. Three sheets, half of them in someone else’s handwriting."
+    }
+   ]
+  },
+  {
+   "node": "kuhnya",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The tea in its glass holder burned her fingers. Out in the courtyard someone was stubbornly trying to start an old Lada, and it would not catch."
+    }
+   ]
+  },
+  {
+   "node": "kuhnya",
+   "p": 6,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "It was going to be a long day: classes, then a shift. Beyond that, she tried not to plan."
+    }
+   ]
+  },
+  {
+   "node": "doroga",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "At five to nine Sveta stepped out of the entrance. In the courtyard they were burning leaves, and the smoke hung in the air in layers. Slush squelched underfoot, though she could leave her jacket unbuttoned: it hadn’t turned cold yet."
+    }
+   ]
+  },
+  {
+   "node": "doroga",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The university was six stops away by trolleybus. Fifteen minutes, assuming there was no traffic. First class was at half past nine, so she had time to spare."
+    }
+   ]
+  },
+  {
+   "node": "doroga",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The trolleybus arrived half empty. Sveta took a double seat by the window and set her bag beside her."
+    }
+   ]
+  },
+  {
+   "node": "doroga",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She punched her ticket in the ticket punch—it clicked as if it were stamping the whole day."
+    }
+   ]
+  },
+  {
+   "node": "doroga",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Outside the window drifted shop windows, kiosks, bare trees, and black, sodden leaves under the wheels."
+    }
+   ]
+  },
+  {
+   "node": "doroga",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "At the third stop people crowded aboard, and the empty seat beside her was taken right away."
+    }
+   ]
+  },
+  {
+   "node": "doroga",
+   "p": 6,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "For now, just riding."
+    }
+   ]
+  },
+  {
+   "node": "lekciya",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The lecture room on the third floor smelled of chalk and wet coats. Condensation ran down the windows; the radiator beneath them clicked every other beat."
+    }
+   ]
+  },
+  {
+   "node": "lekciya",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The lecturer ran his pointer across the map, speaking of perestroika as if reading a dispatch from the front."
+    }
+   ]
+  },
+  {
+   "node": "lekciya",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta took notes on every other line. Half the group was dozing; the other half was doodling in their notebooks."
+    }
+   ]
+  },
+  {
+   "node": "lekciya",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She caught herself staring out the window—she had been at it for three minutes already."
+    }
+   ]
+  },
+  {
+   "node": "lekciya",
+   "p": 4,
+   "segs": [
+    {
+     "role": "prep",
+     "text": "Svetlanova, are you with us?"
+    },
+    {
+     "role": "narr",
+     "text": "the lecturer asked without turning around."
+    }
+   ]
+  },
+  {
+   "node": "lekciya",
+   "p": 5,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "I’m with you,"
+    },
+    {
+     "role": "narr",
+     "text": "Sveta said, though she wasn’t sure."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "After class, Olya caught her by the sleeve near the cloakroom."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 1,
+   "segs": [
+    {
+     "role": "olya",
+     "text": "Are you free tonight?"
+    },
+    {
+     "role": "narr",
+     "text": "she asked without saying hello: with Olya it was always as if they had been talking nonstop since the last time."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 2,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "I’m busy tonight."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 3,
+   "segs": [
+    {
+     "role": "olya",
+     "text": "Again?"
+    },
+    {
+     "role": "narr",
+     "text": "Olya narrowed her eyes."
+    },
+    {
+     "role": "olya",
+     "text": "That’s the third Tuesday in a row you’ve been busy."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta shrugged and started buttoning her jacket."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 5,
+   "segs": [
+    {
+     "role": "olya",
+     "text": "Never mind, then,"
+    },
+    {
+     "role": "narr",
+     "text": "Olya said, not in the least offended."
+    },
+    {
+     "role": "olya",
+     "text": "Just don’t vanish on me altogether."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 6,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta walked down the corridor alone. Olya would have asked again—she always asked again—and wouldn’t have let up until she’d shaken the whole truth out of her."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 7,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "But what could she say? I’m working"
+    },
+    {
+     "role": "narr",
+     "text": "sounded too simple for what she actually did."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 8,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Morning—the university; evening—the club. In between, a ride across half the city she already knew by heart."
+    }
+   ]
+  },
+  {
+   "node": "koridor",
+   "p": 9,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Ahead lay lunch in the canteen and two more classes. She had to make it through the day until three, and after that—whatever happened."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Her last class ended at three. At half past three Sveta walked out of the building: the sky hung low, the trees stood bare, slush squelched underfoot. It still wasn’t cold."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Getting to the club meant a trolleybus and a courtyard cut across on the diagonal. Boots on her feet, bag on her shoulder, and in her hands a plastic bag with a change of shoes: nobody wore boots out on the floor."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The trolleybus still didn’t come. Shop windows trembled in the puddles; at a kiosk two people were counting out small change for a bottle."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "At last a trolleybus nosed around the corner—packed, with wet windows and yellow light inside."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta squeezed onto the rear platform and stood for the ride, bracing the plastic bag against her knee. She rode five stops in silence, watching her reflection in the fogged-up glass."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Then she got off at her stop and stood there on the sidewalk."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 6,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Across the street a sign was lit, and without looking Sveta knew just which one."
+    }
+   ]
+  },
+  {
+   "node": "vecher",
+   "p": 7,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "It was time to cross."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The sign above the door glowed pink, flickering in the wind. By the entrance stood the guard in a jacket and two people smoking on the steps."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The back room smelled of face powder and strangers’ perfume. A skirt, a cropped blouse, a tie-on apron—the uniform hung on its hanger like someone else’s life. Sveta hooked her bag on a nail nearby and tucked the plastic bag with her boots under a stool."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Her shift started at four. By five the room was full, and Sveta had lost count of the tables."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "At the third table by the window sat a man in a suit jacket. He wasn’t drinking, wasn’t watching the stage, wasn’t waving her over—just waiting for her to come to him."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 4,
+   "segs": [
+    {
+     "role": "ark",
+     "text": "You’re new,"
+    },
+    {
+     "role": "narr",
+     "text": "he said."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 5,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "My second Tuesday,"
+    },
+    {
+     "role": "narr",
+     "text": "Sveta said."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 6,
+   "segs": [
+    {
+     "role": "ark",
+     "text": "Then it’s your first. Nothing before me counts."
+    },
+    {
+     "role": "narr",
+     "text": "He smiled as if at a private joke."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 7,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "At six he stood up and put his jacket on. On the table remained an envelope and a glass of cognac gone cold, which he had never touched."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 8,
+   "segs": [
+    {
+     "role": "ark",
+     "text": "This is for you,"
+    },
+    {
+     "role": "narr",
+     "text": "he said."
+    },
+    {
+     "role": "ark",
+     "text": "Don’t open it in front of everyone."
+    },
+    {
+     "role": "narr",
+     "text": "Sveta slipped the envelope into the inside pocket of her jacket."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 9,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Her shift ended at nine, though the table by the window had paid for her time as well—the barman knew it before she did. He gave a single nod."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 10,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "It’s all fine,"
+    },
+    {
+     "role": "narr",
+     "text": "Sveta said."
+    },
+    {
+     "role": "sveta",
+     "text": "Heading off to a client."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 11,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She slipped her jacket on right over her uniform; the apron stayed on its nail in the back room."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 12,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Under the pink sign sat a black Merc—long, with a gleaming grille, the kind nobody in her courtyard owned."
+    }
+   ]
+  },
+  {
+   "node": "klub",
+   "p": 13,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He opened the right-hand door for her and didn’t say a word."
+    }
+   ]
+  },
+  {
+   "node": "mashina",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Inside it smelled of leather and someone else’s perfume. The wipers swept the water aside, the headlights caught the wet asphalt, shop windows slid backward."
+    }
+   ]
+  },
+  {
+   "node": "mashina",
+   "p": 1,
+   "segs": [
+    {
+     "role": "ark",
+     "text": "Home?"
+    },
+    {
+     "role": "narr",
+     "text": "he asked without turning around."
+    }
+   ]
+  },
+  {
+   "node": "mashina",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta glanced at the dashboard clock—twenty past six. Then she pressed her palm against the inside pocket of her jacket: the envelope sat there, a pleasant, solid weight."
+    }
+   ]
+  },
+  {
+   "node": "mashina",
+   "p": 3,
+   "segs": [
+    {
+     "role": "sveta",
+     "text": "Not home,"
+    },
+    {
+     "role": "narr",
+     "text": "she said."
+    }
+   ]
+  },
+  {
+   "node": "mashina",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He laid his hand over hers and kept it there all the way to the courtyard. She didn’t pull away."
+    }
+   ]
+  },
+  {
+   "node": "mashina",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "He turned left into a courtyard without a single streetlight."
+    }
+   ]
+  },
+  {
+   "node": "kvartira",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The apartment was quiet and overly warm. A single lamp burned in the front hall; his tie hung over the back of a chair."
+    }
+   ]
+  },
+  {
+   "node": "kvartira",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta set the envelope on the hall stand, hung her jacket on a spare hook—neatly, as she did at home—and placed her bag on the floor beside the stand. She lined her boots up neatly next to it."
+    }
+   ]
+  },
+  {
+   "node": "kvartira",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The door closed behind them at half past six. The lock clicked—softly, as if out of politeness."
+    }
+   ]
+  },
+  {
+   "node": "kvartira",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The front hall went dark. From beneath the closed door came a strip of light—narrow and straight, as if drawn with a ruler. The envelope lay on the stand, untouched."
+    }
+   ]
+  },
+  {
+   "node": "kvartira",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "In the kitchen, a clock ticked. A quarter to seven."
+    }
+   ]
+  },
+  {
+   "node": "kvartira",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "The bed was rumpled, the bedspread shoved aside, one of her shoes left standing in the middle of the room—toes pointing toward the door."
+    }
+   ]
+  },
+  {
+   "node": "kvartira",
+   "p": 6,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Nothing more is shown in this story."
+    }
+   ]
+  },
+  {
+   "node": "kvartira",
+   "p": 7,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Ten to eight. Five to. Sveta stepped out into the front hall and picked up the envelope—it was right where she had left it, only slightly shifted. The tie on the chair was gone."
+    }
+   ]
+  },
+  {
+   "node": "doroga_dom",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "At eight they pulled out of the courtyard and got stuck at the very first light."
+    }
+   ]
+  },
+  {
+   "node": "doroga_dom",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Moscow was gridlocked. Red taillights stretched all the way to the square, the wipers kept steady time, and someone on the radio was singing in English."
+    }
+   ]
+  },
+  {
+   "node": "doroga_dom",
+   "p": 2,
+   "segs": [
+    {
+     "role": "ark",
+     "text": "It’s like this every evening,"
+    },
+    {
+     "role": "narr",
+     "text": "he said, and switched off the radio."
+    }
+   ]
+  },
+  {
+   "node": "doroga_dom",
+   "p": 3,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta watched the dashboard clock: twenty to nine, then ten to. The envelope sat in her jacket pocket, digging into her side as she sat."
+    }
+   ]
+  },
+  {
+   "node": "doroga_dom",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "At five to nine the car pulled up by her entrance. He didn’t get out—just watched her walk along the wet sidewalk."
+    }
+   ]
+  },
+  {
+   "node": "doroga_dom",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "As she walked, she thought what a long day it had been, and how none of it had really been about her. There was no one she could tell—except maybe Olya, who had asked her not to disappear. Yet Olya would ask again, and Sveta would lie again."
+    }
+   ]
+  },
+  {
+   "node": "dom",
+   "p": 0,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "At exactly nine Sveta let herself in with her own key—quietly, the way she had learned to over two months. Outside the window an engine coughed and drove off."
+    }
+   ]
+  },
+  {
+   "node": "dom",
+   "p": 1,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Mom was still up. The kitchen light was on, and two glasses in glass holders sat on the table."
+    }
+   ]
+  },
+  {
+   "node": "dom",
+   "p": 2,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "She was in her dressing gown, but the paper she was reading wasn’t the local one—it was Izvestia, and she read it with the same face she wore when signing documents at the office."
+    }
+   ]
+  },
+  {
+   "node": "dom",
+   "p": 3,
+   "segs": [
+    {
+     "role": "mama",
+     "text": "Nine on the dot,"
+    },
+    {
+     "role": "narr",
+     "text": "Mom said without looking up from the paper."
+    },
+    {
+     "role": "mama",
+     "text": "Good girl."
+    }
+   ]
+  },
+  {
+   "node": "dom",
+   "p": 4,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Only then did Mom look up from the paper."
+    }
+   ]
+  },
+  {
+   "node": "dom",
+   "p": 5,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Not judgment, not a question. Just a guess."
+    }
+   ]
+  },
+  {
+   "node": "dom",
+   "p": 6,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Mom didn’t know for sure. She guessed—and kept quiet."
+    }
+   ]
+  },
+  {
+   "node": "dom",
+   "p": 7,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Sveta hung her jacket on the hook. It smelled of more than just smoke. The envelope stayed in the inside pocket—she didn’t take it out in front of Mom."
+    }
+   ]
+  },
+  {
+   "node": "dom",
+   "p": 8,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "Water was running in the bathroom. In her room, the history textbook waited, open to the same page as that morning."
+    }
+   ]
+  },
+  {
+   "node": "dom",
+   "p": 9,
+   "segs": [
+    {
+     "role": "narr",
+     "text": "At eleven she went to bed. Through the wall, Mom turned off the television, and in the sudden quiet she could hear someone down in the courtyard stubbornly trying to start an old Lada."
+    }
+   ]
+  }
+ ]
+}

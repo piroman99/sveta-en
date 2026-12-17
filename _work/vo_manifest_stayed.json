@@ -1,0 +1,3302 @@
+{
+ "chetverg_00_0": {
+  "sig": "d5777ba21448f48d",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_00_0_0.wav",
+  "text": "On November seventh there were no classes at the university. At ten Olya called:",
+  "dur": 6.85,
+  "price": 0.46
+ },
+ "chetverg_00_1": {
+  "sig": "6032969db45d5baf",
+  "role": "olya",
+  "voice": "Leda",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_00_1_0.wav",
+  "text": "Three tickets to our Moscow State University student theatre just fell out of the sky, for The Ingenious Lover.' Me, you, who's our third?",
+  "dur": 7.87,
+  "price": 0.79
+ },
+ "chetverg_01_0": {
+  "sig": "27532dfe70a00803",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_01_0_0.wav",
+  "text": "Olya had gotten the tickets. Olya was a go-getter: she knew how to talk to the department and to the woman at the front desk in the exact same tone, and at the box office things opened up for her that stayed shut to everyone else.",
+  "dur": 15.65,
+  "price": 1.31
+ },
+ "chetverg_02_0": {
+  "sig": "d64b9381a0b3f6d6",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_02_0_0.wav",
+  "text": "Getting three tickets was easier for her than getting one was for anyone else.",
+  "dur": 6.35,
+  "price": 0.45
+ },
+ "chetverg_03_0": {
+  "sig": "92e2509578cb0eec",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_03_0_0.wav",
+  "text": "Sveta went quiet for a moment. She wanted to invite Arkady, and didn't: he was thirteen years older than everyone else in her life put together, and there was no inviting him to the theatre with two eighteen-year-olds, even if he would have come.",
+  "dur": 16.07,
+  "price": 1.4
+ },
+ "chetverg_04_0": {
+  "sig": "01798e48c0effc2e",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_04_0_0.wav",
+  "text": "So she said",
+  "dur": 1.32,
+  "price": 0.07
+ },
+ "chetverg_04_1": {
+  "sig": "fb1f5797525a1573",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_04_1_0.wav",
+  "text": "There's a guy. Kostya.",
+  "dur": 2.43,
+  "price": 0.13
+ },
+ "chetverg_04_2": {
+  "sig": "10fb3a2391b79a5e",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_04_2_0.wav",
+  "text": "She called him:",
+  "dur": 0.73,
+  "price": 0.09
+ },
+ "chetverg_04_3": {
+  "sig": "0ca71b93de162a65",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_04_3_0.wav",
+  "text": "Come on, let's get out for a bit, enjoy the holiday.",
+  "dur": 3.79,
+  "price": 0.3
+ },
+ "chetverg_04_4": {
+  "sig": "ba784dcf0d00ad99",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_04_4_0.wav",
+  "text": "Kostya stayed quiet so long she had time to regret asking.",
+  "dur": 4.93,
+  "price": 0.33
+ },
+ "chetverg_05_0": {
+  "sig": "13861b3cf7f3c9b8",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_05_0_0.wav",
+  "text": "Then he said",
+  "dur": 0.65,
+  "price": 0.07
+ },
+ "chetverg_05_1": {
+  "sig": "ea011f233918e455",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_05_1_0.wav",
+  "text": "I'll pick you up at two-thirty.",
+  "dur": 1.35,
+  "price": 0.18
+ },
+ "chetverg_05_2": {
+  "sig": "c0f0fc8c0e5d9b78",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_05_2_0.wav",
+  "text": "And he pulled up in his father's old Lada, they'd given him the car for the whole day, driving with both hands on the wheel, the way people drive something that isn't theirs.",
+  "dur": 12.35,
+  "price": 0.99
+ },
+ "chetverg_06_0": {
+  "sig": "2111634bf9e2bad0",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_06_0_0.wav",
+  "text": "Olya was waiting by the entrance. Sveta didn't introduce them: Olya was in the same year as her at university, while she had known Kostya since school, the two of them laid eyes on each other for the first time.",
+  "dur": 15.36,
+  "price": 1.2
+ },
+ "chetverg_07_0": {
+  "sig": "5b4c6aa5643804d3",
+  "role": "olya",
+  "voice": "Leda",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_07_0_0.wav",
+  "text": "Olya.",
+  "dur": 1.27,
+  "price": 0.03
+ },
+ "chetverg_07_1": {
+  "sig": "a9dac2efb0aed428",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_07_1_0.wav",
+  "text": "Kostya.",
+  "dur": 0.56,
+  "price": 0.04
+ },
+ "chetverg_07_2": {
+  "sig": "0ee94e3fc8773de5",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_07_2_0.wav",
+  "text": "Olya offered her hand, Kostya shook it like a grown man, and both of them immediately turned toward the playbill.",
+  "dur": 8.82,
+  "price": 0.64
+ },
+ "chetverg_08_0": {
+  "sig": "0e0dae33ea2b09a1",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_08_0_0.wav",
+  "text": "Outside the theatre it smelled of wet asphalt and fried pies from the snack bar. The woman in the cloakroom took three coats and handed back three tags, mixing up whose was whose.",
+  "dur": 13.2,
+  "price": 1.02
+ },
+ "chetverg_09_0": {
+  "sig": "64c2051caf5071c9",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_09_0_0.wav",
+  "text": "The hall was small, two hundred seats or so, and people kept their coats on: the heating barely worked.",
+  "dur": 7.76,
+  "price": 0.59
+ },
+ "chetverg_10_0": {
+  "sig": "a60ab46606fea677",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_10_0_0.wav",
+  "text": "They were putting on The Ingenious Lover.",
+  "dur": 2.65,
+  "price": 0.24
+ },
+ "chetverg_10_1": {
+  "sig": "0a217f7f2c2c7bb0",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_10_1_0.wav",
+  "text": "On stage a girl wanted one thing and said another: she laughed when she wanted to cry, turned down the man she had chosen, and led everyone around by the nose so neatly that the object of her affection trailed after her as if tethered, without the faintest idea what was going on.",
+  "dur": 20.91,
+  "price": 1.59
+ },
+ "chetverg_11_0": {
+  "sig": "3b1b0d08aa655707",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_11_0_0.wav",
+  "text": "Sveta watched the stage and recognized it. She had staged a play of her own today: she hadn't invited Kostya because she wanted to go to the theatre.",
+  "dur": 11.21,
+  "price": 0.85
+ },
+ "chetverg_12_0": {
+  "sig": "ee744fbea5ec143d",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_12_0_0.wav",
+  "text": "She needed to see how he would carry himself next to another girl. To see whether he would choose her if the choice cost him anything at all.",
+  "dur": 9.72,
+  "price": 0.8
+ },
+ "chetverg_13_0": {
+  "sig": "433e4010e80ef425",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_13_0_0.wav",
+  "text": "Between the second and third acts the love game grew more brazen still: the heroine handed the hero over to her rival so he would come back on his own. The audience laughed; Sveta didn't.",
+  "dur": 16.17,
+  "price": 1.06
+ },
+ "chetverg_14_0": {
+  "sig": "d2a93142aa480fbf",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_14_0_0.wav",
+  "text": "She kept waiting for Kostya to turn to her, ask something, lean in.",
+  "dur": 5.55,
+  "price": 0.38
+ },
+ "chetverg_15_0": {
+  "sig": "0d43a00ebb8b6b26",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_15_0_0.wav",
+  "text": "Kostya kept his eyes on the stage.",
+  "dur": 2.78,
+  "price": 0.2
+ },
+ "chetverg_16_0": {
+  "sig": "d7710271da43c726",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_16_0_0.wav",
+  "text": "At intermission there was the snack bar: buttercream pastries, soda, coffee out of a big urn.",
+  "dur": 8.12,
+  "price": 0.53
+ },
+ "chetverg_17_0": {
+  "sig": "b624c9352dc9b85e",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_17_0_0.wav",
+  "text": "Sveta took a pastry and a coffee. The coffee was watery and hot, in a thick cup, and she held it with both hands to warm up.",
+  "dur": 10.58,
+  "price": 0.71
+ },
+ "chetverg_18_0": {
+  "sig": "c5c949ea7de6f625",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_18_0_0.wav",
+  "text": "When she came back, Olya and Kostya were standing by the window. Olya had taken his arm, easily, the way you take an acquaintance's arm, and was saying something right into his ear, and Kostya was laughing the way he had never once laughed around Sveta.",
+  "dur": 19.11,
+  "price": 1.44
+ },
+ "chetverg_19_0": {
+  "sig": "92d317a9b84048dc",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_19_0_0.wav",
+  "text": "Sveta ate her pastry alone by a column. The buttercream stuck to the roof of her mouth, the coffee went cold, and neither was to blame.",
+  "dur": 11.73,
+  "price": 0.77
+ },
+ "chetverg_20_0": {
+  "sig": "01ba672bb96b456b",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_20_0_0.wav",
+  "text": "She watched them and understood that the play had ended here, not on stage, and that she had lost it.",
+  "dur": 7.37,
+  "price": 0.58
+ },
+ "chetverg_21_0": {
+  "sig": "5376e38321602cc7",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_21_0_0.wav",
+  "text": "Only it wasn't Kostya she had lost.",
+  "dur": 2.81,
+  "price": 0.2
+ },
+ "chetverg_22_0": {
+  "sig": "fc2ddfbbf58cf21a",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_22_0_0.wav",
+  "text": "Herself. She was the one who had set up the test, to see whether he would stay. He hadn't stayed. And it was the most honest thing that happened all evening.",
+  "dur": 11.0,
+  "price": 0.89
+ },
+ "chetverg_23_0": {
+  "sig": "fefaed3b62a7741c",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_23_0_0.wav",
+  "text": "They drove back in the old Lada: Olya in front, Sveta in back behind the driver. The whole way she stared at the backs of two heads.",
+  "dur": 10.9,
+  "price": 0.75
+ },
+ "chetverg_24_0": {
+  "sig": "7bbfcece70dd6f2b",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_24_0_0.wav",
+  "text": "Outside her entrance Kostya pulled over, got out, and opened her door, the back right, and stood waiting until she went into the entrance.",
+  "dur": 10.08,
+  "price": 0.79
+ },
+ "chetverg_25_0": {
+  "sig": "4ab7287f7690e499",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_25_0_0.wav",
+  "text": "Then the car turned around and drove off home, to Olya's. Sveta watched it from the stairwell window between the third and fourth floors.",
+  "dur": 9.68,
+  "price": 0.78
+ },
+ "chetverg_26_0": {
+  "sig": "172cdb99cc3678ac",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_26_0_0.wav",
+  "text": "That evening Olya called on her own and came straight out with it, no run-up:",
+  "dur": 5.57,
+  "price": 0.44
+ },
+ "chetverg_26_1": {
+  "sig": "239537b9165d582e",
+  "role": "olya",
+  "voice": "Leda",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_26_1_0.wav",
+  "text": "I like him. I don't know how it happened.",
+  "dur": 3.68,
+  "price": 0.24
+ },
+ "chetverg_27_0": {
+  "sig": "50c7b258f061b730",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_27_0_0.wav",
+  "text": "So?",
+  "dur": 0.76,
+  "price": 0.02
+ },
+ "chetverg_27_1": {
+  "sig": "c42c2c722554fb14",
+  "role": "olya",
+  "voice": "Leda",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_27_1_0.wav",
+  "text": "You're not mad?",
+  "dur": 2.0,
+  "price": 0.09
+ },
+ "chetverg_28_0": {
+  "sig": "e44acdcd2bc021f1",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_28_0_0.wav",
+  "text": "I'm not mad",
+  "dur": 1.03,
+  "price": 0.07
+ },
+ "chetverg_28_1": {
+  "sig": "c9a55c43289fbc70",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_28_1_0.wav",
+  "text": "Sveta said. And it was true: she remembered the bench, the wet leaf between her fingers, and how she had told him about her brother.",
+  "dur": 9.43,
+  "price": 0.75
+ },
+ "chetverg_29_0": {
+  "sig": "d5cf8d73a3cc6b93",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_29_0_0.wav",
+  "text": "He's a good guy",
+  "dur": 0.96,
+  "price": 0.09
+ },
+ "chetverg_29_1": {
+  "sig": "cc630dc85f49a5f3",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_29_1_0.wav",
+  "text": "she said.",
+  "dur": 0.58,
+  "price": 0.06
+ },
+ "chetverg_29_2": {
+  "sig": "bd913844fb8b9176",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_29_2_0.wav",
+  "text": "Only he's always counting small change at the register.",
+  "dur": 3.4,
+  "price": 0.32
+ },
+ "chetverg_29_3": {
+  "sig": "f50cc5c645b05ce8",
+  "role": "olya",
+  "voice": "Leda",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_29_3_0.wav",
+  "text": "I know.",
+  "dur": 1.29,
+  "price": 0.04
+ },
+ "chetverg_29_4": {
+  "sig": "d546b8f798810fae",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_29_4_0.wav",
+  "text": "And you're going to count it with him?",
+  "dur": 1.99,
+  "price": 0.22
+ },
+ "chetverg_29_5": {
+  "sig": "010d8fd0f81e7260",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_29_5_0.wav",
+  "text": "Olya went quiet for a beat.",
+  "dur": 2.45,
+  "price": 0.16
+ },
+ "chetverg_29_6": {
+  "sig": "6e9eb92216330141",
+  "role": "olya",
+  "voice": "Leda",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_29_6_0.wav",
+  "text": "I am.",
+  "dur": 1.04,
+  "price": 0.03
+ },
+ "chetverg_30_0": {
+  "sig": "59fa2c4f9644dde1",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "chetverg_30_0_0.wav",
+  "text": "Sveta hung up and stood by the window a little longer. Outside the glass it was raining, and nothing was reflected in it.",
+  "dur": 8.99,
+  "price": 0.69
+ },
+ "vtornik_00_0": {
+  "sig": "546789d5c76537d0",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_00_0_0.wav",
+  "text": "On Tuesday it snowed, the first snow, wet. It lay on the lawns, melted at once on the asphalt, and the city grew quieter.",
+  "dur": 11.15,
+  "price": 0.69
+ },
+ "vtornik_01_0": {
+  "sig": "2f41ec1e45558bb3",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_01_0_0.wav",
+  "text": "She got to the club by four. It was an ordinary shift: apron, tray, six tables, and by nine you couldn't feel your feet.",
+  "dur": 10.41,
+  "price": 0.68
+ },
+ "vtornik_02_0": {
+  "sig": "06d886670a7653cc",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_02_0_0.wav",
+  "text": "Arkady was sitting at the corner table. He didn't motion her over or look her way, he was simply there, and that was enough. The envelope he left on the table, not in her hand.",
+  "dur": 14.48,
+  "price": 1.0
+ },
+ "vtornik_03_0": {
+  "sig": "5a574621d304692f",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_03_0_0.wav",
+  "text": "Shortly after six she stepped outside, not to smoke, just to breathe, and saw Arkady by his car.",
+  "dur": 8.37,
+  "price": 0.55
+ },
+ "vtornik_04_0": {
+  "sig": "5d0469bd0ef3d533",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_04_0_0.wav",
+  "text": "A policeman from the patrol walked up to him, the one who had been hanging around outside the building next door all evening. Walked up and drew himself straight, not by the book, just the way men straighten up before someone they've known a long time.",
+  "dur": 16.67,
+  "price": 1.43
+ },
+ "vtornik_05_0": {
+  "sig": "ccae910ec1037e98",
+  "role": "milic",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_05_0_0.wav",
+  "text": "Arkady Alexandrovich. And here I thought you were away.",
+  "dur": 3.95,
+  "price": 0.32
+ },
+ "vtornik_06_0": {
+  "sig": "091ed0a79c088fc5",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_06_0_0.wav",
+  "text": "I'm back",
+  "dur": 0.77,
+  "price": 0.05
+ },
+ "vtornik_06_1": {
+  "sig": "9ecb7763741c897b",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_06_1_0.wav",
+  "text": "Arkady said.",
+  "dur": 1.14,
+  "price": 0.07
+ },
+ "vtornik_07_0": {
+  "sig": "af989656aa3476aa",
+  "role": "milic",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_07_0_0.wav",
+  "text": "Understood.",
+  "dur": 0.73,
+  "price": 0.07
+ },
+ "vtornik_07_1": {
+  "sig": "8bd4b0a464d58bc8",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_07_1_0.wav",
+  "text": "The policeman paused a moment.",
+  "dur": 1.86,
+  "price": 0.17
+ },
+ "vtornik_07_2": {
+  "sig": "2b35dbd0e4136067",
+  "role": "milic",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_07_2_0.wav",
+  "text": "Only around here without you…",
+  "dur": 2.3,
+  "price": 0.17
+ },
+ "vtornik_07_3": {
+  "sig": "0897efcb9ec5cd62",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_07_3_0.wav",
+  "text": "He left it unfinished.",
+  "dur": 1.29,
+  "price": 0.13
+ },
+ "vtornik_07_4": {
+  "sig": "e170fa465a0e85c1",
+  "role": "milic",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_07_4_0.wav",
+  "text": "Well, welcome back.",
+  "dur": 1.31,
+  "price": 0.11
+ },
+ "vtornik_08_0": {
+  "sig": "e6d519d105f9b235",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_08_0_0.wav",
+  "text": "Arkady gave him a nod, the way you nod to one of your own, and nothing more. The policeman looked at Sveta a second longer than necessary and stepped away.",
+  "dur": 11.33,
+  "price": 0.88
+ },
+ "vtornik_09_0": {
+  "sig": "8cafbcbf1e84f08c",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_09_0_0.wav",
+  "text": "She said",
+  "dur": 0.68,
+  "price": 0.05
+ },
+ "vtornik_09_1": {
+  "sig": "2f051db6d07aa710",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_09_1_0.wav",
+  "text": "I need to talk to you.",
+  "dur": 1.17,
+  "price": 0.13
+ },
+ "vtornik_09_2": {
+  "sig": "63523ba19cbd78f5",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_09_2_0.wav",
+  "text": "And she got into the car first.",
+  "dur": 1.89,
+  "price": 0.18
+ },
+ "vtornik_10_0": {
+  "sig": "86ca5f83bbfae169",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_10_0_0.wav",
+  "text": "The car moved along the embankment while snow fell outside: the wipers swept it off the windshield, the streetlights blurred, white flakes rushed toward them. She said",
+  "dur": 13.69,
+  "price": 0.95
+ },
+ "vtornik_10_1": {
+  "sig": "077d986186bb8c92",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_10_1_0.wav",
+  "text": "I'm leaving the club.",
+  "dur": 1.23,
+  "price": 0.12
+ },
+ "vtornik_11_0": {
+  "sig": "a6fd6b7f3f86151d",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_11_0_0.wav",
+  "text": "He didn't ask why. He asked",
+  "dur": 3.21,
+  "price": 0.16
+ },
+ "vtornik_11_1": {
+  "sig": "167e240d8df7d2f9",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_11_1_0.wav",
+  "text": "Where to?",
+  "dur": 1.11,
+  "price": 0.06
+ },
+ "vtornik_11_2": {
+  "sig": "b5e93d9a1ae564d9",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_11_2_0.wav",
+  "text": "Nowhere. I'm studying at the history faculty.",
+  "dur": 3.07,
+  "price": 0.26
+ },
+ "vtornik_12_0": {
+  "sig": "ae5238e2de06d93d",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_12_0_0.wav",
+  "text": "Then I'll pick you up from the university",
+  "dur": 1.99,
+  "price": 0.24
+ },
+ "vtornik_12_1": {
+  "sig": "d81703ce391832dc",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_12_1_0.wav",
+  "text": "he said.",
+  "dur": 0.51,
+  "price": 0.05
+ },
+ "vtornik_12_2": {
+  "sig": "1840b1f221e2dedd",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_12_2_0.wav",
+  "text": "Do you know where it is?",
+  "dur": 1.55,
+  "price": 0.14
+ },
+ "vtornik_12_3": {
+  "sig": "55c7af8c1e255a80",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_12_3_0.wav",
+  "text": "I know. There's more than one history faculty in Moscow, and I found yours.",
+  "dur": 5.94,
+  "price": 0.43
+ },
+ "vtornik_12_4": {
+  "sig": "2e0045cd58873c13",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_12_4_0.wav",
+  "text": "As if you had the right?",
+  "dur": 1.82,
+  "price": 0.14
+ },
+ "vtornik_12_5": {
+  "sig": "cff95757ae5bc57b",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_12_5_0.wav",
+  "text": "As if I did.",
+  "dur": 1.23,
+  "price": 0.07
+ },
+ "vtornik_13_0": {
+  "sig": "451c15c6edaeb59a",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "vtornik_13_0_0.wav",
+  "text": "She laughed, for the first time that evening and, probably, the first time in front of him.",
+  "dur": 6.47,
+  "price": 0.52
+ },
+ "noch_00_0": {
+  "sig": "c779716783a65dc4",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_00_0_0.wav",
+  "text": "The same apartment: heavy curtains, even parquet, not a single photograph on the walls.",
+  "dur": 8.21,
+  "price": 0.5
+ },
+ "noch_01_0": {
+  "sig": "3c6f3ef062dd4f2c",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_01_0_0.wav",
+  "text": "Afterward she sat on the edge of the bed doing up her buttons while he lay staring at the ceiling. The clock on the nightstand ticked loudly.",
+  "dur": 10.4,
+  "price": 0.8
+ },
+ "noch_02_0": {
+  "sig": "691e8eeb3e8c94af",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_02_0_0.wav",
+  "text": "I finished a piece of business",
+  "dur": 2.02,
+  "price": 0.17
+ },
+ "noch_02_1": {
+  "sig": "d81703ce391832dc",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_02_1_0.wav",
+  "text": "he said.",
+  "dur": 0.59,
+  "price": 0.05
+ },
+ "noch_02_2": {
+  "sig": "b137620689aa7530",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_02_2_0.wav",
+  "text": "One long one.",
+  "dur": 1.88,
+  "price": 0.08
+ },
+ "noch_02_3": {
+  "sig": "91b5a111116069a4",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_02_3_0.wav",
+  "text": "She didn't ask what kind. He waited, and didn't explain.",
+  "dur": 4.6,
+  "price": 0.32
+ },
+ "noch_03_0": {
+  "sig": "755f82be1f6d5b1c",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_03_0_0.wav",
+  "text": "Now I'm free.",
+  "dur": 1.66,
+  "price": 0.08
+ },
+ "noch_03_1": {
+  "sig": "524d0a36ea0a47cf",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_03_1_0.wav",
+  "text": "She thought he meant his wife; he meant the business.",
+  "dur": 3.21,
+  "price": 0.3
+ },
+ "noch_04_0": {
+  "sig": "d569311671c8cd92",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_04_0_0.wav",
+  "text": "He turned to her, and his voice was different, not the one he used in the car and at the club.",
+  "dur": 6.51,
+  "price": 0.54
+ },
+ "noch_05_0": {
+  "sig": "55d37c52bd84b9ca",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_05_0_0.wav",
+  "text": "Aren't you scared?",
+  "dur": 1.56,
+  "price": 0.11
+ },
+ "noch_05_1": {
+  "sig": "e2dff7f9b2cdb066",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_05_1_0.wav",
+  "text": "he asked.",
+  "dur": 0.65,
+  "price": 0.06
+ },
+ "noch_05_2": {
+  "sig": "b3fb212ed6f42bdb",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_05_2_0.wav",
+  "text": "Right now?",
+  "dur": 0.88,
+  "price": 0.06
+ },
+ "noch_05_3": {
+  "sig": "8e456ce78f032282",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_05_3_0.wav",
+  "text": "With me. I'm not a simple man, and the business I run isn't simple either. And our difference in age, if you count it up, is thirteen years. When you were born, I was in seventh grade.",
+  "dur": 13.21,
+  "price": 1.05
+ },
+ "noch_05_4": {
+  "sig": "f3b216bcbb98f547",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_05_4_0.wav",
+  "text": "So what?",
+  "dur": 1.28,
+  "price": 0.05
+ },
+ "noch_05_5": {
+  "sig": "aa8cd8a994b7fca5",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_05_5_0.wav",
+  "text": "I'll have time to get tired of you before you even begin.",
+  "dur": 4.55,
+  "price": 0.33
+ },
+ "noch_06_0": {
+  "sig": "eb1bb739931e5ea7",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_06_0_0.wav",
+  "text": "Then don't count",
+  "dur": 1.5,
+  "price": 0.1
+ },
+ "noch_06_1": {
+  "sig": "cc630dc85f49a5f3",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_06_1_0.wav",
+  "text": "she said.",
+  "dur": 0.54,
+  "price": 0.06
+ },
+ "noch_07_0": {
+  "sig": "a495ae868c2492bc",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_07_0_0.wav",
+  "text": "He went quiet for a moment.",
+  "dur": 1.82,
+  "price": 0.16
+ },
+ "noch_07_1": {
+  "sig": "fbf71e4164cd85e7",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_07_1_0.wav",
+  "text": "All right. I won't.",
+  "dur": 1.9,
+  "price": 0.11
+ },
+ "noch_07_2": {
+  "sig": "c159feeeee6d0a7f",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_07_2_0.wav",
+  "text": "And it was the first thing he'd said all evening that didn't sound like a man who had already decided everything.",
+  "dur": 6.91,
+  "price": 0.64
+ },
+ "noch_08_0": {
+  "sig": "d68c924de0e4be7e",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_08_0_0.wav",
+  "text": "It's just that I don't know how to do anything. I'm in my first year.",
+  "dur": 4.67,
+  "price": 0.4
+ },
+ "noch_09_0": {
+  "sig": "78166827f254703d",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_09_0_0.wav",
+  "text": "He sat up.",
+  "dur": 0.87,
+  "price": 0.06
+ },
+ "noch_09_1": {
+  "sig": "9ae345ae98fcb050",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_09_1_0.wav",
+  "text": "You'll learn.",
+  "dur": 0.91,
+  "price": 0.08
+ },
+ "noch_09_2": {
+  "sig": "71bc2e2289223506",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_09_2_0.wav",
+  "text": "And if I don't?",
+  "dur": 1.6,
+  "price": 0.09
+ },
+ "noch_09_3": {
+  "sig": "d60099fc2e55a773",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_09_3_0.wav",
+  "text": "Then I'll teach you.",
+  "dur": 1.46,
+  "price": 0.12
+ },
+ "noch_10_0": {
+  "sig": "60c3617aab3ec271",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_10_0_0.wav",
+  "text": "She wanted to say something grown-up and cautious, and didn't. Instead she said",
+  "dur": 6.39,
+  "price": 0.45
+ },
+ "noch_10_1": {
+  "sig": "c5ff4391031757d3",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_10_1_0.wav",
+  "text": "Yes.",
+  "dur": 0.79,
+  "price": 0.03
+ },
+ "noch_10_2": {
+  "sig": "2c56bb3d9b405fbd",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_10_2_0.wav",
+  "text": "Simply, out loud, once.",
+  "dur": 2.46,
+  "price": 0.14
+ },
+ "noch_11_0": {
+  "sig": "413b39a4f512d39f",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_11_0_0.wav",
+  "text": "He looked at her as if she'd tricked him, and laughed. She laughed too, and it came easier than anything she had said all year.",
+  "dur": 8.77,
+  "price": 0.72
+ },
+ "noch_12_0": {
+  "sig": "449a6fd649286d97",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_12_0_0.wav",
+  "text": "Then let's drive over to your Mom's",
+  "dur": 2.57,
+  "price": 0.2
+ },
+ "noch_12_1": {
+  "sig": "d81703ce391832dc",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_12_1_0.wav",
+  "text": "he said.",
+  "dur": 0.58,
+  "price": 0.05
+ },
+ "noch_12_2": {
+  "sig": "06a05fb312e89932",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_12_2_0.wav",
+  "text": "Have a talk. I think our paths crossed somewhere.",
+  "dur": 3.21,
+  "price": 0.28
+ },
+ "noch_13_0": {
+  "sig": "68fdb796f8a79839",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_13_0_0.wav",
+  "text": "Now? At night?",
+  "dur": 2.13,
+  "price": 0.08
+ },
+ "noch_13_1": {
+  "sig": "d6c17340a4bae92b",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_13_1_0.wav",
+  "text": "Why wait?",
+  "dur": 0.7,
+  "price": 0.06
+ },
+ "noch_13_2": {
+  "sig": "75dd4f2b562d7c61",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_13_2_0.wav",
+  "text": "She's asleep.",
+  "dur": 0.89,
+  "price": 0.08
+ },
+ "noch_13_3": {
+  "sig": "3e0dccb8e3057772",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_13_3_0.wav",
+  "text": "We'll wake her.",
+  "dur": 0.74,
+  "price": 0.09
+ },
+ "noch_14_0": {
+  "sig": "8473e666bc3d4f95",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "noch_14_0_0.wav",
+  "text": "Sveta pictured Mom in her housecoat, the kitchen, the bulb over the table, and nodded.",
+  "dur": 7.52,
+  "price": 0.49
+ },
+ "dvor_00_0": {
+  "sig": "2a75be6dd81abc99",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_00_0_0.wav",
+  "text": "They drove back fast and in silence. The snow fell; the wipers clicked.",
+  "dur": 6.34,
+  "price": 0.41
+ },
+ "dvor_01_0": {
+  "sig": "599a656efef8941f",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_01_0_0.wav",
+  "text": "The car pulled up to the curb, the engine idling. Three out of fifty windows were lit.",
+  "dur": 6.69,
+  "price": 0.49
+ },
+ "dvor_02_0": {
+  "sig": "fb636613b5081fbc",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_02_0_0.wav",
+  "text": "He didn't cut the engine or get out right away. He sat with his hands resting on the wheel, watching the snow fall in the headlights.",
+  "dur": 10.51,
+  "price": 0.76
+ },
+ "dvor_03_0": {
+  "sig": "b565f8e9d70ad5fd",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_03_0_0.wav",
+  "text": "What will I tell Mom?",
+  "dur": 1.36,
+  "price": 0.12
+ },
+ "dvor_03_1": {
+  "sig": "96919cd401fd41a5",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_03_1_0.wav",
+  "text": "she asked.",
+  "dur": 0.75,
+  "price": 0.06
+ },
+ "dvor_03_2": {
+  "sig": "9b17a4bbbbaa69ab",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_03_2_0.wav",
+  "text": "The truth. That I love you and that I'm thirty-one.",
+  "dur": 4.31,
+  "price": 0.29
+ },
+ "dvor_03_3": {
+  "sig": "01c8173053fd0bbd",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_03_3_0.wav",
+  "text": "She'll ask what you live on.",
+  "dur": 1.57,
+  "price": 0.16
+ },
+ "dvor_03_4": {
+  "sig": "f493c95a004e77e6",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_03_4_0.wav",
+  "text": "Tell her: my business and you.",
+  "dur": 3.01,
+  "price": 0.17
+ },
+ "dvor_04_0": {
+  "sig": "3cef10fcce73145f",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_04_0_0.wav",
+  "text": "He took her hand, simply, the way you take what's yours, and held it while he spoke:",
+  "dur": 6.92,
+  "price": 0.48
+ },
+ "dvor_04_1": {
+  "sig": "9d4c82d5446aa373",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_04_1_0.wav",
+  "text": "She'll ask about my age. Tell her as it is.",
+  "dur": 2.99,
+  "price": 0.25
+ },
+ "dvor_04_2": {
+  "sig": "9dc841c2b74818e0",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_04_2_0.wav",
+  "text": "She'll say you're old enough to be my father.",
+  "dur": 2.61,
+  "price": 0.26
+ },
+ "dvor_04_3": {
+  "sig": "43e2288c89452302",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_04_3_0.wav",
+  "text": "Thirteen years. Not your father.",
+  "dur": 3.27,
+  "price": 0.19
+ },
+ "dvor_05_0": {
+  "sig": "dff578b87fd5ad86",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_05_0_0.wav",
+  "text": "In the headlights, right by the entrance, stood a man. Not walking, not smoking, not shifting from foot to foot, standing there looking at the car.",
+  "dur": 12.12,
+  "price": 0.84
+ },
+ "dvor_06_0": {
+  "sig": "0ede64e043da0fce",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_06_0_0.wav",
+  "text": "She wanted to say: there's someone over there. She said something else:",
+  "dur": 4.77,
+  "price": 0.41
+ },
+ "dvor_06_1": {
+  "sig": "79f10503ee66f626",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_06_1_0.wav",
+  "text": "Looks like someone's waiting for us.",
+  "dur": 2.0,
+  "price": 0.21
+ },
+ "dvor_07_0": {
+  "sig": "d1f80e35dbd3ba65",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_07_0_0.wav",
+  "text": "Don't look over there",
+  "dur": 0.97,
+  "price": 0.12
+ },
+ "dvor_07_1": {
+  "sig": "b2881d9b7a960ea0",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_07_1_0.wav",
+  "text": "he said evenly.",
+  "dur": 1.43,
+  "price": 0.09
+ },
+ "dvor_07_2": {
+  "sig": "dae24ed798250eb6",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_07_2_0.wav",
+  "text": "And when we get out, don't turn around.",
+  "dur": 2.4,
+  "price": 0.23
+ },
+ "dvor_07_3": {
+  "sig": "97afef5139100140",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_07_3_0.wav",
+  "text": "Is it for you?",
+  "dur": 1.31,
+  "price": 0.08
+ },
+ "dvor_07_4": {
+  "sig": "110287f11310458a",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_07_4_0.wav",
+  "text": "For me.",
+  "dur": 0.94,
+  "price": 0.04
+ },
+ "dvor_07_5": {
+  "sig": "ffbf88bc9a9a637a",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_07_5_0.wav",
+  "text": "Who is he?",
+  "dur": 1.22,
+  "price": 0.06
+ },
+ "dvor_07_6": {
+  "sig": "8ef1922082e21975",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_07_6_0.wav",
+  "text": "Nobody now.",
+  "dur": 1.2,
+  "price": 0.07
+ },
+ "dvor_08_0": {
+  "sig": "ce1d585796ffacbc",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_08_0_0.wav",
+  "text": "He said it calmly, the way people talk about a line at the register. And for the first time all evening she thought not about Mom, but about what would come after Mom.",
+  "dur": 12.69,
+  "price": 0.95
+ },
+ "dvor_09_0": {
+  "sig": "66a886052b79eee8",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_09_0_0.wav",
+  "text": "He took her hand, the same one he'd been holding a minute ago, and squeezed harder.",
+  "dur": 5.56,
+  "price": 0.47
+ },
+ "dvor_09_1": {
+  "sig": "337ca1fc0adae34d",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_09_1_0.wav",
+  "text": "Don't be afraid. This isn't about you.",
+  "dur": 2.69,
+  "price": 0.22
+ },
+ "dvor_10_0": {
+  "sig": "3dcdbcb0f0816075",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_10_0_0.wav",
+  "text": "Then he turned and kissed her, unhurriedly, as if a whole life lay ahead of them rather than a conversation with her Mom. He smelled of frost and faintly of gasoline.",
+  "dur": 13.6,
+  "price": 0.94
+ },
+ "dvor_11_0": {
+  "sig": "d0b9580565aef000",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_11_0_0.wav",
+  "text": "When he opened the door, the man by the entrance was already gone. The courtyard was empty: snow, headlights sweeping the wall, three lit windows out of fifty.",
+  "dur": 13.42,
+  "price": 0.9
+ },
+ "dvor_12_0": {
+  "sig": "7243d8fb68b3270f",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_12_0_0.wav",
+  "text": "He got out first and walked around the car to hold her door. The metal band of his watch glinted.",
+  "dur": 6.48,
+  "price": 0.55
+ },
+ "dvor_13_0": {
+  "sig": "5be461eb03e7de87",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_13_0_0.wav",
+  "text": "Three shots rang out matter-of-factly, without an echo: two into him, one into her.",
+  "dur": 8.03,
+  "price": 0.47
+ },
+ "dvor_14_0": {
+  "sig": "681c2b6ecb068ff6",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_14_0_0.wav",
+  "text": "Every smell hit at once: sour gunpowder, dry like a matchbox, only thicker and meaner; then blood, warm and salty, hotter than everything around it, and that was more terrifying than the shots.",
+  "dur": 17.1,
+  "price": 1.1
+ },
+ "dvor_15_0": {
+  "sig": "984d854821edde22",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_15_0_0.wav",
+  "text": "It also smelled of a wet wool coat, snow on asphalt, someone else's cologne mixed with exhaust fumes. And the leather seat, warmed by the drive, that smell lingered longest of all.",
+  "dur": 16.47,
+  "price": 1.02
+ },
+ "dvor_16_0": {
+  "sig": "58dc52f519cb72f0",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_16_0_0.wav",
+  "text": "Anyone who remembers the smell of gunpowder and blood won't mistake it for anything else. The rest only she remembers, and she has no reason to remember it anymore.",
+  "dur": 11.3,
+  "price": 0.93
+ },
+ "dvor_17_0": {
+  "sig": "f9d6e88f802f3a19",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_17_0_0.wav",
+  "text": "The fourth shot never came. A click, and silence. He didn't lower the pistol right away: he stood there, watching the way they lay.",
+  "dur": 11.18,
+  "price": 0.75
+ },
+ "dvor_18_0": {
+  "sig": "405b9fe71f92db9f",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_18_0_0.wav",
+  "text": "The shooter was no boy: coat, winter hat, steady hands. Men like that had learned their trade back in the Soviet Union, and now worked for envelopes.",
+  "dur": 12.55,
+  "price": 0.85
+ },
+ "dvor_19_0": {
+  "sig": "80afc6fc2dafde29",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_19_0_0.wav",
+  "text": "Right then a siren blared from around the corner. He cursed under his breath, shoved the pistol under his coat, and ran, not rushing now, just fast.",
+  "dur": 11.45,
+  "price": 0.84
+ },
+ "dvor_20_0": {
+  "sig": "56ea6c7a2a8bd450",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_20_0_0.wav",
+  "text": "They had been waiting for him. A car with a flashing light shot out from the far end of the courtyard, cutting off the exit, and the snow beneath it turned blue, then red.",
+  "dur": 12.45,
+  "price": 0.97
+ },
+ "dvor_21_0": {
+  "sig": "4411c540321f964a",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_21_0_0.wav",
+  "text": "After that, she was watching from above. It happens like that in dreams: you see yourself and don't recognize who it is.",
+  "dur": 8.97,
+  "price": 0.68
+ },
+ "dvor_22_0": {
+  "sig": "9a050aa875045fa1",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_22_0_0.wav",
+  "text": "The car, the open door, herself on the asphalt, him beside her. Snow was settling on her too.",
+  "dur": 9.38,
+  "price": 0.53
+ },
+ "dvor_23_0": {
+  "sig": "9c03861585864e2b",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_23_0_0.wav",
+  "text": "Arkady was no longer breathing. His eyes were open and held nothing, like glass without a reflection.",
+  "dur": 8.73,
+  "price": 0.58
+ },
+ "dvor_24_0": {
+  "sig": "5541f7ac91206011",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_24_0_0.wav",
+  "text": "And she didn't want to leave. Her body didn't want to: it lay there holding on to that courtyard, the asphalt, someone else's coat in the snow.",
+  "dur": 12.29,
+  "price": 0.81
+ },
+ "dvor_25_0": {
+  "sig": "4d666757b10d8e8b",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_25_0_0.wav",
+  "text": "The policeman crouched down, shone his flashlight, and said quietly, to no one",
+  "dur": 6.66,
+  "price": 0.45
+ },
+ "dvor_25_1": {
+  "sig": "af7551ef9f093240",
+  "role": "milic",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_25_1_0.wav",
+  "text": "Arkady Aleksandrovich…",
+  "dur": 1.54,
+  "price": 0.13
+ },
+ "dvor_25_2": {
+  "sig": "03c35236ecb2078f",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_25_2_0.wav",
+  "text": "and nothing more, because the name was all he had to say.",
+  "dur": 4.56,
+  "price": 0.33
+ },
+ "dvor_26_0": {
+  "sig": "da8da27ad0413805",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_26_0_0.wav",
+  "text": "The policeman had recognized him right away. The same man who had spent all evening pacing outside the building next door.",
+  "dur": 8.47,
+  "price": 0.7
+ },
+ "dvor_27_0": {
+  "sig": "62b63fbf2c054dc6",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_27_0_0.wav",
+  "text": "Then he looked up:",
+  "dur": 1.01,
+  "price": 0.11
+ },
+ "dvor_27_1": {
+  "sig": "f9f7853ad5f1fa4f",
+  "role": "milic",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_27_1_0.wav",
+  "text": "And who's this?",
+  "dur": 0.82,
+  "price": 0.09
+ },
+ "dvor_28_0": {
+  "sig": "9b6b6e769a1ce8be",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_28_0_0.wav",
+  "text": "And into his radio:",
+  "dur": 1.18,
+  "price": 0.11
+ },
+ "dvor_28_1": {
+  "sig": "0d2f7212efc60367",
+  "role": "milic",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts",
+  "file": "dvor_28_1_0.wav",
+  "text": "Got a body here, and a girl still breathing. Get a doctor, fast.",
+  "dur": 4.34,
+  "price": 0.37
+ },
+ "koridor_00_0": {
+  "sig": "e13ceff4e64d7c30",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "koridor_00_0_0.wav",
+  "text": "It went quiet. Not hospital-quiet, just gone, like being wrapped in cotton.",
+  "dur": 7.24,
+  "price": 0.43
+ },
+ "koridor_01_0": {
+  "sig": "5c9647f6f9832051",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "koridor_01_0_0.wav",
+  "text": "The corridor was long and white, without a single door, and at the end of it stood a light.",
+  "dur": 6.66,
+  "price": 0.52
+ },
+ "koridor_02_0": {
+  "sig": "35ad554e2152e6da",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "koridor_02_0_0.wav",
+  "text": "Voices came from the side, muffled, as if through a wall:",
+  "dur": 4.28,
+  "price": 0.33
+ },
+ "koridor_02_1": {
+  "sig": "8c54b210e9b9d17c",
+  "role": "vrach",
+  "voice": "Daniel",
+  "model": "elevenlabs-v4-tts",
+  "file": "koridor_02_1_0.wav",
+  "text": "Pressure's dropping.",
+  "dur": 1.44,
+  "price": 0.22
+ },
+ "koridor_02_2": {
+  "sig": "8365173925f63a49",
+  "role": "vrach3",
+  "voice": "George",
+  "model": "elevenlabs-v4-tts",
+  "file": "koridor_02_2_0.wav",
+  "text": "Again.",
+  "dur": 0.72,
+  "price": 0.07
+ },
+ "koridor_02_3": {
+  "sig": "d0ddbdfe1f4372e2",
+  "role": "vrach2",
+  "voice": "Liam",
+  "model": "elevenlabs-v4-tts",
+  "file": "koridor_02_3_0.wav",
+  "text": "One, two, three.",
+  "dur": 2.24,
+  "price": 0.18
+ },
+ "koridor_03_0": {
+  "sig": "c846884504b61809",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "koridor_03_0_0.wav",
+  "text": "The light didn't beckon and promised nothing. It was simply there, and it didn't hurt.",
+  "dur": 6.78,
+  "price": 0.49
+ },
+ "koridor_04_0": {
+  "sig": "798ed60c8c253816",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "koridor_04_0_0.wav",
+  "text": "Going toward it was easy. Going back wasn't.",
+  "dur": 4.2,
+  "price": 0.25
+ },
+ "koridor_05_0": {
+  "sig": "bd93c5ff41f6ca1c",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "koridor_05_0_0.wav",
+  "text": "She stood in the corridor, deciding.",
+  "dur": 2.76,
+  "price": 0.21
+ },
+ "ostatsya_00_0": {
+  "sig": "9795ed9a5c043bcb",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_00_0_0.wav",
+  "text": "I didn't walk into the light.",
+  "dur": 1.86,
+  "price": 0.17
+ },
+ "ostatsya_01_0": {
+  "sig": "2ff9bcb9e151b25e",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_01_0_0.wav",
+  "text": "Everything after that I know only from what they told me later, and from what stayed in scraps, and I still can't tell whose is whose.",
+  "dur": 10.83,
+  "price": 0.76
+ },
+ "ostatsya_02_0": {
+  "sig": "4f9e4c914728f17c",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_02_0_0.wav",
+  "text": "Four weeks. That's what they told me later: four weeks between that courtyard and this ceiling.",
+  "dur": 8.27,
+  "price": 0.54
+ },
+ "ostatsya_03_0": {
+  "sig": "017962834c304deb",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_03_0_0.wav",
+  "text": "The first week was an underwater kingdom. Nothing. Darkness with no up or down, and the feel of water or cotton, dense and warm, offering no resistance.",
+  "dur": 14.99,
+  "price": 0.86
+ },
+ "ostatsya_04_0": {
+  "sig": "8e739dc9a7ffd4de",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_04_0_0.wav",
+  "text": "Time didn't move. There was none of it there at all, neither long nor short.",
+  "dur": 6.75,
+  "price": 0.43
+ },
+ "ostatsya_05_0": {
+  "sig": "23af168d192f8e9b",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_05_0_0.wav",
+  "text": "Only sounds broke through from the world: I heard the monitor's beep like a distant bell, steady as a metronome, and someone's voice as if through deep water, where words lose their consonants.",
+  "dur": 17.41,
+  "price": 1.1
+ },
+ "ostatsya_06_0": {
+  "sig": "1501343232ccf7c7",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_06_0_0.wav",
+  "text": "Then a single white flash, the smell of bleach, and a stranger's palm on my wrist. And a blackout again.",
+  "dur": 10.37,
+  "price": 0.59
+ },
+ "ostatsya_07_0": {
+  "sig": "593a69965fd86cf6",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_07_0_0.wav",
+  "text": "The second week was fragments. Laughter, a track of sunlight on water, his jacket on the back of a chair, a hand. He himself wasn't there yet, only the clues the brain uses to piece a person together.",
+  "dur": 20.17,
+  "price": 1.14
+ },
+ "ostatsya_08_0": {
+  "sig": "8a5464d60da2a00f",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_08_0_0.wav",
+  "text": "And the fragments didn't fit right: his voice came out of a radio, his face flashed in the mirror of a shop window. That's how it is in dreams.",
+  "dur": 12.05,
+  "price": 0.81
+ },
+ "ostatsya_09_0": {
+  "sig": "b6ee419784a32f00",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_09_0_0.wav",
+  "text": "The third week was a life that never was. The dreams grew vivid and coherent, and for the first time all of him was there.",
+  "dur": 10.26,
+  "price": 0.7
+ },
+ "ostatsya_10_0": {
+  "sig": "1e9072df2e7a9548",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_10_0_0.wav",
+  "text": "A wedding. A white dress, rings, the scent of freesia. His fingers trembled as he slipped the ring on, and he said",
+  "dur": 12.07,
+  "price": 0.65
+ },
+ "ostatsya_10_1": {
+  "sig": "3dbec87e2ba66dfb",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_10_1_0.wav",
+  "text": "I promised, didn't I?",
+  "dur": 1.55,
+  "price": 0.12
+ },
+ "ostatsya_11_0": {
+  "sig": "d9cbfd76cfe96f4d",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_11_0_0.wav",
+  "text": "I didn't remember him promising. In the dream, I did.",
+  "dur": 4.91,
+  "price": 0.3
+ },
+ "ostatsya_12_0": {
+  "sig": "cec92e02e605aa29",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_12_0_0.wav",
+  "text": "Right after that, Cyprus. Blue sea, a white terrace, wine, his tan and his hair tousled by the wind.",
+  "dur": 12.01,
+  "price": 0.57
+ },
+ "ostatsya_13_0": {
+  "sig": "335dce6b032fd90c",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_13_0_0.wav",
+  "text": "There was one crack in paradise: I tried to take his picture and couldn't. The Polaroid showed only the sea; he wasn't in the frame. I pushed the thought away, and the dream gave me back my happy picture.",
+  "dur": 16.48,
+  "price": 1.16
+ },
+ "ostatsya_14_0": {
+  "sig": "890483887a592f7e",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_14_0_0.wav",
+  "text": "And one more thing: the wine had an odd aftertaste, like rubbing alcohol. I didn't stop to wonder where it came from.",
+  "dur": 8.86,
+  "price": 0.67
+ },
+ "ostatsya_15_0": {
+  "sig": "1ce800e4ae5620fe",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_15_0_0.wav",
+  "text": "The fourth week. First Brazil, carnival: samba, feathers, confetti, hot sweaty air, his palm pulling me through the crowd. I was certain I was living this life.",
+  "dur": 17.14,
+  "price": 0.91
+ },
+ "ostatsya_16_0": {
+  "sig": "2ba8b23bee0afa91",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_16_0_0.wav",
+  "text": "I didn't hear anyone coughing behind the music.",
+  "dur": 3.33,
+  "price": 0.27
+ },
+ "ostatsya_17_0": {
+  "sig": "5ef318ab05a1d84e",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_17_0_0.wav",
+  "text": "And at the very bottom of the carnival noise, Japan. Silence, pink-and-white petals, a park along a canal; we sat on a bench, and everything around us was completely quiet, as if the dream had worn itself out after the carnival.",
+  "dur": 21.5,
+  "price": 1.29
+ },
+ "ostatsya_18_0": {
+  "sig": "a66f7ab5425931d3",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_18_0_0.wav",
+  "text": "His hand rested on my belly.",
+  "dur": 2.49,
+  "price": 0.16
+ },
+ "ostatsya_18_1": {
+  "sig": "5714cdc39c72ec87",
+  "role": "ark",
+  "voice": "Iapetus",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_18_1_0.wav",
+  "text": "He hears everything",
+  "dur": 2.06,
+  "price": 0.11
+ },
+ "ostatsya_18_2": {
+  "sig": "7b887105e034a6ef",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_18_2_0.wav",
+  "text": "he said.",
+  "dur": 0.8,
+  "price": 0.05
+ },
+ "ostatsya_19_0": {
+  "sig": "fc7b7de1cb1cc560",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_19_0_0.wav",
+  "text": "I didn't understand who he meant.",
+  "dur": 2.34,
+  "price": 0.19
+ },
+ "ostatsya_20_0": {
+  "sig": "9ac62c27bc1a5d1e",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_20_0_0.wav",
+  "text": "And then from behind the trees, from beneath the rustle of cherry blossoms, came a thin child's voice. It was calling me by name.",
+  "dur": 11.71,
+  "price": 0.73
+ },
+ "ostatsya_21_0": {
+  "sig": "4433f17d3f1b70cf",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_21_0_0.wav",
+  "text": "A voice I had never heard before, yet knew at once, the way you know your own.",
+  "dur": 6.57,
+  "price": 0.45
+ },
+ "ostatsya_22_0": {
+  "sig": "d821db73fee86ac6",
+  "role": "rebenok",
+  "voice": "Leda",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_22_0_0.wav",
+  "text": "Mom. It's time. It's cold out there, and I'm waiting for you.",
+  "dur": 7.85,
+  "price": 0.35
+ },
+ "ostatsya_23_0": {
+  "sig": "af7816f9c96526eb",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_23_0_0.wav",
+  "text": "And the cherry blossoms began to fall. In an instant the whole park was a snow of petals, and through that snow, white bled through.",
+  "dur": 11.89,
+  "price": 0.75
+ },
+ "ostatsya_24_0": {
+  "sig": "2c1958c626934f75",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_24_0_0.wav",
+  "text": "Ceiling. Lights. Faces.",
+  "dur": 5.09,
+  "price": 0.14
+ },
+ "ostatsya_25_0": {
+  "sig": "dc47b6c45291bf30",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_25_0_0.wav",
+  "text": "I opened my eyes and drew my first breath through the tube, and screamed, or tried to: there was no voice. Panic, strangers' hands, someone holding me by the shoulders and saying",
+  "dur": 15.86,
+  "price": 1.01
+ },
+ "ostatsya_25_1": {
+  "sig": "ac00fb86ec884676",
+  "role": "vrach",
+  "voice": "Daniel",
+  "model": "elevenlabs-v4-tts",
+  "file": "ostatsya_25_1_0.wav",
+  "text": "shh, shh, that's it, it's all right.",
+  "dur": 3.04,
+  "price": 0.39
+ },
+ "ostatsya_26_0": {
+  "sig": "c36465aec7916b98",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_26_0_0.wav",
+  "text": "And one last thread woven in:",
+  "dur": 2.45,
+  "price": 0.17
+ },
+ "ostatsya_26_1": {
+  "sig": "320720712009d476",
+  "role": "meds",
+  "voice": "Alice",
+  "model": "elevenlabs-v4-tts",
+  "file": "ostatsya_26_1_0.wav",
+  "text": "She's breathing!",
+  "dur": 1.52,
+  "price": 0.18
+ },
+ "ostatsya_26_2": {
+  "sig": "688ff69534974a64",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_26_2_0.wav",
+  "text": "for a second I mistook that voice for the child's.",
+  "dur": 4.08,
+  "price": 0.29
+ },
+ "ostatsya_27_0": {
+  "sig": "ef8d18b5d1228dcc",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_27_0_0.wav",
+  "text": "After that, I came to in fits and starts.",
+  "dur": 4.08,
+  "price": 0.24
+ },
+ "ostatsya_28_0": {
+  "sig": "7b77e33168aba20f",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_28_0_0.wav",
+  "text": "The first time, panic. I reached out my hands, didn't understand where I was, tried to shout",
+  "dur": 8.08,
+  "price": 0.53
+ },
+ "ostatsya_28_1": {
+  "sig": "c2ba8d1292bc8327",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_28_1_0.wav",
+  "text": "Arkady",
+  "dur": 0.63,
+  "price": 0.04
+ },
+ "ostatsya_28_2": {
+  "sig": "332731b1c0c86a0e",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_28_2_0.wav",
+  "text": "and got only a rasp: there was a tube in my throat.",
+  "dur": 4.96,
+  "price": 0.29
+ },
+ "ostatsya_29_0": {
+  "sig": "439f222ae049814d",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_29_0_0.wav",
+  "text": "Then darkness.",
+  "dur": 1.59,
+  "price": 0.08
+ },
+ "ostatsya_30_0": {
+  "sig": "f051f4a293c17746",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_30_0_0.wav",
+  "text": "The second time was quieter. I heard Mom's voice:",
+  "dur": 4.21,
+  "price": 0.28
+ },
+ "ostatsya_30_1": {
+  "sig": "20a81cc2d989c9ea",
+  "role": "mama",
+  "voice": "Gacrux",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_30_1_0.wav",
+  "text": "Sveta, can you hear me?",
+  "dur": 2.04,
+  "price": 0.14
+ },
+ "ostatsya_31_0": {
+  "sig": "ad8fbef713fa3db5",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_31_0_0.wav",
+  "text": "Mom was beside me, hunched inward, as if trying to make herself smaller so she wouldn't frighten me. And for an instant I heard the child's whisper again:",
+  "dur": 13.81,
+  "price": 0.88
+ },
+ "ostatsya_31_1": {
+  "sig": "c9cf5e347f144bd4",
+  "role": "rebenok",
+  "voice": "Leda",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_31_1_0.wav",
+  "text": "Mom.",
+  "dur": 2.02,
+  "price": 0.03
+ },
+ "ostatsya_32_0": {
+  "sig": "7d3b4d4167fdcd87",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_32_0_0.wav",
+  "text": "I looked at Mom and forced out through the pain:",
+  "dur": 3.79,
+  "price": 0.28
+ },
+ "ostatsya_32_1": {
+  "sig": "704f3488ff079473",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_32_1_0.wav",
+  "text": "Arkady…",
+  "dur": 0.95,
+  "price": 0.04
+ },
+ "ostatsya_33_0": {
+  "sig": "0205baefb3805324",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_33_0_0.wav",
+  "text": "At first there was only light and beeping, with no names or dates. Then, fragments: the building, the car, the shots.",
+  "dur": 13.65,
+  "price": 0.67
+ },
+ "ostatsya_34_0": {
+  "sig": "d374dcc03363ffb8",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_34_0_0.wav",
+  "text": "Only on the second or third time, when Mom took my hand, did memory hit like an electric shock: Arkady, the shots, his body, the sirens, all at once.",
+  "dur": 15.15,
+  "price": 0.85
+ },
+ "ostatsya_35_0": {
+  "sig": "fa0a05fca95dc61e",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_35_0_0.wav",
+  "text": "I didn't scream or jerk away. I froze.",
+  "dur": 5.21,
+  "price": 0.22
+ },
+ "ostatsya_36_0": {
+  "sig": "ae56b5e1f33c6a7d",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_36_0_0.wav",
+  "text": "Mom saw me go rigid and said quietly",
+  "dur": 4.4,
+  "price": 0.21
+ },
+ "ostatsya_36_1": {
+  "sig": "97a73c1cd2ec7e55",
+  "role": "mama",
+  "voice": "Gacrux",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_36_1_0.wav",
+  "text": "You remember. Forgive me for not telling you right away. I thought if I didn't say it out loud…",
+  "dur": 7.87,
+  "price": 0.54
+ },
+ "ostatsya_37_0": {
+  "sig": "df9c8fdf046577ca",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_37_0_0.wav",
+  "text": "I gave a slight shake of my head, not at her words, only at the fact that words had been needed at all. Everything was already right before my eyes.",
+  "dur": 11.12,
+  "price": 0.84
+ },
+ "ostatsya_38_0": {
+  "sig": "ef2e9b7903bc9d0a",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_38_0_0.wav",
+  "text": "And then the whisper again. And this time it sounded not like an echo of a dream, but like an anchor: as long as someone inside me was calling",
+  "dur": 13.37,
+  "price": 0.81
+ },
+ "ostatsya_38_1": {
+  "sig": "8cccb8da1437a8e3",
+  "role": "rebenok",
+  "voice": "Leda",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_38_1_0.wav",
+  "text": "Mom",
+  "dur": 0.69,
+  "price": 0.02
+ },
+ "ostatsya_38_2": {
+  "sig": "d4889a8a405abc5b",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_38_2_0.wav",
+  "text": "I had no right to stay in that memory forever.",
+  "dur": 3.57,
+  "price": 0.27
+ },
+ "ostatsya_39_0": {
+  "sig": "88526162492e7d32",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_39_0_0.wav",
+  "text": "Then came neurology. Off the machine now, my voice hoarse, barely any feeling in my hands.",
+  "dur": 9.78,
+  "price": 0.51
+ },
+ "ostatsya_40_0": {
+  "sig": "18d0957ea334ffce",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_40_0_0.wav",
+  "text": "The neurologist said matter-of-factly",
+  "dur": 2.69,
+  "price": 0.21
+ },
+ "ostatsya_40_1": {
+  "sig": "303f61ee3ee171fa",
+  "role": "vrach",
+  "voice": "Daniel",
+  "model": "elevenlabs-v4-tts",
+  "file": "ostatsya_40_1_0.wav",
+  "text": "Let's try getting you upright. By hand, no machine.",
+  "dur": 3.84,
+  "price": 0.56
+ },
+ "ostatsya_41_0": {
+  "sig": "a3404547e054fc33",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_41_0_0.wav",
+  "text": "They sat me on the edge of the bed, that was already a victory. Then two nurses and Mom lifted me under the arms and around the waist.",
+  "dur": 11.24,
+  "price": 0.76
+ },
+ "ostatsya_42_0": {
+  "sig": "db81d4a3786c0b59",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_42_0_0.wav",
+  "text": "I was standing. The world swam; my ears buzzed.",
+  "dur": 5.28,
+  "price": 0.27
+ },
+ "ostatsya_43_0": {
+  "sig": "3dbb5c642f7db083",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_43_0_0.wav",
+  "text": "On the sixth second my legs buckled, and they eased me back down.",
+  "dur": 6.5,
+  "price": 0.37
+ },
+ "ostatsya_44_0": {
+  "sig": "4dfe670fd3141712",
+  "role": "vrach",
+  "voice": "Daniel",
+  "model": "elevenlabs-v4-tts",
+  "file": "ostatsya_44_0_0.wav",
+  "text": "We'll try again tomorrow",
+  "dur": 1.76,
+  "price": 0.26
+ },
+ "ostatsya_44_1": {
+  "sig": "00ee67e5eaa2abcf",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_44_1_0.wav",
+  "text": "the doctor said.",
+  "dur": 1.34,
+  "price": 0.1
+ },
+ "ostatsya_45_0": {
+  "sig": "57ec1a753cd0c2be",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_45_0_0.wav",
+  "text": "Mom sat beside me and held my hand tightly:",
+  "dur": 4.12,
+  "price": 0.25
+ },
+ "ostatsya_45_1": {
+  "sig": "5d943d9a3cd661a4",
+  "role": "mama",
+  "voice": "Gacrux",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_45_1_0.wav",
+  "text": "You stood. Even if only for ten seconds.",
+  "dur": 4.34,
+  "price": 0.23
+ },
+ "ostatsya_46_0": {
+  "sig": "346710d4458493fa",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_46_0_0.wav",
+  "text": "I can't feel anything",
+  "dur": 2.02,
+  "price": 0.12
+ },
+ "ostatsya_46_1": {
+  "sig": "f0bc6521a9848ae3",
+  "role": "narr",
+  "voice": "Alnilam",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_46_1_0.wav",
+  "text": "I whispered.",
+  "dur": 0.69,
+  "price": 0.07
+ },
+ "ostatsya_46_2": {
+  "sig": "e17ee62141eae0fe",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_46_2_0.wav",
+  "text": "As if I'm not even here.",
+  "dur": 1.8,
+  "price": 0.14
+ },
+ "ostatsya_47_0": {
+  "sig": "43bb8268575eae67",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_47_0_0.wav",
+  "text": "Mom laid her palm on my knee:",
+  "dur": 2.48,
+  "price": 0.17
+ },
+ "ostatsya_47_1": {
+  "sig": "02833d65aa185fc6",
+  "role": "mama",
+  "voice": "Gacrux",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_47_1_0.wav",
+  "text": "Feel this. You're here.",
+  "dur": 2.23,
+  "price": 0.14
+ },
+ "ostatsya_48_0": {
+  "sig": "5e8c94dd6cdd9d95",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_48_0_0.wav",
+  "text": "And again, a quiet whisper:",
+  "dur": 2.75,
+  "price": 0.16
+ },
+ "ostatsya_48_1": {
+  "sig": "c9cf5e347f144bd4",
+  "role": "rebenok",
+  "voice": "Leda",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_48_1_0.wav",
+  "text": "Mom.",
+  "dur": 2.16,
+  "price": 0.03
+ },
+ "ostatsya_48_2": {
+  "sig": "86676984a7cbfae7",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_48_2_0.wav",
+  "text": "I flinched and said nothing.",
+  "dur": 2.54,
+  "price": 0.16
+ },
+ "ostatsya_49_0": {
+  "sig": "bd76a9a2ae50b8fa",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_49_0_0.wav",
+  "text": "In my third month in the hospital, I started getting sick in the mornings. The nurse gave me a long look and wheeled me down for an ultrasound.",
+  "dur": 10.47,
+  "price": 0.81
+ },
+ "ostatsya_50_0": {
+  "sig": "5077316b639a6085",
+  "role": "vrach_uzi",
+  "voice": "Matilda",
+  "model": "elevenlabs-v4-tts",
+  "file": "ostatsya_50_0_0.wav",
+  "text": "A boy",
+  "dur": 0.88,
+  "price": 0.06
+ },
+ "ostatsya_50_1": {
+  "sig": "00ee67e5eaa2abcf",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_50_1_0.wav",
+  "text": "the doctor said.",
+  "dur": 1.07,
+  "price": 0.1
+ },
+ "ostatsya_50_2": {
+  "sig": "ac5e2b83b871fc2d",
+  "role": "vrach_uzi",
+  "voice": "Matilda",
+  "model": "elevenlabs-v4-tts",
+  "file": "ostatsya_50_2_0.wav",
+  "text": "Twelve weeks along.",
+  "dur": 1.6,
+  "price": 0.21
+ },
+ "ostatsya_51_0": {
+  "sig": "59d54cab28e68c30",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_51_0_0.wav",
+  "text": "I lay there counting: November, December, January. All this time, a separate life had been going on inside me, and nobody had noticed.",
+  "dur": 12.8,
+  "price": 0.76
+ },
+ "ostatsya_52_0": {
+  "sig": "ab4005c48c073657",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_52_0_0.wav",
+  "text": "The next day two people walked into the ward: a tall man in a dark suit and an older woman in a blue dress with pearls, neither of them quite thawed from the frost outside, neither knowing what to do with their hands.",
+  "dur": 18.25,
+  "price": 1.23
+ },
+ "ostatsya_53_0": {
+  "sig": "7da1ef4fb4d1fdd9",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_53_0_0.wav",
+  "text": "We're Arkady's parents",
+  "dur": 1.91,
+  "price": 0.13
+ },
+ "ostatsya_53_1": {
+  "sig": "0826c7095ccb785d",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_53_1_0.wav",
+  "text": "the man said.",
+  "dur": 0.89,
+  "price": 0.08
+ },
+ "ostatsya_53_2": {
+  "sig": "272a7a95a84dcc51",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_53_2_0.wav",
+  "text": "He managed to tell us about you.",
+  "dur": 1.96,
+  "price": 0.19
+ },
+ "ostatsya_54_0": {
+  "sig": "806883f0316f5ecf",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_54_0_0.wav",
+  "text": "The woman perched on the edge of a chair without taking off her gloves.",
+  "dur": 5.14,
+  "price": 0.41
+ },
+ "ostatsya_54_1": {
+  "sig": "824174b942bc0a8f",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_54_1_0.wav",
+  "text": "We'll take care of everything",
+  "dur": 1.39,
+  "price": 0.17
+ },
+ "ostatsya_54_2": {
+  "sig": "0826c7095ccb785d",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_54_2_0.wav",
+  "text": "the man said.",
+  "dur": 1.37,
+  "price": 0.08
+ },
+ "ostatsya_54_3": {
+  "sig": "92446e340167771b",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_54_3_0.wav",
+  "text": "Doctors, money. Whatever's needed.",
+  "dur": 2.96,
+  "price": 0.2
+ },
+ "ostatsya_55_0": {
+  "sig": "345670a0923a7646",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_55_0_0.wav",
+  "text": "I looked at them and stayed silent. I wasn't refusing, I just didn't know what you say to something like that.",
+  "dur": 8.61,
+  "price": 0.63
+ },
+ "ostatsya_56_0": {
+  "sig": "6273315fd8e5edc5",
+  "role": "mater",
+  "voice": "Gacrux",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_56_0_0.wav",
+  "text": "What will you name him?",
+  "dur": 2.35,
+  "price": 0.14
+ },
+ "ostatsya_56_1": {
+  "sig": "6a00cdd54c646e2a",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_56_1_0.wav",
+  "text": "the woman asked.",
+  "dur": 1.54,
+  "price": 0.1
+ },
+ "ostatsya_56_2": {
+  "sig": "c2ba8d1292bc8327",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_56_2_0.wav",
+  "text": "Arkady",
+  "dur": 1.04,
+  "price": 0.04
+ },
+ "ostatsya_56_3": {
+  "sig": "2631d107a32bf200",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_56_3_0.wav",
+  "text": "I said. It was the only thing I said during the entire conversation.",
+  "dur": 5.71,
+  "price": 0.39
+ },
+ "ostatsya_57_0": {
+  "sig": "15f4cd9185f25b9b",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_57_0_0.wav",
+  "text": "I found out about their first visit later, from Mom, and not right away.",
+  "dur": 5.87,
+  "price": 0.41
+ },
+ "ostatsya_58_0": {
+  "sig": "77fd44346bf9915f",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_58_0_0.wav",
+  "text": "They had come while I was lying under the machine, understanding nothing: they looked through the glass, spoke with the doctor, left an envelope for the doctors and an envelope for Mom, and left.",
+  "dur": 14.92,
+  "price": 1.11
+ },
+ "ostatsya_59_0": {
+  "sig": "02f9d360b4e86f93",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_59_0_0.wav",
+  "text": "This time they didn't leave any money. It was a different conversation.",
+  "dur": 5.93,
+  "price": 0.41
+ },
+ "ostatsya_60_0": {
+  "sig": "a9f504f1b0451b6b",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_60_0_0.wav",
+  "text": "Kostya and Olya came together, bringing mandarins. There weren't many, eight or so: they each ate one and left the rest for me. Olya peeled hers and dropped the rinds into the bin by the bed; Kostya said nothing and looked out the window.",
+  "dur": 19.96,
+  "price": 1.35
+ },
+ "ostatsya_61_0": {
+  "sig": "f3627f6d96bfc5c2",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_61_0_0.wav",
+  "text": "They always left arm in arm. I watched them go and felt nothing bad, only that everything would be different now.",
+  "dur": 10.99,
+  "price": 0.64
+ },
+ "ostatsya_62_0": {
+  "sig": "6055b4e8bf4b1d6a",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_62_0_0.wav",
+  "text": "After the neurology ward I wasn't discharged home, but to a sanatorium, to recover from a severe wound and a coma.",
+  "dur": 9.46,
+  "price": 0.65
+ },
+ "ostatsya_63_0": {
+  "sig": "eec3ab96d9a53eae",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_63_0_0.wav",
+  "text": "The treatments were simple: massage, therapeutic exercise, physical therapy, mud baths. And Mom worked with me on buttons and spoons: fasteners, spoons, buttons, one a day.",
+  "dur": 19.36,
+  "price": 0.98
+ },
+ "ostatsya_64_0": {
+  "sig": "ac8604270f515510",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_64_0_0.wav",
+  "text": "I arrived at the sanatorium with a walker and left with a cane.",
+  "dur": 4.36,
+  "price": 0.36
+ },
+ "ostatsya_65_0": {
+  "sig": "8b3b35a35877ddb2",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_65_0_0.wav",
+  "text": "At home it was like the hospital, only the walls were my own. Mom fed me, took me to the clinic, and made me walk",
+  "dur": 10.12,
+  "price": 0.64
+ },
+ "ostatsya_65_1": {
+  "sig": "17615144d6d515e0",
+  "role": "mama",
+  "voice": "Gacrux",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_65_1_0.wav",
+  "text": "to the corner and back",
+  "dur": 2.13,
+  "price": 0.13
+ },
+ "ostatsya_65_2": {
+  "sig": "1b9a8cb59abf50e0",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_65_2_0.wav",
+  "text": "a little farther every day.",
+  "dur": 2.01,
+  "price": 0.16
+ },
+ "ostatsya_66_0": {
+  "sig": "c47015c195f65f86",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_66_0_0.wav",
+  "text": "By then I was already about four months pregnant. My belly was only just beginning to show.",
+  "dur": 7.08,
+  "price": 0.52
+ },
+ "ostatsya_67_0": {
+  "sig": "7a15e7ad16a91db4",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_67_0_0.wav",
+  "text": "In mid-July my son was born. Arkady.",
+  "dur": 4.55,
+  "price": 0.21
+ },
+ "ostatsya_68_0": {
+  "sig": "12c988b205425b6e",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_68_0_0.wav",
+  "text": "I dropped out of university and never re-enrolled. History waited and took no offense.",
+  "dur": 8.33,
+  "price": 0.49
+ },
+ "ostatsya_69_0": {
+  "sig": "46e43e1d5af126b5",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_69_0_0.wav",
+  "text": "Back then, at seventeen, I hadn't entered the history faculty out of any love for history. Mom had insisted: not just anyone studies there, they have serious boys and girls from good families, you'll find yourself a husband there too. I gave in. Now I know it was foolish: it wasn't my choice and it wasn't who I was.",
+  "dur": 24.21,
+  "price": 1.8
+ },
+ "ostatsya_70_0": {
+  "sig": "1c769b7c3031e292",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_70_0_0.wav",
+  "text": "Arkady's parents owned a small chain of gas stations, three of them on the way out of Moscow, a warehouse, two cash offices.",
+  "dur": 9.84,
+  "price": 0.71
+ },
+ "ostatsya_71_0": {
+  "sig": "81b2da207a5344f5",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_71_0_0.wav",
+  "text": "They mentioned to me once over tea that they needed a chief accountant, and couldn't find a good one, whoever they hired, it never worked out. I nodded and thought: here's my chance, not just to sit at home with my son, but to have real work: to be useful and stay busy, like everyone else.",
+  "dur": 23.14,
+  "price": 1.65
+ },
+ "ostatsya_72_0": {
+  "sig": "1878b4d118f1358d",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_72_0_0.wav",
+  "text": "Three months of correspondence courses. And a modem: I discovered the internet right around then and stayed up late with it while my son slept, everything was already spelled out on the accounting forums, you just had to ask and do it.",
+  "dur": 16.97,
+  "price": 1.33
+ },
+ "ostatsya_73_0": {
+  "sig": "acf54cef247b3778",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_73_0_0.wav",
+  "text": "Mom called it a passing fancy and waited for me to tire of it.",
+  "dur": 4.41,
+  "price": 0.36
+ },
+ "ostatsya_74_0": {
+  "sig": "853aae05806bf050",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_74_0_0.wav",
+  "text": "Six months after giving birth, I started there as chief accountant. And I pulled it off, not right away and not brilliantly, but I pulled it off.",
+  "dur": 11.81,
+  "price": 0.83
+ },
+ "ostatsya_75_0": {
+  "sig": "2986514893f49651",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_75_0_0.wav",
+  "text": "I ended up with just the one life, and all of it was about my son. Men came and went; I held on to no one and regretted no one.",
+  "dur": 11.49,
+  "price": 0.72
+ },
+ "ostatsya_76_0": {
+  "sig": "6680a33f0c66e811",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_76_0_0.wav",
+  "text": "Olya and Kostya lived nearby. A year later they had a girl, and another year after that, a boy. We helped each other out: they picked my son up from preschool, and I watched theirs when Kostya was away on trips.",
+  "dur": 15.57,
+  "price": 1.2
+ },
+ "ostatsya_77_0": {
+  "sig": "f1f3a5c25ed6a170",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_77_0_0.wav",
+  "text": "After college Kostya joined a civil aviation unit and traveled all over the country, for a week at a time, sometimes two. He'd come back smelling of kerosene and scrub his hands the same way he used to in the garage, and still couldn't get it off.",
+  "dur": 18.73,
+  "price": 1.4
+ },
+ "ostatsya_78_0": {
+  "sig": "99e35c7903a0ff7f",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_78_0_0.wav",
+  "text": "At first he drove his father's old Lada. Then he bought one of his own, old, too, but well kept: he washed it in the courtyard and talked to it as if it were alive.",
+  "dur": 13.44,
+  "price": 0.93
+ },
+ "ostatsya_79_0": {
+  "sig": "7bb2c233a989b4f2",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_79_0_0.wav",
+  "text": "About three years later another car appeared, a big Japanese one. On the rear window was a yellow diamond with two little figures, Baby on Board.",
+  "dur": 12.61,
+  "price": 0.83
+ },
+ "ostatsya_79_1": {
+  "sig": "a3e07a0b33d3199b",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_79_1_0.wav",
+  "text": "Kostya drove my son and me out to the dacha, and his driving was so steady that I fell asleep in the back seat: for the first time in years, I didn't have to watch the road.",
+  "dur": 14.5,
+  "price": 0.98
+ },
+ "ostatsya_80_0": {
+  "sig": "6a4a0c3fb9b200e1",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_80_0_0.wav",
+  "text": "I got my license too. Not out of any love for cars, just so I could get around on my own without waiting on anyone. I bought a gray Peugeot, small, boring, the kind women buy when they don't want to think about their car. I parked poorly, drove slowly, and was glad of it.",
+  "dur": 23.39,
+  "price": 1.54
+ },
+ "ostatsya_81_0": {
+  "sig": "2537442e6710276e",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_81_0_0.wav",
+  "text": "People often tell me I'm strong. I'm not strong. I just had somewhere to come back to.",
+  "dur": 6.87,
+  "price": 0.49
+ },
+ "ostatsya_82_0": {
+  "sig": "40c7cbb85dba0009",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_82_0_0.wav",
+  "text": "And something to come back for.",
+  "dur": 2.62,
+  "price": 0.18
+ },
+ "ostatsya_83_0": {
+  "sig": "73ddaa1c0fc4323f",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_83_0_0.wav",
+  "text": "I had always known where: Mom, my room, the table by the window, the cup on the table. I found out why in mid-July, when he cried out before I even had time to be afraid.",
+  "dur": 17.05,
+  "price": 0.97
+ },
+ "ostatsya_84_0": {
+  "sig": "4ceec9473d7e8aac",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_84_0_0.wav",
+  "text": "Afterward I often wondered whether I had made the right choice back then. Not in the corridor, there I didn't choose, I simply couldn't make myself leave. Earlier: when I went to the club, when I got into his car, when I said",
+  "dur": 18.41,
+  "price": 1.28
+ },
+ "ostatsya_84_1": {
+  "sig": "a97e9984526925ca",
+  "role": "sveta",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_84_1_0.wav",
+  "text": "yes.",
+  "dur": 0.9,
+  "price": 0.03
+ },
+ "ostatsya_85_0": {
+  "sig": "06b41c088654e8f6",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_85_0_0.wav",
+  "text": "If I had stayed in the light back then, it all would have been shorter. And none of this would have existed: not my son, not these years, not the gray hair I now dye over.",
+  "dur": 14.49,
+  "price": 0.97
+ },
+ "ostatsya_86_0": {
+  "sig": "21abe113ab59af0d",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_86_0_0.wav",
+  "text": "I won't say it was all for the best. Not all of it. But none of what happened was for nothing: the club, the envelopes, the fear, the four weeks in the dark.",
+  "dur": 13.79,
+  "price": 0.89
+ },
+ "ostatsya_87_0": {
+  "sig": "55faf2f8982340d2",
+  "role": "sveta_narr",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts",
+  "file": "ostatsya_87_0_0.wav",
+  "text": "I made the right choice. Not because what came after was easy, but because there was an after.",
+  "dur": 7.81,
+  "price": 0.54
+ },
+ "uiti_00_0": {
+  "sig": "bc424bccaaa23944",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_00_0_0.wav",
+  "text": "She rose. That's what they told me later: she rose, and that was it.",
+  "dur": 6.62,
+  "price": 0.39
+ },
+ "uiti_01_0": {
+  "sig": "0562a54e28e7b259",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_01_0_0.wav",
+  "text": "I don't know what she saw there at the end of the corridor. I only know that she chose to leave, and that Moscow had two more dead that day.",
+  "dur": 9.99,
+  "price": 0.8
+ },
+ "uiti_02_0": {
+  "sig": "6c96f8fa3f87fedc",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_02_0_0.wav",
+  "text": "The funerals were in late November, with snow already on the ground. Both on the same day.",
+  "dur": 7.0,
+  "price": 0.51
+ },
+ "uiti_03_0": {
+  "sig": "5eb65052d9639ddc",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_03_0_0.wav",
+  "text": "The graves ended up side by side. His parents and her Mom decided that, and there was no one to argue with them.",
+  "dur": 8.02,
+  "price": 0.64
+ },
+ "uiti_04_0": {
+  "sig": "e1b705f841fd8951",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_04_0_0.wav",
+  "text": "Not many people came. Olya and I stood a little to one side, hand in hand, and no one tried to part us.",
+  "dur": 8.13,
+  "price": 0.59
+ },
+ "uiti_05_0": {
+  "sig": "1637ab47e6ac57d8",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_05_0_0.wav",
+  "text": "Her Mom stood alone in a black headscarf, holding her back straight, the way people hold themselves when there's nothing left to hold on to.",
+  "dur": 9.21,
+  "price": 0.8
+ },
+ "uiti_06_0": {
+  "sig": "d2971982095eb93c",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_06_0_0.wav",
+  "text": "His parents came just that once and left before everyone else. They knew more about her than we did: he had had time to tell them.",
+  "dur": 10.38,
+  "price": 0.74
+ },
+ "uiti_07_0": {
+  "sig": "84171a7bbaf62b36",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_07_0_0.wav",
+  "text": "Then came the search. Not at our place, at hers: Sveta's room was turned upside down, drawers pulled out, bedding stripped, books, notebooks, and hairpins scattered on the floor.",
+  "dur": 15.44,
+  "price": 1.01
+ },
+ "uiti_08_0": {
+  "sig": "a6ed3f22b2a5ac01",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_08_0_0.wav",
+  "text": "They took the tea tin, with the money, with the envelopes, and carried it off. Her Mom found out about those envelopes not from her daughter, but from the investigator.",
+  "dur": 12.96,
+  "price": 0.96
+ },
+ "uiti_09_0": {
+  "sig": "47ff66f4be21a63b",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_09_0_0.wav",
+  "text": "She stood in the doorway of her apartment and watched strangers carry her daughter out in boxes.",
+  "dur": 6.41,
+  "price": 0.55
+ },
+ "uiti_10_0": {
+  "sig": "c8567e023adb2f28",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_10_0_0.wav",
+  "text": "I was nineteen, and I had nothing to my name but my two hands. He had a car, an apartment, and money, and that had been enough. I made myself a promise: next time, I would be the one with the means.",
+  "dur": 16.53,
+  "price": 1.13
+ },
+ "uiti_11_0": {
+  "sig": "d1bc2546fca7b0fe",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_11_0_0.wav",
+  "text": "I had known planes and cars since I was a boy, and that's where I started: first other people's engines, then my own. Nobody gave me a leg up, I just worked, and the work paid off.",
+  "dur": 15.56,
+  "price": 1.02
+ },
+ "uiti_12_0": {
+  "sig": "f830c516526aae4e",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_12_0_0.wav",
+  "text": "Olya didn't ask for details. All she knew was that I came home late and there was money in the house. She asked no questions, and I was grateful to her for it.",
+  "dur": 12.04,
+  "price": 0.9
+ },
+ "uiti_13_0": {
+  "sig": "01017a35bddd13b9",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_13_0_0.wav",
+  "text": "A year later Olya and I had a daughter. We named her Sveta. Olya wanted it, and I didn't argue.",
+  "dur": 7.81,
+  "price": 0.54
+ },
+ "uiti_14_0": {
+  "sig": "bc21ebac0e01ea38",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_14_0_0.wav",
+  "text": "Sometimes Olya would say",
+  "dur": 2.47,
+  "price": 0.14
+ },
+ "uiti_14_1": {
+  "sig": "889e70b535bba4c3",
+  "role": "olya",
+  "voice": "Leda",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_14_1_0.wav",
+  "text": "the second Sveta",
+  "dur": 1.55,
+  "price": 0.1
+ },
+ "uiti_14_2": {
+  "sig": "458309f030ec4827",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_14_2_0.wav",
+  "text": "without even noticing what she'd said.",
+  "dur": 2.37,
+  "price": 0.22
+ },
+ "uiti_15_0": {
+  "sig": "57e5f23817d1a8a0",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_15_0_0.wav",
+  "text": "The years went by all at once, somehow. I filled out, thickened through the neck, started saying",
+  "dur": 8.98,
+  "price": 0.55
+ },
+ "uiti_15_1": {
+  "sig": "f96d9e19f8925ede",
+  "role": "kostya",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_15_1_0.wav",
+  "text": "in our day",
+  "dur": 0.87,
+  "price": 0.06
+ },
+ "uiti_15_2": {
+  "sig": "51379e270a1d3e7c",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_15_2_0.wav",
+  "text": "and argued less and less.",
+  "dur": 2.23,
+  "price": 0.15
+ },
+ "uiti_16_0": {
+  "sig": "7338673defa30020",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_16_0_0.wav",
+  "text": "I had a big new car. I parked it outside the entrance, neither worrying about it nor taking any pride in it: just a thing to get around in.",
+  "dur": 11.1,
+  "price": 0.79
+ },
+ "uiti_17_0": {
+  "sig": "43903cda98b51c39",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_17_0_0.wav",
+  "text": "When our daughter was about five, she asked why we'd given her that name. We told her the truth as it was and took her to the cemetery.",
+  "dur": 10.22,
+  "price": 0.77
+ },
+ "uiti_18_0": {
+  "sig": "fcf72a17f6958af4",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_18_0_0.wav",
+  "text": "It was spring; the snow had melted, leaving old leaves and grit on the graves. We brought two small trowels and scraped the granite until it was clean.",
+  "dur": 10.95,
+  "price": 0.86
+ },
+ "uiti_19_0": {
+  "sig": "db833760bc43348f",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_19_0_0.wav",
+  "text": "Our daughter stood beside us with a trowel in her hand. Her face wasn't childlike at all, it had the look children get when they've been told the unvarnished truth.",
+  "dur": 11.03,
+  "price": 0.93
+ },
+ "uiti_20_0": {
+  "sig": "c92a837d86ae3bbe",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_20_0_0.wav",
+  "text": "Two stones stand side by side. On one, lettered in gold: Arkady, 06.08.1965, 12.11.1996. On the other, a large gold S followed by small letters, veta, and in spring you can see the whole of it: you can only make out the name if you already know what it says. That was how her Mom wanted it:",
+  "dur": 28.93,
+  "price": 1.65
+ },
+ "uiti_20_1": {
+  "sig": "4df19128b9d61f9e",
+  "role": "mama",
+  "voice": "Gacrux",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_20_1_0.wav",
+  "text": "Let it just be Sveta.",
+  "dur": 1.78,
+  "price": 0.12
+ },
+ "uiti_21_0": {
+  "sig": "36b7b38b6d649390",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_21_0_0.wav",
+  "text": "Our daughter believes the first Sveta is her guardian angel. I don't talk her out of it. Sometimes I believe it myself.",
+  "dur": 8.79,
+  "price": 0.68
+ },
+ "uiti_22_0": {
+  "sig": "6d065e61e4e14f68",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_22_0_0.wav",
+  "text": "Sveta stayed young. She is eighteen forever, and her autumn is forever that same one: ninety-six, wet leaves on the pavement, rain, the courtyard, an autumn without end and without winter.",
+  "dur": 18.06,
+  "price": 1.07
+ },
+ "uiti_23_0": {
+  "sig": "9d8ccf45323b4618",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_23_0_0.wav",
+  "text": "Sometimes I envy her, and am immediately ashamed of myself.",
+  "dur": 5.49,
+  "price": 0.34
+ },
+ "uiti_24_0": {
+  "sig": "cc2d5bd7900a1a00",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_24_0_0.wav",
+  "text": "She died at eighteen, before she'd made a single mistake you have to pay for. It fell to me to keep living, and I have already paid my dues for half of those years.",
+  "dur": 13.33,
+  "price": 0.93
+ },
+ "uiti_25_0": {
+  "sig": "5727e6a93eb68937",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_25_0_0.wav",
+  "text": "You can't compare the two, and there is nothing here to envy. Still, sometimes I think: she never had to find out what comes after. And I did.",
+  "dur": 12.61,
+  "price": 0.81
+ },
+ "uiti_26_0": {
+  "sig": "30a0a8a5ade6133e",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_26_0_0.wav",
+  "text": "Sometimes I think the whole point of her life was to bring Olya and me together. Olya says that's foolish.",
+  "dur": 8.05,
+  "price": 0.6
+ },
+ "uiti_27_0": {
+  "sig": "348e9030043834fc",
+  "role": "kostya_narr",
+  "voice": "Rasalgethi",
+  "model": "gemini-3.8-flash-tts",
+  "file": "uiti_27_0_0.wav",
+  "text": "I don't know. I think so all the same.",
+  "dur": 2.86,
+  "price": 0.22
+ }
+}

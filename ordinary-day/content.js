@@ -65,7 +65,7 @@ window.VN = {
   }
  ],
  "crMusic": "",
- "voVer": 0,
+ "voVer": 3255369809,
  "avm": "",
  "music": {
   "main": "audio/sveta_main.mp3"
@@ -181,38 +181,56 @@ window.VN = {
    "bg": "img/f01_room_morning.webp",
    "pages": [
     {
-     "tx": "Eight in the morning. The alarm clock on the pillow was rattling as if it were getting paid for it."
+     "tx": "Eight in the morning. The alarm clock on the pillow was rattling as if it were getting paid for it.",
+     "vo": "audio/vo/utro_00_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "Sveta groped for it without opening her eyes and pressed the button. The silence that followed was almost delicious."
+     "tx": "Sveta groped for it without opening her eyes and pressed the button. The silence that followed was almost delicious.",
+     "vo": "audio/vo/utro_01_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Outside the window—a gray October morning and nine-storey panel blocks, wet from the night’s rain. The poplar under the window still held its yellow leaves, and somewhere behind the building they were burning leaves: the smoke hung in the air in layers.",
-     "bg": "img/f01_room_window.webp"
+     "bg": "img/f01_room_window.webp",
+     "vo": "audio/vo/utro_02_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "A carpet hung on the wall, a sideboard full of cut glass, a Rubin television set that only came on at the third click.",
-     "bg": "img/f01_room_stand.webp"
+     "bg": "img/f01_room_stand.webp",
+     "vo": "audio/vo/utro_03_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "An apartment like any other: a nine-storey panel block, a courtyard like any courtyard, a poplar under the window. Yet the university wasn’t a local one. The history faculty—you don’t just get in there from a courtyard like that.",
-     "bg": "img/f01_room_stand.webp"
+     "bg": "img/f01_room_stand.webp",
+     "vo": "audio/vo/utro_04_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Mom worked at the ministry—in the railways department—and a single phone call from her settled more than other parents’ money did. Sveta tried not to think about that.",
-     "bg": "img/f01_room_stand.webp"
+     "bg": "img/f01_room_stand.webp",
+     "vo": "audio/vo/utro_05_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Eighteen years old, first year, the second month of living on her own. Well, almost on her own.",
-     "bg": "img/f01_room_morning.webp"
+     "bg": "img/f01_room_morning.webp",
+     "vo": "audio/vo/utro_06_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Sveta sat up on the unfolded sofa and stretched. Tuesday. That meant history this morning, and in the evening…",
-     "bg": "img/f01_room_morning.webp"
+     "bg": "img/f01_room_morning.webp",
+     "vo": "audio/vo/utro_07_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "She didn’t let herself finish the thought. She just got up and went to wash.",
-     "bg": "img/f01_room_morning.webp"
+     "bg": "img/f01_room_morning.webp",
+     "vo": "audio/vo/utro_08_0.mp3",
+     "vwho": "narr"
     }
    ]
   },
@@ -224,25 +242,39 @@ window.VN = {
    "bg": "img/f02_kitchen_breakfast.webp",
    "pages": [
     {
-     "tx": "The kitchen smelled of semolina porridge and milk just barely scalded. Mom had already left: on the table lay a note, and pinned under it a fifty-ruble bill."
+     "tx": "The kitchen smelled of semolina porridge and milk just barely scalded. Mom had already left: on the table lay a note, and pinned under it a fifty-ruble bill.",
+     "vo": "audio/vo/kuhnya_00_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "“Be home by nine. Love, Mom.”"
+     "tx": "“Be home by nine. Love, Mom.”",
+     "vo": "audio/vo/kuhnya_01_0.mp3",
+     "vwho": "mama"
     },
     {
-     "tx": "The note was written on the back of an official form: Mom never threw out good paper."
+     "tx": "The note was written on the back of an official form: Mom never threw out good paper.",
+     "vo": "audio/vo/kuhnya_02_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "Sveta sat down at the table, pulled the plate toward her, and opened her notebook."
+     "tx": "Sveta sat down at the table, pulled the plate toward her, and opened her notebook.",
+     "vo": "audio/vo/kuhnya_03_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "History notes. Three sheets, half of them in someone else’s handwriting."
+     "tx": "History notes. Three sheets, half of them in someone else’s handwriting.",
+     "vo": "audio/vo/kuhnya_04_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "The tea in its glass holder burned her fingers. Out in the courtyard someone was stubbornly trying to start an old Lada, and it would not catch."
+     "tx": "The tea in its glass holder burned her fingers. Out in the courtyard someone was stubbornly trying to start an old Lada, and it would not catch.",
+     "vo": "audio/vo/kuhnya_05_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "It was going to be a long day: classes, then a shift. Beyond that, she tried not to plan."
+     "tx": "It was going to be a long day: classes, then a shift. Beyond that, she tried not to plan.",
+     "vo": "audio/vo/kuhnya_06_0.mp3",
+     "vwho": "narr"
     }
    ]
   },
@@ -255,31 +287,45 @@ window.VN = {
    "pages": [
     {
      "tx": "At five to nine Sveta stepped out of the entrance. In the courtyard they were burning leaves, and the smoke hung in the air in layers. Slush squelched underfoot, though she could leave her jacket unbuttoned: it hadn’t turned cold yet.",
-     "bg": "img/f01_yard_walk.webp"
+     "bg": "img/f01_yard_walk.webp",
+     "vo": "audio/vo/doroga_00_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "The university was six stops away by trolleybus. Fifteen minutes, assuming there was no traffic. First class was at half past nine, so she had time to spare.",
-     "bg": "img/f01_yard_walk.webp"
+     "bg": "img/f01_yard_walk.webp",
+     "vo": "audio/vo/doroga_01_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "The trolleybus arrived half empty. Sveta took a double seat by the window and set her bag beside her.",
-     "bg": "img/f03a_tram_salon_morning.webp"
+     "bg": "img/f03a_tram_salon_morning.webp",
+     "vo": "audio/vo/doroga_02_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "She punched her ticket in the ticket punch—it clicked as if it were stamping the whole day.",
-     "bg": "img/f03a_tram_salon_morning.webp"
+     "bg": "img/f03a_tram_salon_morning.webp",
+     "vo": "audio/vo/doroga_03_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Outside the window drifted shop windows, kiosks, bare trees, and black, sodden leaves under the wheels.",
-     "bg": "img/f03a_tram_salon_morning.webp"
+     "bg": "img/f03a_tram_salon_morning.webp",
+     "vo": "audio/vo/doroga_04_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "At the third stop people crowded aboard, and the empty seat beside her was taken right away.",
-     "bg": "img/f03a_tram_salon_morning.webp"
+     "bg": "img/f03a_tram_salon_morning.webp",
+     "vo": "audio/vo/doroga_05_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "For now, just riding.",
-     "bg": "img/f03a_tram_salon_morning.webp"
+     "bg": "img/f03a_tram_salon_morning.webp",
+     "vo": "audio/vo/doroga_06_0.mp3",
+     "vwho": "narr"
     }
    ]
   },
@@ -291,26 +337,50 @@ window.VN = {
    "bg": "img/f03_lecture.webp",
    "pages": [
     {
-     "tx": "The lecture room on the third floor smelled of chalk and wet coats. Condensation ran down the windows; the radiator beneath them clicked every other beat."
+     "tx": "The lecture room on the third floor smelled of chalk and wet coats. Condensation ran down the windows; the radiator beneath them clicked every other beat.",
+     "vo": "audio/vo/lekciya_00_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "The lecturer ran his pointer across the map, speaking of perestroika as if reading a dispatch from the front."
+     "tx": "The lecturer ran his pointer across the map, speaking of perestroika as if reading a dispatch from the front.",
+     "vo": "audio/vo/lekciya_01_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Sveta took notes on every other line. Half the group was dozing; the other half was doodling in their notebooks.",
-     "bg": "img/f03_lecture_back.webp"
+     "bg": "img/f03_lecture_back.webp",
+     "vo": "audio/vo/lekciya_02_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "She caught herself staring out the window—she had been at it for three minutes already.",
-     "bg": "img/f03_lecture_back.webp"
+     "bg": "img/f03_lecture_back.webp",
+     "vo": "audio/vo/lekciya_03_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "“Svetlanova, are you with us?” the lecturer asked without turning around.",
-     "bg": "img/f03_lecture_back.webp"
+     "bg": "img/f03_lecture_back.webp",
+     "vo": [
+      "audio/vo/lekciya_04_0.mp3",
+      "audio/vo/lekciya_04_1.mp3"
+     ],
+     "vwho": [
+      "prep",
+      "narr"
+     ]
     },
     {
      "tx": "“I’m with you,” Sveta said, though she wasn’t sure.",
-     "bg": "img/f03_lecture.webp"
+     "bg": "img/f03_lecture.webp",
+     "vo": [
+      "audio/vo/lekciya_05_0.mp3",
+      "audio/vo/lekciya_05_1.mp3"
+     ],
+     "vwho": [
+      "sveta",
+      "narr"
+     ]
     }
    ]
   },
@@ -322,38 +392,86 @@ window.VN = {
    "bg": "img/f04_corridor.webp",
    "pages": [
     {
-     "tx": "After class, Olya caught her by the sleeve near the cloakroom."
+     "tx": "After class, Olya caught her by the sleeve near the cloakroom.",
+     "vo": "audio/vo/koridor_00_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "“Are you free tonight?” she asked without saying hello: with Olya it was always as if they had been talking nonstop since the last time."
+     "tx": "“Are you free tonight?” she asked without saying hello: with Olya it was always as if they had been talking nonstop since the last time.",
+     "vo": [
+      "audio/vo/koridor_01_0.mp3",
+      "audio/vo/koridor_01_1.mp3"
+     ],
+     "vwho": [
+      "olya",
+      "narr"
+     ]
     },
     {
-     "tx": "“I’m busy tonight.”"
+     "tx": "“I’m busy tonight.”",
+     "vo": "audio/vo/koridor_02_0.mp3",
+     "vwho": "sveta"
     },
     {
-     "tx": "“Again?” Olya narrowed her eyes. “That’s the third Tuesday in a row you’ve been busy.”"
+     "tx": "“Again?” Olya narrowed her eyes. “That’s the third Tuesday in a row you’ve been busy.”",
+     "vo": [
+      "audio/vo/koridor_03_0.mp3",
+      "audio/vo/koridor_03_1.mp3",
+      "audio/vo/koridor_03_2.mp3"
+     ],
+     "vwho": [
+      "olya",
+      "narr",
+      "olya"
+     ]
     },
     {
-     "tx": "Sveta shrugged and started buttoning her jacket."
+     "tx": "Sveta shrugged and started buttoning her jacket.",
+     "vo": "audio/vo/koridor_04_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "“Never mind, then,” Olya said, not in the least offended. “Just don’t vanish on me altogether.”"
+     "tx": "“Never mind, then,” Olya said, not in the least offended. “Just don’t vanish on me altogether.”",
+     "vo": [
+      "audio/vo/koridor_05_0.mp3",
+      "audio/vo/koridor_05_1.mp3",
+      "audio/vo/koridor_05_2.mp3"
+     ],
+     "vwho": [
+      "olya",
+      "narr",
+      "olya"
+     ]
     },
     {
      "tx": "Sveta walked down the corridor alone. Olya would have asked again—she always asked again—and wouldn’t have let up until she’d shaken the whole truth out of her.",
-     "bg": "img/f04_corridor_alone.webp"
+     "bg": "img/f04_corridor_alone.webp",
+     "vo": "audio/vo/koridor_06_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "But what could she say? “I’m working” sounded too simple for what she actually did.",
-     "bg": "img/f04_corridor_alone.webp"
+     "bg": "img/f04_corridor_alone.webp",
+     "vo": [
+      "audio/vo/koridor_07_0.mp3",
+      "audio/vo/koridor_07_1.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "narr"
+     ]
     },
     {
      "tx": "Morning—the university; evening—the club. In between, a ride across half the city she already knew by heart.",
-     "bg": "img/f04_corridor_alone.webp"
+     "bg": "img/f04_corridor_alone.webp",
+     "vo": "audio/vo/koridor_08_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Ahead lay lunch in the canteen and two more classes. She had to make it through the day until three, and after that—whatever happened.",
-     "bg": "img/f04_corridor_alone.webp"
+     "bg": "img/f04_corridor_alone.webp",
+     "vo": "audio/vo/koridor_09_0.mp3",
+     "vwho": "narr"
     }
    ]
   },
@@ -365,33 +483,49 @@ window.VN = {
    "bg": "img/f05_evening_stop.webp",
    "pages": [
     {
-     "tx": "Her last class ended at three. At half past three Sveta walked out of the building: the sky hung low, the trees stood bare, slush squelched underfoot. It still wasn’t cold."
+     "tx": "Her last class ended at three. At half past three Sveta walked out of the building: the sky hung low, the trees stood bare, slush squelched underfoot. It still wasn’t cold.",
+     "vo": "audio/vo/vecher_00_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "Getting to the club meant a trolleybus and a courtyard cut across on the diagonal. Boots on her feet, bag on her shoulder, and in her hands a plastic bag with a change of shoes: nobody wore boots out on the floor."
+     "tx": "Getting to the club meant a trolleybus and a courtyard cut across on the diagonal. Boots on her feet, bag on her shoulder, and in her hands a plastic bag with a change of shoes: nobody wore boots out on the floor.",
+     "vo": "audio/vo/vecher_01_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "The trolleybus still didn’t come. Shop windows trembled in the puddles; at a kiosk two people were counting out small change for a bottle."
+     "tx": "The trolleybus still didn’t come. Shop windows trembled in the puddles; at a kiosk two people were counting out small change for a bottle.",
+     "vo": "audio/vo/vecher_02_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "At last a trolleybus nosed around the corner—packed, with wet windows and yellow light inside.",
-     "bg": "img/f03a_tram_street.webp"
+     "bg": "img/f03a_tram_street.webp",
+     "vo": "audio/vo/vecher_03_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Sveta squeezed onto the rear platform and stood for the ride, bracing the plastic bag against her knee. She rode five stops in silence, watching her reflection in the fogged-up glass.",
-     "bg": "img/f03a_tram_ride_evening.webp"
+     "bg": "img/f03a_tram_ride_evening.webp",
+     "vo": "audio/vo/vecher_04_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Then she got off at her stop and stood there on the sidewalk.",
-     "bg": "img/f03a_tram_street_evening.webp"
+     "bg": "img/f03a_tram_street_evening.webp",
+     "vo": "audio/vo/vecher_05_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Across the street a sign was lit, and without looking Sveta knew just which one.",
-     "bg": "img/f03a_tram_street_evening.webp"
+     "bg": "img/f03a_tram_street_evening.webp",
+     "vo": "audio/vo/vecher_06_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "It was time to cross.",
-     "bg": "img/f03a_tram_street_evening.webp"
+     "bg": "img/f03a_tram_street_evening.webp",
+     "vo": "audio/vo/vecher_07_0.mp3",
+     "vwho": "narr"
     }
    ]
   },
@@ -403,59 +537,123 @@ window.VN = {
    "bg": "img/f06_club_door.webp",
    "pages": [
     {
-     "tx": "The sign above the door glowed pink, flickering in the wind. By the entrance stood the guard in a jacket and two people smoking on the steps."
+     "tx": "The sign above the door glowed pink, flickering in the wind. By the entrance stood the guard in a jacket and two people smoking on the steps.",
+     "vo": "audio/vo/klub_00_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "The back room smelled of face powder and strangers’ perfume. A skirt, a cropped blouse, a tie-on apron—the uniform hung on its hanger like someone else’s life. Sveta hooked her bag on a nail nearby and tucked the plastic bag with her boots under a stool.",
-     "bg": "img/f06_club_back.webp"
+     "bg": "img/f06_club_back.webp",
+     "vo": "audio/vo/klub_01_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Her shift started at four. By five the room was full, and Sveta had lost count of the tables.",
-     "bg": "img/f06_club_hall.webp"
+     "bg": "img/f06_club_hall.webp",
+     "vo": "audio/vo/klub_02_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "At the third table by the window sat a man in a suit jacket. He wasn’t drinking, wasn’t watching the stage, wasn’t waving her over—just waiting for her to come to him.",
-     "bg": "img/f06_club_table.webp"
+     "bg": "img/f06_club_table.webp",
+     "vo": "audio/vo/klub_03_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "“You’re new,” he said.",
-     "bg": "img/f06_club_table.webp"
+     "bg": "img/f06_club_table.webp",
+     "vo": [
+      "audio/vo/klub_04_0.mp3",
+      "audio/vo/klub_04_1.mp3"
+     ],
+     "vwho": [
+      "ark",
+      "narr"
+     ]
     },
     {
      "tx": "“My second Tuesday,” Sveta said.",
-     "bg": "img/f06_club_table.webp"
+     "bg": "img/f06_club_table.webp",
+     "vo": [
+      "audio/vo/klub_05_0.mp3",
+      "audio/vo/klub_05_1.mp3"
+     ],
+     "vwho": [
+      "sveta",
+      "narr"
+     ]
     },
     {
      "tx": "“Then it’s your first. Nothing before me counts.” He smiled as if at a private joke.",
-     "bg": "img/f06_club_table.webp"
+     "bg": "img/f06_club_table.webp",
+     "vo": [
+      "audio/vo/klub_06_0.mp3",
+      "audio/vo/klub_06_1.mp3"
+     ],
+     "vwho": [
+      "ark",
+      "narr"
+     ]
     },
     {
      "tx": "At six he stood up and put his jacket on. On the table remained an envelope and a glass of cognac gone cold, which he had never touched.",
-     "bg": "img/f06_club_table_leave.webp"
+     "bg": "img/f06_club_table_leave.webp",
+     "vo": "audio/vo/klub_07_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "“This is for you,” he said. “Don’t open it in front of everyone.” Sveta slipped the envelope into the inside pocket of her jacket.",
-     "bg": "img/f06_club_table_leave.webp"
+     "bg": "img/f06_club_table_leave.webp",
+     "vo": [
+      "audio/vo/klub_08_0.mp3",
+      "audio/vo/klub_08_1.mp3",
+      "audio/vo/klub_08_2.mp3",
+      "audio/vo/klub_08_3.mp3"
+     ],
+     "vwho": [
+      "ark",
+      "narr",
+      "ark",
+      "narr"
+     ]
     },
     {
      "tx": "Her shift ended at nine, though the table by the window had paid for her time as well—the barman knew it before she did. He gave a single nod.",
-     "bg": "img/f06_club_hall.webp"
+     "bg": "img/f06_club_hall.webp",
+     "vo": "audio/vo/klub_09_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "“It’s all fine,” Sveta said. “Heading off to a client.”",
-     "bg": "img/f06_club_hall.webp"
+     "bg": "img/f06_club_hall.webp",
+     "vo": [
+      "audio/vo/klub_10_0.mp3",
+      "audio/vo/klub_10_1.mp3",
+      "audio/vo/klub_10_2.mp3"
+     ],
+     "vwho": [
+      "sveta",
+      "narr",
+      "sveta"
+     ]
     },
     {
      "tx": "She slipped her jacket on right over her uniform; the apron stayed on its nail in the back room.",
-     "bg": "img/f06_club_hall.webp"
+     "bg": "img/f06_club_hall.webp",
+     "vo": "audio/vo/klub_11_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Under the pink sign sat a black Merc—long, with a gleaming grille, the kind nobody in her courtyard owned.",
-     "bg": "img/f06_club_merc.webp"
+     "bg": "img/f06_club_merc.webp",
+     "vo": "audio/vo/klub_12_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "He opened the right-hand door for her and didn’t say a word.",
-     "bg": "img/f06_club_merc.webp"
+     "bg": "img/f06_club_merc.webp",
+     "vo": "audio/vo/klub_13_0.mp3",
+     "vwho": "narr"
     }
    ]
   },
@@ -467,22 +665,46 @@ window.VN = {
    "bg": "img/f06_car_night.webp",
    "pages": [
     {
-     "tx": "Inside it smelled of leather and someone else’s perfume. The wipers swept the water aside, the headlights caught the wet asphalt, shop windows slid backward."
+     "tx": "Inside it smelled of leather and someone else’s perfume. The wipers swept the water aside, the headlights caught the wet asphalt, shop windows slid backward.",
+     "vo": "audio/vo/mashina_00_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "“Home?” he asked without turning around."
+     "tx": "“Home?” he asked without turning around.",
+     "vo": [
+      "audio/vo/mashina_01_0.mp3",
+      "audio/vo/mashina_01_1.mp3"
+     ],
+     "vwho": [
+      "ark",
+      "narr"
+     ]
     },
     {
-     "tx": "Sveta glanced at the dashboard clock—twenty past six. Then she pressed her palm against the inside pocket of her jacket: the envelope sat there, a pleasant, solid weight."
+     "tx": "Sveta glanced at the dashboard clock—twenty past six. Then she pressed her palm against the inside pocket of her jacket: the envelope sat there, a pleasant, solid weight.",
+     "vo": "audio/vo/mashina_02_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "“Not home,” she said."
+     "tx": "“Not home,” she said.",
+     "vo": [
+      "audio/vo/mashina_03_0.mp3",
+      "audio/vo/mashina_03_1.mp3"
+     ],
+     "vwho": [
+      "sveta",
+      "narr"
+     ]
     },
     {
-     "tx": "He laid his hand over hers and kept it there all the way to the courtyard. She didn’t pull away."
+     "tx": "He laid his hand over hers and kept it there all the way to the courtyard. She didn’t pull away.",
+     "vo": "audio/vo/mashina_04_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "He turned left into a courtyard without a single streetlight."
+     "tx": "He turned left into a courtyard without a single streetlight.",
+     "vo": "audio/vo/mashina_05_0.mp3",
+     "vwho": "narr"
     }
    ]
   },
@@ -494,33 +716,49 @@ window.VN = {
    "bg": "img/f06_flat_door.webp",
    "pages": [
     {
-     "tx": "The apartment was quiet and overly warm. A single lamp burned in the front hall; his tie hung over the back of a chair."
+     "tx": "The apartment was quiet and overly warm. A single lamp burned in the front hall; his tie hung over the back of a chair.",
+     "vo": "audio/vo/kvartira_00_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "Sveta set the envelope on the hall stand, hung her jacket on a spare hook—neatly, as she did at home—and placed her bag on the floor beside the stand. She lined her boots up neatly next to it."
+     "tx": "Sveta set the envelope on the hall stand, hung her jacket on a spare hook—neatly, as she did at home—and placed her bag on the floor beside the stand. She lined her boots up neatly next to it.",
+     "vo": "audio/vo/kvartira_01_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "The door closed behind them at half past six. The lock clicked—softly, as if out of politeness."
+     "tx": "The door closed behind them at half past six. The lock clicked—softly, as if out of politeness.",
+     "vo": "audio/vo/kvartira_02_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "The front hall went dark. From beneath the closed door came a strip of light—narrow and straight, as if drawn with a ruler. The envelope lay on the stand, untouched.",
-     "bg": "img/f06_flat_dark.webp"
+     "bg": "img/f06_flat_dark.webp",
+     "vo": "audio/vo/kvartira_03_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "In the kitchen, a clock ticked. A quarter to seven.",
-     "bg": "img/f06_flat_dark.webp"
+     "bg": "img/f06_flat_dark.webp",
+     "vo": "audio/vo/kvartira_04_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "The bed was rumpled, the bedspread shoved aside, one of her shoes left standing in the middle of the room—toes pointing toward the door.",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": "audio/vo/kvartira_05_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Nothing more is shown in this story.",
-     "bg": "img/f06_flat_bed.webp"
+     "bg": "img/f06_flat_bed.webp",
+     "vo": "audio/vo/kvartira_06_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Ten to eight. Five to. Sveta stepped out into the front hall and picked up the envelope—it was right where she had left it, only slightly shifted. The tie on the chair was gone.",
-     "bg": "img/f06_flat_door_late.webp"
+     "bg": "img/f06_flat_door_late.webp",
+     "vo": "audio/vo/kvartira_07_0.mp3",
+     "vwho": "narr"
     }
    ]
   },
@@ -532,22 +770,40 @@ window.VN = {
    "bg": "img/f06_car_night.webp",
    "pages": [
     {
-     "tx": "At eight they pulled out of the courtyard and got stuck at the very first light."
+     "tx": "At eight they pulled out of the courtyard and got stuck at the very first light.",
+     "vo": "audio/vo/doroga_dom_00_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "Moscow was gridlocked. Red taillights stretched all the way to the square, the wipers kept steady time, and someone on the radio was singing in English."
+     "tx": "Moscow was gridlocked. Red taillights stretched all the way to the square, the wipers kept steady time, and someone on the radio was singing in English.",
+     "vo": "audio/vo/doroga_dom_01_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "“It’s like this every evening,” he said, and switched off the radio."
+     "tx": "“It’s like this every evening,” he said, and switched off the radio.",
+     "vo": [
+      "audio/vo/doroga_dom_02_0.mp3",
+      "audio/vo/doroga_dom_02_1.mp3"
+     ],
+     "vwho": [
+      "ark",
+      "narr"
+     ]
     },
     {
-     "tx": "Sveta watched the dashboard clock: twenty to nine, then ten to. The envelope sat in her jacket pocket, digging into her side as she sat."
+     "tx": "Sveta watched the dashboard clock: twenty to nine, then ten to. The envelope sat in her jacket pocket, digging into her side as she sat.",
+     "vo": "audio/vo/doroga_dom_03_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "At five to nine the car pulled up by her entrance. He didn’t get out—just watched her walk along the wet sidewalk."
+     "tx": "At five to nine the car pulled up by her entrance. He didn’t get out—just watched her walk along the wet sidewalk.",
+     "vo": "audio/vo/doroga_dom_04_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "As she walked, she thought what a long day it had been, and how none of it had really been about her. There was no one she could tell—except maybe Olya, who had asked her not to disappear. Yet Olya would ask again, and Sveta would lie again."
+     "tx": "As she walked, she thought what a long day it had been, and how none of it had really been about her. There was no one she could tell—except maybe Olya, who had asked her not to disappear. Yet Olya would ask again, and Sveta would lie again.",
+     "vo": "audio/vo/doroga_dom_05_0.mp3",
+     "vwho": "narr"
     }
    ]
   },
@@ -559,34 +815,62 @@ window.VN = {
    "bg": "img/f07_home_hall.webp",
    "pages": [
     {
-     "tx": "At exactly nine Sveta let herself in with her own key—quietly, the way she had learned to over two months. Outside the window an engine coughed and drove off."
+     "tx": "At exactly nine Sveta let herself in with her own key—quietly, the way she had learned to over two months. Outside the window an engine coughed and drove off.",
+     "vo": "audio/vo/dom_00_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "Mom was still up. The kitchen light was on, and two glasses in glass holders sat on the table."
+     "tx": "Mom was still up. The kitchen light was on, and two glasses in glass holders sat on the table.",
+     "vo": "audio/vo/dom_01_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "She was in her dressing gown, but the paper she was reading wasn’t the local one—it was Izvestia, and she read it with the same face she wore when signing documents at the office."
+     "tx": "She was in her dressing gown, but the paper she was reading wasn’t the local one—it was Izvestia, and she read it with the same face she wore when signing documents at the office.",
+     "vo": "audio/vo/dom_02_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "“Nine on the dot,” Mom said without looking up from the paper. “Good girl.”"
+     "tx": "“Nine on the dot,” Mom said without looking up from the paper. “Good girl.”",
+     "vo": [
+      "audio/vo/dom_03_0.mp3",
+      "audio/vo/dom_03_1.mp3",
+      "audio/vo/dom_03_2.mp3"
+     ],
+     "vwho": [
+      "mama",
+      "narr",
+      "mama"
+     ]
     },
     {
-     "tx": "Only then did Mom look up from the paper."
+     "tx": "Only then did Mom look up from the paper.",
+     "vo": "audio/vo/dom_04_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "Not judgment, not a question. Just a guess."
+     "tx": "Not judgment, not a question. Just a guess.",
+     "vo": "audio/vo/dom_05_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "Mom didn’t know for sure. She guessed—and kept quiet."
+     "tx": "Mom didn’t know for sure. She guessed—and kept quiet.",
+     "vo": "audio/vo/dom_06_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "Sveta hung her jacket on the hook. It smelled of more than just smoke. The envelope stayed in the inside pocket—she didn’t take it out in front of Mom."
+     "tx": "Sveta hung her jacket on the hook. It smelled of more than just smoke. The envelope stayed in the inside pocket—she didn’t take it out in front of Mom.",
+     "vo": "audio/vo/dom_07_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "Water was running in the bathroom. In her room, the history textbook waited, open to the same page as that morning."
+     "tx": "Water was running in the bathroom. In her room, the history textbook waited, open to the same page as that morning.",
+     "vo": "audio/vo/dom_08_0.mp3",
+     "vwho": "narr"
     },
     {
-     "tx": "At eleven she went to bed. Through the wall, Mom turned off the television, and in the sudden quiet she could hear someone down in the courtyard stubbornly trying to start an old Lada."
+     "tx": "At eleven she went to bed. Through the wall, Mom turned off the television, and in the sudden quiet she could hear someone down in the courtyard stubbornly trying to start an old Lada.",
+     "vo": "audio/vo/dom_09_0.mp3",
+     "vwho": "narr"
     }
    ]
   }
@@ -594,5 +878,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "",
  "qrNote": "",
- "ver": 2351800586
+ "ver": 2911231350
 };
