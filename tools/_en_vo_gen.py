@@ -120,7 +120,9 @@ def run_story(story, go, cast, spent_box):
         for k, seg in enumerate(rec['segs']):
             key = '%s_%02d_%d' % (rec['node'], rec['p'], k)
             text = say_of(seg['text'])
-            v = role_cfg(seg['role'])
+            v = dict(role_cfg(seg['role']))
+            if seg.get('style'):          # по-сегментная подача из плана
+                v['style'] = seg['style']
             sig = hashlib.md5(('%s|%s|%s|%s' % (text, seg['role'], v['voice'],
                                                 v.get('style') or '')).encode('utf-8')
                               ).hexdigest()[:16]

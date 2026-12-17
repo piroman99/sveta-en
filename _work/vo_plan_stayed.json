@@ -1016,7 +1016,8 @@
     },
     {
      "role": "ark",
-     "text": "Thirteen years. Not your father."
+     "text": "Thirteen years. Not your father.",
+     "style": "Man of about forty, a 1990s businessman: low, confident, unhurried; knows his own worth without boasting. He speaks quietly, briefly and with weight — and with a faint smirk: he is not defending himself, he is correcting the number. The smirk is audible, but there is no laugh in the voice, no mockery and no pressure. That is how people talk when they are used to being heard."
     }
    ]
   },
@@ -1262,7 +1263,8 @@
     },
     {
      "role": "milic",
-     "text": "Arkady Aleksandrovich…"
+     "text": "Arkady Aleksandrovich…",
+     "style": "Male policeman on duty, but right now he is not on duty. He speaks very quietly, as if to himself, to no one. On the patronymic his voice drops; you can hear bitterness and regret for a man he knew long ago. No official crispness, no raised voice, no pathos; after the last syllable — silence, not a full stop."
     },
     {
      "role": "narr",
@@ -1694,7 +1696,8 @@
     },
     {
      "role": "sveta",
-     "text": "Arkady,"
+     "text": "Arkady,",
+     "style": "Young woman, eighteen, first-year student: speaks quietly, briefly. No coyness, no childishness. Her voice is torn, her throat is clamped, there is a tube in her throat. She is trying to shout the name, but only a choked rasp comes out on the exhale: there is no air, the sound breaks off. Quiet, no clear diction, no pleading in the intonation — only the effort is audible."
     },
     {
      "role": "sveta_narr",
@@ -1750,7 +1753,8 @@
     },
     {
      "role": "sveta",
-     "text": "Arkady…"
+     "text": "Arkady…",
+     "style": "Young woman, eighteen, first-year student: speaks quietly, briefly. No coyness, no childishness. Her voice is weak after the anaesthetic, her throat is dry. She calls him the way people call out when they do not understand where he is: quietly, at a loss, with anxiety, and at the end the name lifts a little, as if she is waiting for an answer. No tears, no farewell, no acting."
     }
    ]
   },
@@ -1914,15 +1918,7 @@
    "segs": [
     {
      "role": "sveta",
-     "text": "I can’t feel anything,"
-    },
-    {
-     "role": "narr",
-     "text": "I whispered."
-    },
-    {
-     "role": "sveta",
-     "text": "As if I’m not even here."
+     "text": "I can’t feel anything, I whispered. As if I’m not even here."
     }
    ]
   },

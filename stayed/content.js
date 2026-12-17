@@ -85,7 +85,7 @@ window.VN = {
   }
  ],
  "crMusic": "cr",
- "voVer": 1407814847,
+ "voVer": 2744933592,
  "avm": "media/teaser.mp4",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
@@ -1483,16 +1483,8 @@ window.VN = {
      "tx": "“I can’t feel anything,” I whispered. “As if I’m not even here.”",
      "fx": "off",
      "bg": "img/n16e_rehab_mama.webp",
-     "vo": [
-      "audio/vo/ostatsya_46_0.mp3",
-      "audio/vo/ostatsya_46_1.mp3",
-      "audio/vo/ostatsya_46_2.mp3"
-     ],
-     "vwho": [
-      "sveta",
-      "narr",
-      "sveta"
-     ]
+     "vo": "audio/vo/ostatsya_46_0.mp3",
+     "vwho": "sveta"
     },
     {
      "tx": "Mom laid her palm on my knee: “Feel this. You’re here.”",
@@ -2050,5 +2042,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "",
  "qrNote": "",
- "ver": 3869630829
+ "ver": 2071945120
 };

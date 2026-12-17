@@ -1270,13 +1270,13 @@
   "price": 0.26
  },
  "dvor_04_3": {
-  "sig": "43e2288c89452302",
+  "sig": "939f5bd57af7fecc",
   "role": "ark",
   "voice": "Iapetus",
   "model": "gemini-3.8-flash-tts",
   "file": "dvor_04_3_0.wav",
   "text": "Thirteen years. Not your father.",
-  "dur": 3.27,
+  "dur": 2.48,
   "price": 0.19
  },
  "dvor_05_0": {
@@ -1570,13 +1570,13 @@
   "price": 0.45
  },
  "dvor_25_1": {
-  "sig": "af7551ef9f093240",
+  "sig": "ec9a6aa85da6a717",
   "role": "milic",
   "voice": "Schedar",
   "model": "gemini-3.8-flash-tts",
   "file": "dvor_25_1_0.wav",
   "text": "Arkady Aleksandrovich…",
-  "dur": 1.54,
+  "dur": 1.92,
   "price": 0.13
  },
  "dvor_25_2": {
@@ -2080,13 +2080,13 @@
   "price": 0.53
  },
  "ostatsya_28_1": {
-  "sig": "c2ba8d1292bc8327",
+  "sig": "5c59db780b1f3484",
   "role": "sveta",
   "voice": "Sulafat",
   "model": "gemini-3.8-flash-tts",
   "file": "ostatsya_28_1_0.wav",
   "text": "Arkady",
-  "dur": 0.63,
+  "dur": 0.72,
   "price": 0.04
  },
  "ostatsya_28_2": {
@@ -2160,13 +2160,13 @@
   "price": 0.28
  },
  "ostatsya_32_1": {
-  "sig": "704f3488ff079473",
+  "sig": "942166e2dfe31324",
   "role": "sveta",
   "voice": "Sulafat",
   "model": "gemini-3.8-flash-tts",
   "file": "ostatsya_32_1_0.wav",
   "text": "Arkady…",
-  "dur": 0.95,
+  "dur": 0.8,
   "price": 0.04
  },
  "ostatsya_33_0": {
@@ -2360,34 +2360,14 @@
   "price": 0.23
  },
  "ostatsya_46_0": {
-  "sig": "346710d4458493fa",
+  "sig": "43c9eaefe3faffbf",
   "role": "sveta",
   "voice": "Sulafat",
   "model": "gemini-3.8-flash-tts",
   "file": "ostatsya_46_0_0.wav",
-  "text": "I can't feel anything",
-  "dur": 2.02,
-  "price": 0.12
- },
- "ostatsya_46_1": {
-  "sig": "f0bc6521a9848ae3",
-  "role": "narr",
-  "voice": "Alnilam",
-  "model": "gemini-3.8-flash-tts",
-  "file": "ostatsya_46_1_0.wav",
-  "text": "I whispered.",
-  "dur": 0.69,
-  "price": 0.07
- },
- "ostatsya_46_2": {
-  "sig": "e17ee62141eae0fe",
-  "role": "sveta",
-  "voice": "Sulafat",
-  "model": "gemini-3.8-flash-tts",
-  "file": "ostatsya_46_2_0.wav",
-  "text": "As if I'm not even here.",
-  "dur": 1.8,
-  "price": 0.14
+  "text": "I can't feel anything, I whispered. As if I'm not even here.",
+  "dur": 5.59,
+  "price": 0.34
  },
  "ostatsya_47_0": {
   "sig": "43bb8268575eae67",

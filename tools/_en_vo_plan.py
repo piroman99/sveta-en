@@ -134,15 +134,70 @@ OVERRIDES = {
     ('stayed', 'chetverg', 10): ['narr', None, 'narr'],
     ('stayed', 'vtornik', 7): ['milic', 'narr', 'milic', 'narr', 'milic'],
     ('stayed', 'koridor', 2): ['narr', 'vrach', 'vrach3', 'vrach2'],
-    ('stayed', 'ostatsya', 46): ['sveta', 'narr', 'sveta'],
+    # ostatsya:46 — в русском это ОДИН сегмент голосом Светы («Я ничего не
+    # чувствую, — прошептала я. — Как будто меня нет»); перевод разбил реплику
+    # на три куска, но голос остаётся один. Случайный narr на «I whispered»
+    # читал мужской закадр (Иван 2026-12-17: «вдруг света заговорила мужским
+    # голосом», #142) — теперь всё одним сегментом Светы.
+    ('stayed', 'ostatsya', 46): ['sveta', None, None],
     ('stayed', 'ostatsya', 79): ['sveta_narr', None, 'sveta_narr'],
     ('stayed', 'uiti', 20): ['kostya_narr', None, None, None, None, None, None, 'mama'],
+}
+
+
+# Точечная подача как в русском плане (STYLE_VN2 в sveta_stories/tools/_vo_plan.py):
+# (story, node, p, k) -> style_instructions. Роль/голос те же, меняется интонация.
+# Без этого английские сегменты ушли бы ровным голосом роли.
+SEG_STYLE = {
+    # двор, «Тринадцать лет. Не в отцы» — ответ Аркадия с усмешкой
+    ('stayed', 'dvor', 4, 3): (
+        'Man of about forty, a 1990s businessman: low, confident, unhurried; '
+        'knows his own worth without boasting. He speaks quietly, briefly and '
+        'with weight — and with a faint smirk: he is not defending himself, he '
+        'is correcting the number. The smirk is audible, but there is no laugh '
+        'in the voice, no mockery and no pressure. That is how people talk when '
+        'they are used to being heard.'),
+    # двор, «Аркадий Александрович…» над телом — сожаление, голос садится
+    ('stayed', 'dvor', 25, 1): (
+        'Male policeman on duty, but right now he is not on duty. He speaks very '
+        'quietly, as if to himself, to no one. On the patronymic his voice drops; '
+        'you can hear bitterness and regret for a man he knew long ago. No '
+        'official crispness, no raised voice, no pathos; after the last syllable '
+        '— silence, not a full stop.'),
+    # пробуждение, «Аркадий» в трубку (вариант A Ивана 2026-12-12): сдавленный сип
+    ('stayed', 'ostatsya', 28, 1): (
+        'Young woman, eighteen, first-year student: speaks quietly, briefly. No '
+        'coyness, no childishness. Her voice is torn, her throat is clamped, '
+        'there is a tube in her throat. She is trying to shout the name, but only '
+        'a choked rasp comes out on the exhale: there is no air, the sound breaks '
+        'off. Quiet, no clear diction, no pleading in the intonation — only the '
+        'effort is audible.'),
+    # «Я смотрела на маму и выдавила сквозь боль: Аркадий…» (вариант C Ивана
+    # 2026-12-12): это ЗОВ, а не прощание — растерянный вопрос, конец чуть вверх
+    ('stayed', 'ostatsya', 32, 1): (
+        'Young woman, eighteen, first-year student: speaks quietly, briefly. No '
+        'coyness, no childishness. Her voice is weak after the anaesthetic, her '
+        'throat is dry. She calls him the way people call out when they do not '
+        'understand where he is: quietly, at a loss, with anxiety, and at the end '
+        'the name lifts a little, as if she is waiting for an answer. No tears, no '
+        'farewell, no acting.'),
 }
 
 
 def build(story):
     ru = json.load(open(RU_PLAN[story], encoding='utf-8'))
     rv = ru_voices()
+    # Кастинг Ивана (2026-12-17, см. _en_vo_plan_fix.py): в сохранённых планах это
+    # уже так, но пересборка плана возвращала голоса из русского — держим здесь,
+    # чтобы regenerated-plan не менял голоса и не тянул переозвучку.
+    CAST_VOICE = {'ark': 'Iapetus', 'sveta_narr': 'Sulafat', 'kostya_narr': 'Rasalgethi'}
+    for role, vname in CAST_VOICE.items():
+        if role in rv:
+            rv[role] = dict(rv[role], voice=vname)
+    for role, cfg in list(rv.items()):
+        opts = cfg.get('opts') or {}
+        if opts.get('language_code') == 'ru':
+            rv[role] = dict(cfg, opts=dict(opts, language_code='en'))
     nodes, _music, _meta = ru_build.parse_script(EN_SCRIPT[story])
     ru_pages = {(p['node'], p['p']): p['segs'] for p in ru['pages']}
     pages, bad = [], []
@@ -175,6 +230,12 @@ def build(story):
             pages.append({'node': nd['id'], 'p': i,
                           'segs': [{'role': s['role'], 'text': c[1]}
                                    for s, c in zip(segs, ch)]})
+    # по-сегментная подача (как STYLE_VN2 в русском плане)
+    for p in pages:
+        for k, s in enumerate(p['segs']):
+            st = SEG_STYLE.get((story, p['node'], p['p'], k))
+            if st:
+                s['style'] = st
     voices = {}
     for p in pages:
         for s in p['segs']:
