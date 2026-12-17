@@ -38,6 +38,15 @@ One source line is one page: the structure of the Russian script (nodes, `@bg`,
 music keys, fork labels) is kept 1:1, so frames, music and sound effects are
 reused as they are.
 
+## Teaser
+
+Every story has a «▶ Teaser» button that plays `<story>/media/teaser.mp4`:
+30 s, 1280×720, 25 fps, no voice. It is the Russian in-game teaser with the
+same frames, cuts and music — only the title card is English, rendered by
+`tools/_en_teaser_cards.py`. `tools/_en_build.py` copies
+`_work/teasers/teaser_<story>_en.mp4` into the story folder and writes `avm`
+into `content.js`; with no file the button stays hidden.
+
 ## Layout
 
 The repository root is the site root. On itch.io the whole repository is zipped

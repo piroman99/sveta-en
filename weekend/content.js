@@ -67,7 +67,7 @@ window.VN = {
  ],
  "crMusic": "",
  "voVer": 1309892924,
- "avm": "",
+ "avm": "media/teaser.mp4",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
   "buden": "audio/stories_buden.mp3"
@@ -618,5 +618,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "",
  "qrNote": "",
- "ver": 3682343828
+ "ver": 2743236528
 };

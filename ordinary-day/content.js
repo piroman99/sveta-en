@@ -66,7 +66,7 @@ window.VN = {
  ],
  "crMusic": "",
  "voVer": 3255369809,
- "avm": "",
+ "avm": "media/teaser.mp4",
  "music": {
   "main": "audio/sveta_main.mp3"
  },
@@ -878,5 +878,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "",
  "qrNote": "",
- "ver": 4165300878
+ "ver": 2660779830
 };

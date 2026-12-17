@@ -112,6 +112,7 @@ STORIES = {
         "byline": "Moscow, 1996",
         "credits": credits_day,
         "cr_music": None,
+        "teaser": "_work/teasers/teaser_day_en.mp4",
         "tab": "An Ordinary Day of Sveta — Sveta Stories",
     },
     "weekend": {
@@ -126,6 +127,7 @@ STORIES = {
         "byline": "Moscow, 1996",
         "credits": credits_weekend,
         "cr_music": None,
+        "teaser": "_work/teasers/teaser_weekend_en.mp4",
         "tab": "How Sveta Spent Her Day Off and What Came of It — Sveta Stories",
     },
     "stayed": {
@@ -140,6 +142,7 @@ STORIES = {
         "byline": "Moscow, 1996",
         "credits": credits_stayed,
         "cr_music": "stories_teaser_cue_a_0.mp3",
+        "teaser": "_work/teasers/teaser_stayed_en.mp4",
         "tab": "How Sveta Stayed — Sveta Stories",
     },
 }
@@ -199,6 +202,30 @@ def copy_voice(src, dst):
     if not (dst.exists() and dst.stat().st_size == src.stat().st_size
             and _md5(dst) == _md5(src)):
         shutil.copy2(src, dst)
+
+
+def ensure_teaser(cfg, out_dir):
+    """_work/teasers/teaser_<story>_en.mp4 -> <out>/media/teaser.mp4.
+
+    English rebuild of the Russian in-game teaser: same plan, same frames, same
+    music, only the title card is English (no voice in a teaser). Returns the
+    path for content.js D.avm. If the source clip is missing but the committed
+    copy is already in the build, it still counts — a rebuild from a fresh
+    clone keeps the button.
+    """
+    dst = out_dir / "media" / "teaser.mp4"
+    src = ROOT / cfg["teaser"] if cfg.get("teaser") else None
+    if src and src.exists():
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        if not (dst.exists() and dst.stat().st_size == src.stat().st_size
+                and _md5(dst) == _md5(src)):
+            shutil.copy2(src, dst)
+    if dst.exists():
+        print("  \u0442\u0438\u0437\u0435\u0440 media/teaser.mp4 %.2f \u041c\u0411"
+              % (dst.stat().st_size / 1048576.0))
+        return "media/teaser.mp4"
+    print("  \u0442\u0438\u0437\u0435\u0440 \u2014 \u043d\u0435\u0442 \u0444\u0430\u0439\u043b\u0430, \u043a\u043d\u043e\u043f\u043a\u0438 \u0441\u043a\u0440\u044b\u0442\u044b")
+    return ""
 
 
 ENGINE_DIR = NOV / "sveta_stories" / "vn"   # один движок на все три истории
@@ -379,6 +406,8 @@ def build(story):
     elif vo_man:
         print("  \u0412\u041d\u0418\u041c\u0410\u041d\u0418\u0415 озвучка: ни одной полной страницы")
 
+    teaser = ensure_teaser(cfg, out_dir)
+
     data = {
         "title": meta.get("title") or cfg["title"],
         "story": cfg["story"],
@@ -388,7 +417,7 @@ def build(story):
         "credits": cfg["credits"](),
         "crMusic": "cr" if cfg["cr_music"] and "cr" in music_map else "",
         "voVer": vo_ver,
-        "avm": "",
+        "avm": teaser,
         "music": music_map,
         "chars": {},
         "chapters": chapters,

@@ -6,4 +6,8 @@ __pycache__/
 # the site plays <story>/audio/vo/, the manifest records voice/duration/price
 _work/vo_raw_*/
 _work/vo_mp3_*/
+# English teaser clips (sources for <story>/media/teaser.mp4) — built on the
+# station by _en_teaser_plan_build.py / _px_alive_anon.py, the built copy is
+# what travels with the site
+_work/teasers/
 tools/_tmp_*.py
